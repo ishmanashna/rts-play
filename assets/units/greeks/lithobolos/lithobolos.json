@@ -30,7 +30,7 @@
       "source": "AnimalArmature|Idle",
       "first": 0,
       "frames": 100,
-      "fps": 30.0,
+      "fps": 30,
       "duration": 3.3333333333333335,
       "loop": true
     },
@@ -48,8 +48,8 @@
       "source": "AnimalArmature|Attack_Kick",
       "first": 135,
       "frames": 31,
-      "fps": 30.0,
-      "duration": 1.0,
+      "fps": 30,
+      "duration": 1,
       "loop": false
     }
   ],
@@ -73,7 +73,7 @@
         ]
       },
       "vat": {
-        "file": "lod0.vat",
+        "file": "lod0.vat.gz",
         "width": 4096,
         "height": 301,
         "rowStride": 7420
@@ -98,7 +98,7 @@
         ]
       },
       "vat": {
-        "file": "lod1.vat",
+        "file": "lod1.vat.gz",
         "width": 4096,
         "height": 205,
         "rowStride": 5040

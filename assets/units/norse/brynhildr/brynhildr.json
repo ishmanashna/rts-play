@@ -30,8 +30,8 @@
       "source": "@fly",
       "first": 0,
       "frames": 30,
-      "fps": 30.0,
-      "duration": 1.0,
+      "fps": 30,
+      "duration": 1,
       "loop": true
     },
     {
@@ -39,8 +39,8 @@
       "source": "@fly",
       "first": 30,
       "frames": 30,
-      "fps": 30.0,
-      "duration": 1.0,
+      "fps": 30,
+      "duration": 1,
       "loop": true
     },
     {
@@ -48,8 +48,8 @@
       "source": "@fly",
       "first": 60,
       "frames": 30,
-      "fps": 30.0,
-      "duration": 1.0,
+      "fps": 30,
+      "duration": 1,
       "loop": true
     },
     {
@@ -91,7 +91,7 @@
         ]
       },
       "vat": {
-        "file": "lod0.vat",
+        "file": "lod0.vat.gz",
         "width": 4096,
         "height": 402,
         "rowStride": 8618
@@ -116,7 +116,7 @@
         ]
       },
       "vat": {
-        "file": "lod1.vat",
+        "file": "lod1.vat.gz",
         "width": 4096,
         "height": 257,
         "rowStride": 5502

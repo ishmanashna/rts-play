@@ -30,7 +30,7 @@
       "source": "Idle_Loop",
       "first": 0,
       "frames": 50,
-      "fps": 20.0,
+      "fps": 20,
       "duration": 2.5,
       "loop": true
     },
@@ -94,7 +94,7 @@
         ]
       },
       "vat": {
-        "file": "lod0.vat",
+        "file": "lod0.vat.gz",
         "width": 4096,
         "height": 345,
         "rowStride": 7920
@@ -119,7 +119,7 @@
         ]
       },
       "vat": {
-        "file": "lod1.vat",
+        "file": "lod1.vat.gz",
         "width": 4096,
         "height": 220,
         "rowStride": 5056

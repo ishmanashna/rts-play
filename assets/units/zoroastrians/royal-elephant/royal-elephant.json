@@ -30,7 +30,7 @@
       "source": "Studio articulation",
       "first": 0,
       "frames": 29,
-      "fps": 20.0,
+      "fps": 20,
       "duration": 1.45,
       "loop": true
     },
@@ -39,7 +39,7 @@
       "source": "Studio articulation",
       "first": 29,
       "frames": 21,
-      "fps": 20.0,
+      "fps": 20,
       "duration": 1.05,
       "loop": true
     },
@@ -66,7 +66,7 @@
       "source": "Studio articulation",
       "first": 89,
       "frames": 30,
-      "fps": 20.0,
+      "fps": 20,
       "duration": 1.45,
       "loop": false
     },
@@ -75,7 +75,7 @@
       "source": "Studio articulation",
       "first": 119,
       "frames": 13,
-      "fps": 20.0,
+      "fps": 20,
       "duration": 0.65,
       "loop": true
     }
@@ -103,7 +103,7 @@
         ]
       },
       "vat": {
-        "file": "lod0.vat",
+        "file": "lod0.vat.gz",
         "width": 4096,
         "height": 406,
         "rowStride": 12588
@@ -128,7 +128,7 @@
         ]
       },
       "vat": {
-        "file": "lod1.vat",
+        "file": "lod1.vat.gz",
         "width": 4096,
         "height": 271,
         "rowStride": 8392

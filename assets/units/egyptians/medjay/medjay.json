@@ -30,7 +30,7 @@
       "source": "Sword_Idle",
       "first": 0,
       "frames": 50,
-      "fps": 30.0,
+      "fps": 30,
       "duration": 1.6666666666666667,
       "loop": true
     },
@@ -39,7 +39,7 @@
       "source": "Walk_Loop",
       "first": 50,
       "frames": 40,
-      "fps": 30.0,
+      "fps": 30,
       "duration": 1.3333333333333333,
       "loop": true
     },
@@ -85,7 +85,7 @@
         ]
       },
       "vat": {
-        "file": "lod0.vat",
+        "file": "lod0.vat.gz",
         "width": 4096,
         "height": 255,
         "rowStride": 5458
@@ -110,7 +110,7 @@
         ]
       },
       "vat": {
-        "file": "lod1.vat",
+        "file": "lod1.vat.gz",
         "width": 3660,
         "height": 191,
         "rowStride": 3660

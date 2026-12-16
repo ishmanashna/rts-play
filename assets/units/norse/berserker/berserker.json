@@ -30,7 +30,7 @@
       "source": "Sword_Idle",
       "first": 0,
       "frames": 50,
-      "fps": 30.0,
+      "fps": 30,
       "duration": 1.6666666666666667,
       "loop": true
     },
@@ -82,7 +82,7 @@
         ]
       },
       "vat": {
-        "file": "lod0.vat",
+        "file": "lod0.vat.gz",
         "width": 4096,
         "height": 210,
         "rowStride": 4314
@@ -107,7 +107,7 @@
         ]
       },
       "vat": {
-        "file": "lod1.vat",
+        "file": "lod1.vat.gz",
         "width": 2584,
         "height": 199,
         "rowStride": 2584

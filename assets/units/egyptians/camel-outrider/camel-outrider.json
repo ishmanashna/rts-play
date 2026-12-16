@@ -30,7 +30,7 @@
       "source": "Egyptian assembly",
       "first": 0,
       "frames": 48,
-      "fps": 24.0,
+      "fps": 24,
       "duration": 2,
       "loop": true
     },
@@ -39,7 +39,7 @@
       "source": "Egyptian assembly",
       "first": 48,
       "frames": 24,
-      "fps": 24.0,
+      "fps": 24,
       "duration": 1,
       "loop": true
     },
@@ -48,7 +48,7 @@
       "source": "Egyptian assembly",
       "first": 72,
       "frames": 18,
-      "fps": 24.0,
+      "fps": 24,
       "duration": 0.75,
       "loop": true
     },
@@ -57,7 +57,7 @@
       "source": "Egyptian assembly",
       "first": 90,
       "frames": 31,
-      "fps": 24.0,
+      "fps": 24,
       "duration": 1.25,
       "loop": false
     },
@@ -66,7 +66,7 @@
       "source": "Egyptian assembly",
       "first": 121,
       "frames": 31,
-      "fps": 24.0,
+      "fps": 24,
       "duration": 1.25,
       "loop": false
     }
@@ -94,7 +94,7 @@
         ]
       },
       "vat": {
-        "file": "lod0.vat",
+        "file": "lod0.vat.gz",
         "width": 4096,
         "height": 395,
         "rowStride": 10640
@@ -119,7 +119,7 @@
         ]
       },
       "vat": {
-        "file": "lod1.vat",
+        "file": "lod1.vat.gz",
         "width": 4096,
         "height": 260,
         "rowStride": 6990

@@ -30,7 +30,7 @@
       "source": "Idle_Loop",
       "first": 0,
       "frames": 50,
-      "fps": 20.0,
+      "fps": 20,
       "duration": 2.5,
       "loop": true
     },
@@ -39,7 +39,7 @@
       "source": "Idle_Loop",
       "first": 50,
       "frames": 50,
-      "fps": 20.0,
+      "fps": 20,
       "duration": 2.5,
       "loop": true
     },
@@ -48,7 +48,7 @@
       "source": "Idle_Loop",
       "first": 100,
       "frames": 50,
-      "fps": 20.0,
+      "fps": 20,
       "duration": 2.5,
       "loop": true
     },
@@ -75,7 +75,7 @@
       "source": "Idle_Loop",
       "first": 232,
       "frames": 50,
-      "fps": 20.0,
+      "fps": 20,
       "duration": 2.5,
       "loop": true
     }
@@ -103,7 +103,7 @@
         ]
       },
       "vat": {
-        "file": "lod0.vat",
+        "file": "lod0.vat.gz",
         "width": 4096,
         "height": 525,
         "rowStride": 7612
@@ -128,7 +128,7 @@
         ]
       },
       "vat": {
-        "file": "lod1.vat",
+        "file": "lod1.vat.gz",
         "width": 4096,
         "height": 330,
         "rowStride": 4792

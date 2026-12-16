@@ -30,7 +30,7 @@
       "source": "@ride",
       "first": 0,
       "frames": 24,
-      "fps": 30.0,
+      "fps": 30,
       "duration": 0.8,
       "loop": true
     },
@@ -39,7 +39,7 @@
       "source": "@ride",
       "first": 24,
       "frames": 24,
-      "fps": 30.0,
+      "fps": 30,
       "duration": 0.8,
       "loop": true
     },
@@ -48,7 +48,7 @@
       "source": "@ride",
       "first": 48,
       "frames": 25,
-      "fps": 30.0,
+      "fps": 30,
       "duration": 0.8,
       "loop": false
     },
@@ -66,7 +66,7 @@
       "source": "@ride",
       "first": 147,
       "frames": 24,
-      "fps": 30.0,
+      "fps": 30,
       "duration": 0.8,
       "loop": true
     }
@@ -94,7 +94,7 @@
         ]
       },
       "vat": {
-        "file": "lod0.vat",
+        "file": "lod0.vat.gz",
         "width": 4096,
         "height": 785,
         "rowStride": 18802
@@ -119,7 +119,7 @@
         ]
       },
       "vat": {
-        "file": "lod1.vat",
+        "file": "lod1.vat.gz",
         "width": 4096,
         "height": 519,
         "rowStride": 12410

@@ -30,7 +30,7 @@
       "source": "Idle_Loop",
       "first": 0,
       "frames": 35,
-      "fps": 14.0,
+      "fps": 14,
       "duration": 2.5,
       "loop": true
     },
@@ -102,8 +102,8 @@
       "source": "@build",
       "first": 186,
       "frames": 14,
-      "fps": 14.0,
-      "duration": 1.0,
+      "fps": 14,
+      "duration": 1,
       "loop": true
     },
     {
@@ -139,7 +139,7 @@
         ]
       },
       "vat": {
-        "file": "lod0.vat",
+        "file": "lod0.vat.gz",
         "width": 4096,
         "height": 280,
         "rowStride": 5224
@@ -164,7 +164,7 @@
         ]
       },
       "vat": {
-        "file": "lod1.vat",
+        "file": "lod1.vat.gz",
         "width": 3240,
         "height": 219,
         "rowStride": 3240

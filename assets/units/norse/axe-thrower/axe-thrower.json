@@ -48,7 +48,7 @@
       "source": "Spell_Simple_Shoot",
       "first": 66,
       "frames": 16,
-      "fps": 30.0,
+      "fps": 30,
       "duration": 0.5,
       "loop": false
     },
@@ -82,7 +82,7 @@
         ]
       },
       "vat": {
-        "file": "lod0.vat",
+        "file": "lod0.vat.gz",
         "width": 3826,
         "height": 156,
         "rowStride": 3826
@@ -107,7 +107,7 @@
         ]
       },
       "vat": {
-        "file": "lod1.vat",
+        "file": "lod1.vat.gz",
         "width": 2264,
         "height": 156,
         "rowStride": 2264
