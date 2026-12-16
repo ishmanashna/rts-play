@@ -1,0 +1,18 @@
+{
+  "text": "Γαῖα σχίζεται.",
+  "voice": "nPczCjzI2devNBz1zQrb",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:33:29.625471+00:00",
+  "request_id": "DuPwzSJDNzGjX0cWZbvf",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Poseidon",
+  "god_id": "poseidon",
+  "cue": "Earthsplitter",
+  "language": "Ancient Greek",
+  "original_line": "Γαῖα σχίζεται.",
+  "english_translation": "The earth splits apart."
+}

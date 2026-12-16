@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "type": "unit",
+  "id": "veteran-scorched",
+  "units": "metres",
+  "up": "+Y",
+  "forward": "+Z",
+  "material": {
+    "albedo": "albedo.png",
+    "teamMask": {
+      "file": "team-mask.png",
+      "channel": "r"
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.748046875,
+      -0.47998046875,
+      -2.1484375
+    ],
+    "max": [
+      0.8623046875,
+      2.03515625,
+      1.6083984375
+    ]
+  },
+  "clips": [
+    {
+      "name": "idle",
+      "source": "Idle_Loop",
+      "first": 0,
+      "frames": 50,
+      "fps": 20.0,
+      "duration": 2.5,
+      "loop": true
+    },
+    {
+      "name": "walk",
+      "source": "Walk_Loop",
+      "first": 50,
+      "frames": 27,
+      "fps": 20.25,
+      "duration": 1.3333333333333333,
+      "loop": true
+    },
+    {
+      "name": "run",
+      "source": "Jog_Fwd_Loop",
+      "first": 77,
+      "frames": 19,
+      "fps": 20.35714320382294,
+      "duration": 0.9333333174387614,
+      "loop": true
+    },
+    {
+      "name": "attack",
+      "source": "Sword_Attack",
+      "first": 96,
+      "frames": 32,
+      "fps": 20.21739172349581,
+      "duration": 1.5333333015441895,
+      "loop": false
+    },
+    {
+      "name": "death",
+      "source": "Death01",
+      "first": 128,
+      "frames": 50,
+      "fps": 20.416665855381257,
+      "duration": 2.4000000953674316,
+      "loop": false
+    }
+  ],
+  "clipAliases": {
+    "die": "death"
+  },
+  "lods": [
+    {
+      "level": 0,
+      "model": "lod0.glb",
+      "vertices": 2460,
+      "triangles": 2300,
+      "minPixels": 36,
+      "bounds": {
+        "min": [
+          -0.748046875,
+          -0.47998046875,
+          -2.1484375
+        ],
+        "max": [
+          0.8623046875,
+          2.03515625,
+          1.6083984375
+        ]
+      },
+      "vat": {
+        "file": "../veteran/lod0.vat",
+        "width": 4096,
+        "height": 214,
+        "rowStride": 4920
+      }
+    },
+    {
+      "level": 1,
+      "model": "lod1.glb",
+      "vertices": 1581,
+      "triangles": 1265,
+      "minPixels": 0,
+      "bounds": {
+        "min": [
+          -0.748046875,
+          -0.48046875,
+          -2.1484375
+        ],
+        "max": [
+          0.8623046875,
+          2.03515625,
+          1.6083984375
+        ]
+      },
+      "vat": {
+        "file": "../veteran/lod1.vat",
+        "width": 3162,
+        "height": 178,
+        "rowStride": 3162
+      }
+    }
+  ],
+  "icon": "icon.png"
+}

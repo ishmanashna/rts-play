@@ -1,0 +1,18 @@
+{
+  "text": "Vərəθraγna vīδāiti.",
+  "voice": "IKne3meq5aSn9XLyUdCD",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:41:07.689933+00:00",
+  "request_id": "Iwqr6fIjUtE2TM7FX2OI",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Mithra",
+  "god_id": "mithra",
+  "cue": "Sun-Rider's Mace",
+  "language": "Avestan",
+  "original_line": "Vərəθraγna vīδāiti.",
+  "english_translation": "Victory breaks through."
+}

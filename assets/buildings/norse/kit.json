@@ -1,0 +1,1634 @@
+{
+  "schema": 1,
+  "type": "building-kit",
+  "model": "kit.glb",
+  "teamMask": {
+    "attribute": "COLOR_0",
+    "channel": "a",
+    "reference": [
+      0.065,
+      0.29,
+      0.72
+    ]
+  },
+  "nodes": {
+    "town_centre__foundation": {
+      "node": "town_centre__foundation",
+      "triangles": 1904,
+      "size": [
+        7.967431316375732,
+        0.6069297260836026,
+        9.220000000000002
+      ]
+    },
+    "town_centre__scaffold": {
+      "node": "town_centre__scaffold",
+      "triangles": 6196,
+      "size": [
+        8.984000133514405,
+        4.13,
+        10.207381969451905
+      ]
+    },
+    "town_centre__walls": {
+      "node": "town_centre__walls",
+      "triangles": 5112,
+      "size": [
+        8.53,
+        3.42,
+        9.220000000000002
+      ]
+    },
+    "town_centre__roof": {
+      "node": "town_centre__roof",
+      "triangles": 7869,
+      "size": [
+        9.84856177777778,
+        7.878684997558594,
+        11.150688171386719
+      ]
+    },
+    "town_centre": {
+      "node": "town_centre",
+      "triangles": 8483,
+      "size": [
+        9.84856177777778,
+        7.878684997558594,
+        11.150688171386719
+      ],
+      "icon": "town_centre.png",
+      "stageNodes": {
+        "foundation": "town_centre__foundation",
+        "scaffold": "town_centre__scaffold",
+        "walls": "town_centre__walls",
+        "roof": "town_centre__roof",
+        "complete": "town_centre",
+        "damaged": "town_centre__damaged",
+        "burning": "town_centre__burning",
+        "collapsing": "town_centre__collapsing",
+        "rubble": "town_centre__rubble"
+      },
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      }
+    },
+    "town_centre__damaged": {
+      "node": "town_centre__damaged",
+      "triangles": 8656,
+      "size": [
+        9.84856177777778,
+        7.878684997558594,
+        11.150688171386719
+      ]
+    },
+    "town_centre__burning": {
+      "node": "town_centre__burning",
+      "triangles": 9238,
+      "size": [
+        9.84856177777778,
+        7.878684997558594,
+        11.150688171386719
+      ]
+    },
+    "town_centre__collapsing": {
+      "node": "town_centre__collapsing",
+      "triangles": 5028,
+      "size": [
+        9.132548873615264,
+        2.223,
+        9.543800000000001
+      ]
+    },
+    "town_centre__rubble": {
+      "node": "town_centre__rubble",
+      "triangles": 2716,
+      "size": [
+        9.156472443740443,
+        0.9694885015487671,
+        9.520044765472413
+      ]
+    },
+    "house__foundation": {
+      "node": "house__foundation",
+      "triangles": 644,
+      "size": [
+        3.1700000000000004,
+        0.3431260484813849,
+        3.72
+      ]
+    },
+    "house__scaffold": {
+      "node": "house__scaffold",
+      "triangles": 3188,
+      "size": [
+        3.9151999088287353,
+        2.23,
+        4.426432892227172
+      ]
+    },
+    "house__walls": {
+      "node": "house__walls",
+      "triangles": 2188,
+      "size": [
+        3.41,
+        1.8,
+        4.205
+      ]
+    },
+    "house__roof": {
+      "node": "house__roof",
+      "triangles": 3336,
+      "size": [
+        4.029510204081633,
+        4.042544364929199,
+        4.629943075180053
+      ]
+    },
+    "house": {
+      "node": "house",
+      "triangles": 3560,
+      "size": [
+        4.029510204081633,
+        4.042544364929199,
+        4.754943132400513
+      ],
+      "icon": "house.png",
+      "stageNodes": {
+        "foundation": "house__foundation",
+        "scaffold": "house__scaffold",
+        "walls": "house__walls",
+        "roof": "house__roof",
+        "complete": "house",
+        "damaged": "house__damaged",
+        "burning": "house__burning",
+        "collapsing": "house__collapsing",
+        "rubble": "house__rubble"
+      },
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      }
+    },
+    "house__damaged": {
+      "node": "house__damaged",
+      "triangles": 3624,
+      "size": [
+        4.029510204081633,
+        4.042544364929199,
+        4.754943132400513
+      ]
+    },
+    "house__burning": {
+      "node": "house__burning",
+      "triangles": 4166,
+      "size": [
+        4.029510204081633,
+        4.042544364929199,
+        4.754943132400513
+      ]
+    },
+    "house__collapsing": {
+      "node": "house__collapsing",
+      "triangles": 2444,
+      "size": [
+        4.925697459083722,
+        1.1700000000000002,
+        4.421
+      ]
+    },
+    "house__rubble": {
+      "node": "house__rubble",
+      "triangles": 980,
+      "size": [
+        4.209954261779785,
+        0.9495173692703247,
+        3.8208476605691972
+      ]
+    },
+    "storehouse__foundation": {
+      "node": "storehouse__foundation",
+      "triangles": 532,
+      "size": [
+        3.6255193948745728,
+        0.25948857927037744,
+        2.9544146102863165
+      ]
+    },
+    "storehouse__scaffold": {
+      "node": "storehouse__scaffold",
+      "triangles": 1856,
+      "size": [
+        5.604799904251099,
+        3.36,
+        4.950683183670044
+      ]
+    },
+    "storehouse__walls": {
+      "node": "storehouse__walls",
+      "triangles": 832,
+      "size": [
+        3.2199999999999998,
+        3.36,
+        2.61
+      ]
+    },
+    "storehouse__roof": {
+      "node": "storehouse__roof",
+      "triangles": 876,
+      "size": [
+        3.480000138282776,
+        3.505000114440918,
+        2.830000102519989
+      ]
+    },
+    "storehouse": {
+      "node": "storehouse",
+      "triangles": 1522,
+      "size": [
+        5.232535547581332,
+        3.505000114440918,
+        4.298794746398926
+      ],
+      "icon": "storehouse.png",
+      "stageNodes": {
+        "foundation": "storehouse__foundation",
+        "scaffold": "storehouse__scaffold",
+        "walls": "storehouse__walls",
+        "roof": "storehouse__roof",
+        "complete": "storehouse",
+        "damaged": "storehouse__damaged",
+        "burning": "storehouse__burning",
+        "collapsing": "storehouse__collapsing",
+        "rubble": "storehouse__rubble"
+      },
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      }
+    },
+    "storehouse__damaged": {
+      "node": "storehouse__damaged",
+      "triangles": 1690,
+      "size": [
+        5.232535547581332,
+        3.505000114440918,
+        4.298794746398926
+      ]
+    },
+    "storehouse__burning": {
+      "node": "storehouse__burning",
+      "triangles": 2268,
+      "size": [
+        5.232535547581332,
+        3.505000114440918,
+        4.298794746398926
+      ]
+    },
+    "storehouse__collapsing": {
+      "node": "storehouse__collapsing",
+      "triangles": 1240,
+      "size": [
+        5.992840559768677,
+        2.184,
+        4.325814330359175
+      ]
+    },
+    "storehouse__rubble": {
+      "node": "storehouse__rubble",
+      "triangles": 952,
+      "size": [
+        6.8686535358428955,
+        0.8903870582580566,
+        4.77477765083313
+      ]
+    },
+    "mining_camp__foundation": {
+      "node": "mining_camp__foundation",
+      "triangles": 560,
+      "size": [
+        3.0900000000000003,
+        0.3912776961469984,
+        2.9099999999999997
+      ]
+    },
+    "mining_camp__scaffold": {
+      "node": "mining_camp__scaffold",
+      "triangles": 1740,
+      "size": [
+        4.375999994277954,
+        2.33,
+        4.690851402282714
+      ]
+    },
+    "mining_camp__walls": {
+      "node": "mining_camp__walls",
+      "triangles": 740,
+      "size": [
+        3.0900000000000003,
+        2.234999895095825,
+        3.42
+      ]
+    },
+    "mining_camp__roof": {
+      "node": "mining_camp__roof",
+      "triangles": 1630,
+      "size": [
+        3.450000047683716,
+        3.06499981880188,
+        3.5245001029968264
+      ]
+    },
+    "mining_camp": {
+      "node": "mining_camp",
+      "triangles": 2122,
+      "size": [
+        4.186355147616034,
+        3.06499981880188,
+        4.1984944343566895
+      ],
+      "icon": "mining_camp.png",
+      "stageNodes": {
+        "foundation": "mining_camp__foundation",
+        "scaffold": "mining_camp__scaffold",
+        "walls": "mining_camp__walls",
+        "roof": "mining_camp__roof",
+        "complete": "mining_camp",
+        "damaged": "mining_camp__damaged",
+        "burning": "mining_camp__burning",
+        "collapsing": "mining_camp__collapsing",
+        "rubble": "mining_camp__rubble"
+      },
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      }
+    },
+    "mining_camp__damaged": {
+      "node": "mining_camp__damaged",
+      "triangles": 2212,
+      "size": [
+        4.1554304767857335,
+        3.06499981880188,
+        4.1984944343566895
+      ]
+    },
+    "mining_camp__burning": {
+      "node": "mining_camp__burning",
+      "triangles": 2780,
+      "size": [
+        4.202119840653575,
+        3.06499981880188,
+        4.241925062943517
+      ]
+    },
+    "mining_camp__collapsing": {
+      "node": "mining_camp__collapsing",
+      "triangles": 1000,
+      "size": [
+        3.963340484237671,
+        1.4040000000000001,
+        4.741838884353637
+      ]
+    },
+    "mining_camp__rubble": {
+      "node": "mining_camp__rubble",
+      "triangles": 924,
+      "size": [
+        4.107225645983783,
+        0.9547327756881714,
+        4.313365220922955
+      ]
+    },
+    "mill__foundation": {
+      "node": "mill__foundation",
+      "triangles": 176,
+      "size": [
+        4.261977361703721,
+        0.33,
+        3.9088515903285366
+      ]
+    },
+    "mill__scaffold": {
+      "node": "mill__scaffold",
+      "triangles": 1748,
+      "size": [
+        5.171599884033203,
+        2.43,
+        4.724441199493408
+      ]
+    },
+    "mill__walls": {
+      "node": "mill__walls",
+      "triangles": 748,
+      "size": [
+        4.26,
+        2.2199999999999998,
+        3.6198383383535675
+      ]
+    },
+    "mill__roof": {
+      "node": "mill__roof",
+      "triangles": 896,
+      "size": [
+        4.26,
+        3.64,
+        3.645
+      ]
+    },
+    "mill": {
+      "node": "mill",
+      "triangles": 1290,
+      "size": [
+        4.672510860027913,
+        3.64,
+        4.06559424837354
+      ],
+      "icon": "mill.png",
+      "stageNodes": {
+        "foundation": "mill__foundation",
+        "scaffold": "mill__scaffold",
+        "walls": "mill__walls",
+        "roof": "mill__roof",
+        "complete": "mill",
+        "damaged": "mill__damaged",
+        "burning": "mill__burning",
+        "collapsing": "mill__collapsing",
+        "rubble": "mill__rubble"
+      },
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      }
+    },
+    "mill__damaged": {
+      "node": "mill__damaged",
+      "triangles": 1430,
+      "size": [
+        4.911089916229248,
+        3.64,
+        4.1631899400544485
+      ]
+    },
+    "mill__burning": {
+      "node": "mill__burning",
+      "triangles": 2014,
+      "size": [
+        5.106159467697143,
+        3.64,
+        4.247978500921758
+      ]
+    },
+    "mill__collapsing": {
+      "node": "mill__collapsing",
+      "triangles": 1004,
+      "size": [
+        4.688328137840012,
+        1.4429999999999998,
+        5.311216592788696
+      ]
+    },
+    "mill__rubble": {
+      "node": "mill__rubble",
+      "triangles": 568,
+      "size": [
+        6.685389995574951,
+        0.9407302141189575,
+        4.769474615984852
+      ]
+    },
+    "farm__foundation": {
+      "node": "farm__foundation",
+      "triangles": 308,
+      "size": [
+        4.32,
+        0.2607920467853546,
+        4.07
+      ]
+    },
+    "farm__scaffold": {
+      "node": "farm__scaffold",
+      "triangles": 1360,
+      "size": [
+        4.812331066399791,
+        1.08,
+        4.8421443067000585
+      ]
+    },
+    "farm__walls": {
+      "node": "farm__walls",
+      "triangles": 420,
+      "size": [
+        4.628533252026889,
+        0.49,
+        4.285436486740844
+      ]
+    },
+    "farm__roof": {
+      "node": "farm__roof",
+      "triangles": 1980,
+      "size": [
+        4.628533252026889,
+        0.61,
+        4.285436486740844
+      ]
+    },
+    "farm": {
+      "node": "farm",
+      "triangles": 2148,
+      "size": [
+        4.628533252026889,
+        0.61,
+        4.285436486740844
+      ],
+      "icon": "farm.png",
+      "stageNodes": {
+        "foundation": "farm__foundation",
+        "scaffold": "farm__scaffold",
+        "walls": "farm__walls",
+        "roof": "farm__roof",
+        "complete": "farm",
+        "damaged": "farm__damaged",
+        "burning": "farm__burning",
+        "collapsing": "farm__collapsing",
+        "rubble": "farm__rubble"
+      },
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      }
+    },
+    "farm__damaged": {
+      "node": "farm__damaged",
+      "triangles": 2288,
+      "size": [
+        4.628533252026889,
+        0.61,
+        4.285436486740844
+      ]
+    },
+    "farm__burning": {
+      "node": "farm__burning",
+      "triangles": 2872,
+      "size": [
+        4.628533252026889,
+        1.658917462248312,
+        4.337278183500596
+      ]
+    },
+    "farm__collapsing": {
+      "node": "farm__collapsing",
+      "triangles": 812,
+      "size": [
+        5.480666294627841,
+        0.7590235471725464,
+        5.2827629386510955
+      ]
+    },
+    "farm__rubble": {
+      "node": "farm__rubble",
+      "triangles": 672,
+      "size": [
+        5.978036466376897,
+        0.988498330116272,
+        5.791331595737818
+      ]
+    },
+    "barracks__foundation": {
+      "node": "barracks__foundation",
+      "triangles": 1036,
+      "size": [
+        6.52,
+        0.2986800888832487,
+        5.64
+      ]
+    },
+    "barracks__scaffold": {
+      "node": "barracks__scaffold",
+      "triangles": 3552,
+      "size": [
+        6.669999847412109,
+        3.7700000000000005,
+        6.530268001556396
+      ]
+    },
+    "barracks__walls": {
+      "node": "barracks__walls",
+      "triangles": 2540,
+      "size": [
+        6.52,
+        3.7700000000000005,
+        5.64
+      ]
+    },
+    "barracks__roof": {
+      "node": "barracks__roof",
+      "triangles": 2596,
+      "size": [
+        6.535000095367431,
+        3.7700000000000005,
+        5.64
+      ]
+    },
+    "barracks": {
+      "node": "barracks",
+      "triangles": 3902,
+      "size": [
+        6.535000095367431,
+        3.7700000000000005,
+        5.64
+      ],
+      "icon": "barracks.png",
+      "stageNodes": {
+        "foundation": "barracks__foundation",
+        "scaffold": "barracks__scaffold",
+        "walls": "barracks__walls",
+        "roof": "barracks__roof",
+        "complete": "barracks",
+        "damaged": "barracks__damaged",
+        "burning": "barracks__burning",
+        "collapsing": "barracks__collapsing",
+        "rubble": "barracks__rubble"
+      },
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      }
+    },
+    "barracks__damaged": {
+      "node": "barracks__damaged",
+      "triangles": 4098,
+      "size": [
+        6.535000095367431,
+        3.7700000000000005,
+        5.64
+      ]
+    },
+    "barracks__burning": {
+      "node": "barracks__burning",
+      "triangles": 4360,
+      "size": [
+        6.535000095367431,
+        3.7700000000000005,
+        5.64
+      ]
+    },
+    "barracks__collapsing": {
+      "node": "barracks__collapsing",
+      "triangles": 2606,
+      "size": [
+        6.9121,
+        2.4505000000000003,
+        5.902005594305612
+      ]
+    },
+    "barracks__rubble": {
+      "node": "barracks__rubble",
+      "triangles": 1568,
+      "size": [
+        6.52,
+        0.9446754455566406,
+        5.735702020365274
+      ]
+    },
+    "archery_range__foundation": {
+      "node": "archery_range__foundation",
+      "triangles": 756,
+      "size": [
+        5.31,
+        0.28277322524238974,
+        4.324264203806463
+      ]
+    },
+    "archery_range__scaffold": {
+      "node": "archery_range__scaffold",
+      "triangles": 2296,
+      "size": [
+        5.719999925613402,
+        2.9,
+        5.107159872055053
+      ]
+    },
+    "archery_range__walls": {
+      "node": "archery_range__walls",
+      "triangles": 1284,
+      "size": [
+        5.31,
+        2.9,
+        2.75
+      ]
+    },
+    "archery_range__roof": {
+      "node": "archery_range__roof",
+      "triangles": 1338,
+      "size": [
+        5.429999914169311,
+        3.1549999713897705,
+        2.800000001192093
+      ]
+    },
+    "archery_range": {
+      "node": "archery_range",
+      "triangles": 2478,
+      "size": [
+        5.429999914169311,
+        3.1549999713897705,
+        4.0695
+      ],
+      "icon": "archery_range.png",
+      "stageNodes": {
+        "foundation": "archery_range__foundation",
+        "scaffold": "archery_range__scaffold",
+        "walls": "archery_range__walls",
+        "roof": "archery_range__roof",
+        "complete": "archery_range",
+        "damaged": "archery_range__damaged",
+        "burning": "archery_range__burning",
+        "collapsing": "archery_range__collapsing",
+        "rubble": "archery_range__rubble"
+      },
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      }
+    },
+    "archery_range__damaged": {
+      "node": "archery_range__damaged",
+      "triangles": 2646,
+      "size": [
+        5.429999914169311,
+        3.1549999713897705,
+        4.331961743377066
+      ]
+    },
+    "archery_range__burning": {
+      "node": "archery_range__burning",
+      "triangles": 3224,
+      "size": [
+        5.474006078594632,
+        3.1549999713897705,
+        4.070183664302171
+      ]
+    },
+    "archery_range__collapsing": {
+      "node": "archery_range__collapsing",
+      "triangles": 1704,
+      "size": [
+        5.862,
+        1.885,
+        5.0412062149047845
+      ]
+    },
+    "archery_range__rubble": {
+      "node": "archery_range__rubble",
+      "triangles": 1176,
+      "size": [
+        7.048950433731079,
+        1.019808053970337,
+        5.856565017700195
+      ]
+    },
+    "stable__foundation": {
+      "node": "stable__foundation",
+      "triangles": 896,
+      "size": [
+        5.999999999999999,
+        0.31523655976121306,
+        3.841787293902946
+      ]
+    },
+    "stable__scaffold": {
+      "node": "stable__scaffold",
+      "triangles": 3420,
+      "size": [
+        6.411200053787232,
+        2.6,
+        4.9149116420745855
+      ]
+    },
+    "stable__walls": {
+      "node": "stable__walls",
+      "triangles": 2408,
+      "size": [
+        5.999999999999999,
+        2.17,
+        3.934999957084656
+      ]
+    },
+    "stable__roof": {
+      "node": "stable__roof",
+      "triangles": 2466,
+      "size": [
+        6.28000020980835,
+        3.365000009536743,
+        4.259999990463257
+      ]
+    },
+    "stable": {
+      "node": "stable",
+      "triangles": 2830,
+      "size": [
+        6.28000020980835,
+        3.365000009536743,
+        4.259999990463257
+      ],
+      "icon": "stable.png",
+      "stageNodes": {
+        "foundation": "stable__foundation",
+        "scaffold": "stable__scaffold",
+        "walls": "stable__walls",
+        "roof": "stable__roof",
+        "complete": "stable",
+        "damaged": "stable__damaged",
+        "burning": "stable__burning",
+        "collapsing": "stable__collapsing",
+        "rubble": "stable__rubble"
+      },
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      }
+    },
+    "stable__damaged": {
+      "node": "stable__damaged",
+      "triangles": 2998,
+      "size": [
+        6.28000020980835,
+        3.365000009536743,
+        4.259999990463257
+      ]
+    },
+    "stable__burning": {
+      "node": "stable__burning",
+      "triangles": 3574,
+      "size": [
+        6.28000020980835,
+        3.365000009536743,
+        4.598509073257446
+      ]
+    },
+    "stable__collapsing": {
+      "node": "stable__collapsing",
+      "triangles": 2648,
+      "size": [
+        6.4603,
+        1.4105,
+        5.70928168296814
+      ]
+    },
+    "stable__rubble": {
+      "node": "stable__rubble",
+      "triangles": 1344,
+      "size": [
+        5.999999999999999,
+        0.9161959886550903,
+        4.4710423946380615
+      ]
+    },
+    "temple__foundation": {
+      "node": "temple__foundation",
+      "triangles": 1680,
+      "size": [
+        6.369999999999999,
+        0.5244649532121596,
+        8.09
+      ]
+    },
+    "temple__scaffold": {
+      "node": "temple__scaffold",
+      "triangles": 7176,
+      "size": [
+        6.929599911499023,
+        5.98,
+        8.201
+      ]
+    },
+    "temple__walls": {
+      "node": "temple__walls",
+      "triangles": 6104,
+      "size": [
+        6.369999999999999,
+        5.98,
+        8.09
+      ]
+    },
+    "temple__roof": {
+      "node": "temple__roof",
+      "triangles": 10201,
+      "size": [
+        6.789999961853027,
+        9.229680061340332,
+        8.837175941467285
+      ]
+    },
+    "temple": {
+      "node": "temple",
+      "triangles": 10925,
+      "size": [
+        6.789999961853027,
+        9.229680061340332,
+        8.837175941467285
+      ],
+      "icon": "temple.png",
+      "stageNodes": {
+        "foundation": "temple__foundation",
+        "scaffold": "temple__scaffold",
+        "walls": "temple__walls",
+        "roof": "temple__roof",
+        "complete": "temple",
+        "damaged": "temple__damaged",
+        "burning": "temple__burning",
+        "collapsing": "temple__collapsing",
+        "rubble": "temple__rubble"
+      },
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      }
+    },
+    "temple__damaged": {
+      "node": "temple__damaged",
+      "triangles": 10952,
+      "size": [
+        6.789999961853027,
+        9.229680061340332,
+        8.837175941467285
+      ]
+    },
+    "temple__burning": {
+      "node": "temple__burning",
+      "triangles": 11440,
+      "size": [
+        6.789999961853027,
+        9.229680061340332,
+        8.837175941467285
+      ]
+    },
+    "temple__collapsing": {
+      "node": "temple__collapsing",
+      "triangles": 4320,
+      "size": [
+        7.0643685436248775,
+        2.028,
+        8.3994
+      ]
+    },
+    "temple__rubble": {
+      "node": "temple__rubble",
+      "triangles": 2296,
+      "size": [
+        6.604853872582317,
+        1.0191452503204346,
+        8.844907512664795
+      ]
+    },
+    "blacksmith__foundation": {
+      "node": "blacksmith__foundation",
+      "triangles": 756,
+      "size": [
+        4.4399999999999995,
+        0.32953063100710644,
+        3.96
+      ]
+    },
+    "blacksmith__scaffold": {
+      "node": "blacksmith__scaffold",
+      "triangles": 3960,
+      "size": [
+        4.670000047683716,
+        3.33,
+        4.997038393020629
+      ]
+    },
+    "blacksmith__walls": {
+      "node": "blacksmith__walls",
+      "triangles": 2948,
+      "size": [
+        4.4399999999999995,
+        3.33,
+        3.99
+      ]
+    },
+    "blacksmith__roof": {
+      "node": "blacksmith__roof",
+      "triangles": 3664,
+      "size": [
+        4.48,
+        4.4,
+        4.154999933242798
+      ]
+    },
+    "blacksmith": {
+      "node": "blacksmith",
+      "triangles": 4086,
+      "size": [
+        4.48,
+        4.4,
+        4.274296843160961
+      ],
+      "icon": "blacksmith.png",
+      "stageNodes": {
+        "foundation": "blacksmith__foundation",
+        "scaffold": "blacksmith__scaffold",
+        "walls": "blacksmith__walls",
+        "roof": "blacksmith__roof",
+        "complete": "blacksmith",
+        "damaged": "blacksmith__damaged",
+        "burning": "blacksmith__burning",
+        "collapsing": "blacksmith__collapsing",
+        "rubble": "blacksmith__rubble"
+      },
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      }
+    },
+    "blacksmith__damaged": {
+      "node": "blacksmith__damaged",
+      "triangles": 4226,
+      "size": [
+        4.48,
+        4.4,
+        4.274296843160961
+      ]
+    },
+    "blacksmith__burning": {
+      "node": "blacksmith__burning",
+      "triangles": 4804,
+      "size": [
+        4.48,
+        4.4,
+        4.274296843160961
+      ]
+    },
+    "blacksmith__collapsing": {
+      "node": "blacksmith__collapsing",
+      "triangles": 3132,
+      "size": [
+        5.538240606307983,
+        2.1645000000000003,
+        4.54540140179798
+      ]
+    },
+    "blacksmith__rubble": {
+      "node": "blacksmith__rubble",
+      "triangles": 1120,
+      "size": [
+        5.540038748105459,
+        0.7943111658096313,
+        4.3313462352752685
+      ]
+    },
+    "hall__foundation": {
+      "node": "hall__foundation",
+      "triangles": 1036,
+      "size": [
+        5.05,
+        0.4237360072779581,
+        6.3
+      ]
+    },
+    "hall__scaffold": {
+      "node": "hall__scaffold",
+      "triangles": 4416,
+      "size": [
+        5.624000066757201,
+        2.83,
+        6.932997998428345
+      ]
+    },
+    "hall__walls": {
+      "node": "hall__walls",
+      "triangles": 3392,
+      "size": [
+        5.21,
+        2.25,
+        6.665
+      ]
+    },
+    "hall__roof": {
+      "node": "hall__roof",
+      "triangles": 5041,
+      "size": [
+        5.510000228881836,
+        5.181030750274658,
+        7.728894233703613
+      ]
+    },
+    "hall": {
+      "node": "hall",
+      "triangles": 5145,
+      "size": [
+        5.510000228881836,
+        5.181030750274658,
+        7.728894233703613
+      ],
+      "icon": "hall.png",
+      "stageNodes": {
+        "foundation": "hall__foundation",
+        "scaffold": "hall__scaffold",
+        "walls": "hall__walls",
+        "roof": "hall__roof",
+        "complete": "hall",
+        "damaged": "hall__damaged",
+        "burning": "hall__burning",
+        "collapsing": "hall__collapsing",
+        "rubble": "hall__rubble"
+      },
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      }
+    },
+    "hall__damaged": {
+      "node": "hall__damaged",
+      "triangles": 5228,
+      "size": [
+        5.510000228881836,
+        5.181030750274658,
+        7.728894233703613
+      ]
+    },
+    "hall__burning": {
+      "node": "hall__burning",
+      "triangles": 5760,
+      "size": [
+        5.510000228881836,
+        5.181030750274658,
+        7.728894233703613
+      ]
+    },
+    "hall__collapsing": {
+      "node": "hall__collapsing",
+      "triangles": 3300,
+      "size": [
+        5.6475,
+        1.4625000000000001,
+        6.875
+      ]
+    },
+    "hall__rubble": {
+      "node": "hall__rubble",
+      "triangles": 1568,
+      "size": [
+        5.05,
+        0.938194990158081,
+        6.3
+      ]
+    },
+    "tower__foundation": {
+      "node": "tower__foundation",
+      "triangles": 560,
+      "size": [
+        3.0500000000000003,
+        1.0903597290792515,
+        3.12
+      ]
+    },
+    "tower__scaffold": {
+      "node": "tower__scaffold",
+      "triangles": 3096,
+      "size": [
+        3.264599943161011,
+        4.49,
+        3.6921489810943604
+      ]
+    },
+    "tower__walls": {
+      "node": "tower__walls",
+      "triangles": 2048,
+      "size": [
+        3.0500000000000003,
+        4.49,
+        3.265
+      ]
+    },
+    "tower__roof": {
+      "node": "tower__roof",
+      "triangles": 3512,
+      "size": [
+        3.0500000000000003,
+        4.49,
+        3.265
+      ]
+    },
+    "tower": {
+      "node": "tower",
+      "triangles": 4102,
+      "size": [
+        3.0500000000000003,
+        4.989573001861572,
+        3.265
+      ],
+      "icon": "tower.png",
+      "stageNodes": {
+        "foundation": "tower__foundation",
+        "scaffold": "tower__scaffold",
+        "walls": "tower__walls",
+        "roof": "tower__roof",
+        "complete": "tower",
+        "damaged": "tower__damaged",
+        "burning": "tower__burning",
+        "collapsing": "tower__collapsing",
+        "rubble": "tower__rubble"
+      },
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      }
+    },
+    "tower__damaged": {
+      "node": "tower__damaged",
+      "triangles": 4214,
+      "size": [
+        3.0500000000000003,
+        4.989573001861572,
+        3.265
+      ]
+    },
+    "tower__burning": {
+      "node": "tower__burning",
+      "triangles": 4466,
+      "size": [
+        3.0685507441977053,
+        4.989573001861572,
+        3.265
+      ]
+    },
+    "tower__collapsing": {
+      "node": "tower__collapsing",
+      "triangles": 1832,
+      "size": [
+        4.5229344436900965,
+        2.288,
+        3.783964345550537
+      ]
+    },
+    "tower__rubble": {
+      "node": "tower__rubble",
+      "triangles": 840,
+      "size": [
+        4.687530755996704,
+        1.0903597290792515,
+        4.470404028892517
+      ]
+    },
+    "wall_segment__foundation": {
+      "node": "wall_segment__foundation",
+      "triangles": 644,
+      "size": [
+        5.409999999999999,
+        0.3983952720622952,
+        1.5078760528564452
+      ]
+    },
+    "wall_segment__scaffold": {
+      "node": "wall_segment__scaffold",
+      "triangles": 2190,
+      "size": [
+        5.567799882888794,
+        3.0703186043268866,
+        1.9301255449295045
+      ]
+    },
+    "wall_segment__walls": {
+      "node": "wall_segment__walls",
+      "triangles": 1202,
+      "size": [
+        5.409999999999999,
+        3.0703186043268866,
+        1.0299999999999998
+      ]
+    },
+    "wall_segment__roof": {
+      "node": "wall_segment__roof",
+      "triangles": 1362,
+      "size": [
+        5.409999999999999,
+        3.0703186043268866,
+        1.2663241171836852
+      ]
+    },
+    "wall_segment": {
+      "node": "wall_segment",
+      "triangles": 1418,
+      "size": [
+        5.409999999999999,
+        3.0703186043268866,
+        1.3113241171836854
+      ],
+      "icon": "wall_segment.png",
+      "stageNodes": {
+        "foundation": "wall_segment__foundation",
+        "scaffold": "wall_segment__scaffold",
+        "walls": "wall_segment__walls",
+        "roof": "wall_segment__roof",
+        "complete": "wall_segment",
+        "damaged": "wall_segment__damaged",
+        "burning": "wall_segment__burning",
+        "collapsing": "wall_segment__collapsing",
+        "rubble": "wall_segment__rubble"
+      },
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      }
+    },
+    "wall_segment__damaged": {
+      "node": "wall_segment__damaged",
+      "triangles": 1530,
+      "size": [
+        5.409999999999999,
+        3.0703186043268866,
+        1.6081323003768921
+      ]
+    },
+    "wall_segment__burning": {
+      "node": "wall_segment__burning",
+      "triangles": 1934,
+      "size": [
+        5.409999999999999,
+        3.0703186043268866,
+        1.4731421022853346
+      ]
+    },
+    "wall_segment__collapsing": {
+      "node": "wall_segment__collapsing",
+      "triangles": 1064,
+      "size": [
+        6.329164819717407,
+        1.989758108299142,
+        2.5560208023523625
+      ]
+    },
+    "wall_segment__rubble": {
+      "node": "wall_segment__rubble",
+      "triangles": 924,
+      "size": [
+        5.444210958914815,
+        0.8384749889373779,
+        3.175351471857369
+      ]
+    },
+    "gate__foundation": {
+      "node": "gate__foundation",
+      "triangles": 728,
+      "size": [
+        5.3999999999999995,
+        0.5618943116943478,
+        2.1399999999999997
+      ]
+    },
+    "gate__scaffold": {
+      "node": "gate__scaffold",
+      "triangles": 4184,
+      "size": [
+        5.931200044250488,
+        3.070000171661377,
+        3.045100393486023
+      ]
+    },
+    "gate__walls": {
+      "node": "gate__walls",
+      "triangles": 3160,
+      "size": [
+        5.4799999999999995,
+        3.070000171661377,
+        2.375
+      ]
+    },
+    "gate__roof": {
+      "node": "gate__roof",
+      "triangles": 4421,
+      "size": [
+        5.910000324249268,
+        4.523125171661377,
+        3.2680540084838867
+      ]
+    },
+    "gate": {
+      "node": "gate",
+      "triangles": 4881,
+      "size": [
+        5.910000324249268,
+        4.523125171661377,
+        3.2680540084838867
+      ],
+      "icon": "gate.png",
+      "stageNodes": {
+        "foundation": "gate__foundation",
+        "scaffold": "gate__scaffold",
+        "walls": "gate__walls",
+        "roof": "gate__roof",
+        "complete": "gate",
+        "damaged": "gate__damaged",
+        "burning": "gate__burning",
+        "collapsing": "gate__collapsing",
+        "rubble": "gate__rubble"
+      },
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      }
+    },
+    "gate__damaged": {
+      "node": "gate__damaged",
+      "triangles": 4960,
+      "size": [
+        5.910000324249268,
+        4.523125171661377,
+        3.2680540084838867
+      ]
+    },
+    "gate__burning": {
+      "node": "gate__burning",
+      "triangles": 5536,
+      "size": [
+        5.910000324249268,
+        4.523125171661377,
+        3.2680540084838867
+      ]
+    },
+    "gate__collapsing": {
+      "node": "gate__collapsing",
+      "triangles": 2888,
+      "size": [
+        6.125399999999999,
+        1.9955001115798952,
+        2.703399991989136
+      ]
+    },
+    "gate__rubble": {
+      "node": "gate__rubble",
+      "triangles": 1092,
+      "size": [
+        5.3999999999999995,
+        0.9871773719787598,
+        3.8528429271125066
+      ]
+    },
+    "fortress__foundation": {
+      "node": "fortress__foundation",
+      "triangles": 4872,
+      "size": [
+        8.52,
+        0.95,
+        7.699999999999999
+      ]
+    },
+    "fortress__scaffold": {
+      "node": "fortress__scaffold",
+      "triangles": 13104,
+      "size": [
+        8.649200210571289,
+        3.74,
+        8.204830741882324
+      ]
+    },
+    "fortress__walls": {
+      "node": "fortress__walls",
+      "triangles": 12032,
+      "size": [
+        8.52,
+        3.74,
+        7.699999999999999
+      ]
+    },
+    "fortress__roof": {
+      "node": "fortress__roof",
+      "triangles": 14398,
+      "size": [
+        8.52,
+        6.193717002868652,
+        8.105000114440918
+      ]
+    },
+    "fortress": {
+      "node": "fortress",
+      "triangles": 14910,
+      "size": [
+        8.52,
+        7.03,
+        8.105000114440918
+      ],
+      "icon": "fortress.png",
+      "stageNodes": {
+        "foundation": "fortress__foundation",
+        "scaffold": "fortress__scaffold",
+        "walls": "fortress__walls",
+        "roof": "fortress__roof",
+        "complete": "fortress",
+        "damaged": "fortress__damaged",
+        "burning": "fortress__burning",
+        "collapsing": "fortress__collapsing",
+        "rubble": "fortress__rubble"
+      },
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      }
+    },
+    "fortress__damaged": {
+      "node": "fortress__damaged",
+      "triangles": 15054,
+      "size": [
+        8.52,
+        7.03,
+        8.105000114440918
+      ]
+    },
+    "fortress__burning": {
+      "node": "fortress__burning",
+      "triangles": 14782,
+      "size": [
+        8.52,
+        7.03,
+        8.105000114440918
+      ]
+    },
+    "fortress__collapsing": {
+      "node": "fortress__collapsing",
+      "triangles": 9914,
+      "size": [
+        8.906408083693709,
+        2.431,
+        7.810640831312794
+      ]
+    },
+    "fortress__rubble": {
+      "node": "fortress__rubble",
+      "triangles": 5544,
+      "size": [
+        8.52,
+        1.0234373807907104,
+        8.807919597625732
+      ]
+    },
+    "scaffold": {
+      "node": "scaffold",
+      "triangles": 1036,
+      "size": [
+        5.144000057220459,
+        3.08,
+        5.5028345623016355
+      ]
+    },
+    "rubble": {
+      "node": "rubble",
+      "triangles": 532,
+      "size": [
+        5.4350087828639495,
+        0.9037994146347046,
+        4.661243438720703
+      ]
+    }
+  }
+}

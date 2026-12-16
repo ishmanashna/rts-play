@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "type": "unit",
+  "id": "thrall",
+  "units": "metres",
+  "up": "+Y",
+  "forward": "+Z",
+  "material": {
+    "albedo": "albedo.png",
+    "teamMask": {
+      "file": "team-mask.png",
+      "channel": "r"
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.650390625,
+      -0.2158203125,
+      -1.6875
+    ],
+    "max": [
+      0.68994140625,
+      1.9580078125,
+      1.248046875
+    ]
+  },
+  "clips": [
+    {
+      "name": "idle",
+      "source": "Idle_Loop",
+      "first": 0,
+      "frames": 75,
+      "fps": 30.0,
+      "duration": 2.5,
+      "loop": true
+    },
+    {
+      "name": "walk",
+      "source": "Walk_Loop",
+      "first": 75,
+      "frames": 40,
+      "fps": 30.0,
+      "duration": 1.3333333333333333,
+      "loop": true
+    },
+    {
+      "name": "attack",
+      "source": "Sword_Attack",
+      "first": 115,
+      "frames": 47,
+      "fps": 30.000000621961522,
+      "duration": 1.5333333015441895,
+      "loop": false
+    },
+    {
+      "name": "death",
+      "source": "Death01",
+      "first": 162,
+      "frames": 74,
+      "fps": 30.416665458016972,
+      "duration": 2.4000000953674316,
+      "loop": false
+    },
+    {
+      "name": "gather",
+      "source": "@gather",
+      "first": 236,
+      "frames": 48,
+      "fps": 30.0,
+      "duration": 1.6,
+      "loop": true
+    },
+    {
+      "name": "chop",
+      "source": "@chop",
+      "first": 284,
+      "frames": 36,
+      "fps": 30.0,
+      "duration": 1.2,
+      "loop": true
+    },
+    {
+      "name": "mine",
+      "source": "@mine",
+      "first": 320,
+      "frames": 42,
+      "fps": 30.000000000000004,
+      "duration": 1.4,
+      "loop": true
+    },
+    {
+      "name": "build",
+      "source": "@build",
+      "first": 362,
+      "frames": 30,
+      "fps": 30.0,
+      "duration": 1.0,
+      "loop": true
+    },
+    {
+      "name": "carry",
+      "source": "@carry",
+      "first": 392,
+      "frames": 40,
+      "fps": 30.000000000750003,
+      "duration": 1.3333333333,
+      "loop": true
+    }
+  ],
+  "lods": [
+    {
+      "level": 0,
+      "model": "lod0.glb",
+      "vertices": 1963,
+      "triangles": 1768,
+      "minPixels": 28,
+      "bounds": {
+        "min": [
+          -0.650390625,
+          -0.2158203125,
+          -1.6875
+        ],
+        "max": [
+          0.68994140625,
+          1.9580078125,
+          1.248046875
+        ]
+      },
+      "vat": {
+        "file": "lod0.vat",
+        "width": 3926,
+        "height": 432,
+        "rowStride": 3926
+      }
+    },
+    {
+      "level": 1,
+      "model": "lod1.glb",
+      "vertices": 1156,
+      "triangles": 919,
+      "minPixels": 0,
+      "bounds": {
+        "min": [
+          -0.6494140625,
+          -0.2222900390625,
+          -1.6875
+        ],
+        "max": [
+          0.68359375,
+          1.9580078125,
+          1.248046875
+        ]
+      },
+      "vat": {
+        "file": "lod1.vat",
+        "width": 2312,
+        "height": 432,
+        "rowStride": 2312
+      }
+    }
+  ],
+  "clipAliases": {
+    "die": "death"
+  },
+  "icon": "icon.png"
+}

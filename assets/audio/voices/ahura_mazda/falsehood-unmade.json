@@ -1,0 +1,18 @@
+{
+  "text": "Drujəm nišāmahi.",
+  "voice": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:39:07.090561+00:00",
+  "request_id": "Dzp8kQNu1bA2Q1B3RmQD",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Ahura Mazda",
+  "god_id": "ahura_mazda",
+  "cue": "Falsehood Unmade",
+  "language": "Avestan",
+  "original_line": "Drujəm nišāmahi.",
+  "english_translation": "We cast down the Lie."
+}

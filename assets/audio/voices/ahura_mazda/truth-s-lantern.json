@@ -1,0 +1,18 @@
+{
+  "text": "Aṣ̌əm vohū.",
+  "voice": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:38:35.009819+00:00",
+  "request_id": "PHCcxSs5xC4YagVIZ8P0",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Ahura Mazda",
+  "god_id": "ahura_mazda",
+  "cue": "Truth's Lantern",
+  "language": "Avestan",
+  "original_line": "Aṣ̌əm vohū.",
+  "english_translation": "Truth is the highest good."
+}

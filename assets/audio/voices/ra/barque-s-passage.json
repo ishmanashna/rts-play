@@ -1,0 +1,18 @@
+{
+  "text": "Rꜥ ḫꜣỉ m wỉꜣ.",
+  "voice": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:35:43.773926+00:00",
+  "request_id": "d06E0QkLLItcUof5P6Ed",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Ra",
+  "god_id": "ra",
+  "cue": "Barque's Passage",
+  "language": "Ancient Egyptian (transliteration)",
+  "original_line": "Rꜥ ḫꜣỉ m wỉꜣ.",
+  "english_translation": "Ra sails in the barque."
+}

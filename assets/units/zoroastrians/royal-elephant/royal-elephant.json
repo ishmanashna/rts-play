@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "type": "unit",
+  "id": "royal-elephant",
+  "units": "metres",
+  "up": "+Y",
+  "forward": "+Z",
+  "material": {
+    "albedo": "albedo.png",
+    "teamMask": {
+      "file": "team-mask.png",
+      "channel": "r"
+    }
+  },
+  "bounds": {
+    "min": [
+      -1.4833984375,
+      -0.9609375,
+      -2.81640625
+    ],
+    "max": [
+      5.5703125,
+      6.046875,
+      4.1328125
+    ]
+  },
+  "clips": [
+    {
+      "name": "idle",
+      "source": "Studio articulation",
+      "first": 0,
+      "frames": 29,
+      "fps": 20.0,
+      "duration": 1.45,
+      "loop": true
+    },
+    {
+      "name": "walk",
+      "source": "Studio articulation",
+      "first": 29,
+      "frames": 21,
+      "fps": 20.0,
+      "duration": 1.05,
+      "loop": true
+    },
+    {
+      "name": "run",
+      "source": "Studio articulation",
+      "first": 50,
+      "frames": 15,
+      "fps": 20.833333333333336,
+      "duration": 0.72,
+      "loop": true
+    },
+    {
+      "name": "attack",
+      "source": "Studio articulation",
+      "first": 65,
+      "frames": 24,
+      "fps": 20.353982300884958,
+      "duration": 1.13,
+      "loop": false
+    },
+    {
+      "name": "death",
+      "source": "Studio articulation",
+      "first": 89,
+      "frames": 30,
+      "fps": 20.0,
+      "duration": 1.45,
+      "loop": false
+    },
+    {
+      "name": "charge",
+      "source": "Studio articulation",
+      "first": 119,
+      "frames": 13,
+      "fps": 20.0,
+      "duration": 0.65,
+      "loop": true
+    }
+  ],
+  "clipAliases": {
+    "die": "death"
+  },
+  "lods": [
+    {
+      "level": 0,
+      "model": "lod0.glb",
+      "vertices": 6294,
+      "triangles": 4356,
+      "minPixels": 34,
+      "bounds": {
+        "min": [
+          -1.4833984375,
+          -0.9609375,
+          -2.81640625
+        ],
+        "max": [
+          5.5703125,
+          6.046875,
+          4.1328125
+        ]
+      },
+      "vat": {
+        "file": "lod0.vat",
+        "width": 4096,
+        "height": 406,
+        "rowStride": 12588
+      }
+    },
+    {
+      "level": 1,
+      "model": "lod1.glb",
+      "vertices": 4196,
+      "triangles": 2394,
+      "minPixels": 0,
+      "bounds": {
+        "min": [
+          -1.4833984375,
+          -0.9638671875,
+          -2.81640625
+        ],
+        "max": [
+          5.57421875,
+          6.04296875,
+          4.13671875
+        ]
+      },
+      "vat": {
+        "file": "lod1.vat",
+        "width": 4096,
+        "height": 271,
+        "rowStride": 8392
+      }
+    }
+  ],
+  "icon": "icon.png"
+}

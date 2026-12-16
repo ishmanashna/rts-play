@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "model": "kit.glb",
+  "artifacts": {
+    "achilles": {
+      "node": "achilles",
+      "ground": {
+        "height": 0.367,
+        "pitchRadians": -0.959931
+      },
+      "carried": {
+        "slot": "chest",
+        "position": [
+          0,
+          1.91,
+          0.21
+        ],
+        "yawRadians": 0
+      },
+      "triangles": 516
+    },
+    "heracles": {
+      "node": "heracles",
+      "ground": {
+        "height": 0.3277,
+        "pitchRadians": -1.32645
+      },
+      "carried": {
+        "slot": "back",
+        "position": [
+          0,
+          1.92,
+          -0.31
+        ],
+        "yawRadians": 3.141592653589793
+      },
+      "triangles": 932
+    },
+    "sigurd-the-dragonslayer": {
+      "node": "sigurd-the-dragonslayer",
+      "ground": {
+        "height": 0.2529,
+        "pitchRadians": -1.151917
+      },
+      "carried": {
+        "slot": "right-hand",
+        "position": [
+          -0.66,
+          1.41,
+          0.32
+        ],
+        "yawRadians": 0
+      },
+      "triangles": 288
+    },
+    "brynhildr": {
+      "node": "brynhildr",
+      "ground": {
+        "height": 0.457,
+        "pitchRadians": -1.291544
+      },
+      "carried": {
+        "slot": "back",
+        "position": [
+          0,
+          1.87,
+          -0.32
+        ],
+        "yawRadians": 3.141592653589793
+      },
+      "triangles": 508
+    },
+    "ramesses-the-great": {
+      "node": "ramesses-the-great",
+      "ground": {
+        "height": 0.3294,
+        "pitchRadians": -1.204277
+      },
+      "carried": {
+        "slot": "right-hand",
+        "position": [
+          -0.66,
+          1.4,
+          0.34
+        ],
+        "yawRadians": 0
+      },
+      "triangles": 572
+    },
+    "imhotep": {
+      "node": "imhotep",
+      "ground": {
+        "height": 0.4843,
+        "pitchRadians": -0.610865
+      },
+      "carried": {
+        "slot": "right-hand",
+        "position": [
+          -0.54,
+          1.61,
+          0.46
+        ],
+        "yawRadians": 0
+      },
+      "triangles": 476
+    },
+    "rostam": {
+      "node": "rostam",
+      "ground": {
+        "height": 0.4754,
+        "pitchRadians": -1.291544
+      },
+      "carried": {
+        "slot": "back",
+        "position": [
+          0,
+          1.96,
+          -0.31
+        ],
+        "yawRadians": 3.141592653589793
+      },
+      "triangles": 940
+    },
+    "fereydun": {
+      "node": "fereydun",
+      "ground": {
+        "height": 0.4834,
+        "pitchRadians": -1.082104
+      },
+      "carried": {
+        "slot": "right-hand",
+        "position": [
+          -0.64,
+          1.41,
+          0.34
+        ],
+        "yawRadians": 0
+      },
+      "triangles": 572
+    },
+    "michael": {
+      "node": "michael",
+      "ground": {
+        "height": 0.2529,
+        "pitchRadians": -1.151917
+      },
+      "carried": {
+        "slot": "right-hand",
+        "position": [
+          -0.65,
+          1.42,
+          0.35
+        ],
+        "yawRadians": 0
+      },
+      "triangles": 456
+    },
+    "gabriel": {
+      "node": "gabriel",
+      "ground": {
+        "height": 0.5312,
+        "pitchRadians": -0.890118
+      },
+      "carried": {
+        "slot": "right-hand",
+        "position": [
+          -0.59,
+          1.63,
+          0.37
+        ],
+        "yawRadians": 0
+      },
+      "triangles": 312
+    },
+    "nosferatu": {
+      "node": "nosferatu",
+      "ground": {
+        "height": 0.239,
+        "pitchRadians": -1.151917
+      },
+      "carried": {
+        "slot": "chest",
+        "position": [
+          0,
+          1.94,
+          0.29
+        ],
+        "yawRadians": 0
+      },
+      "triangles": 536
+    },
+    "baba-yaga": {
+      "node": "baba-yaga",
+      "ground": {
+        "height": 0.36,
+        "pitchRadians": 0.0
+      },
+      "carried": {
+        "slot": "right-hand",
+        "position": [
+          -0.57,
+          1.35,
+          0.39
+        ],
+        "yawRadians": 0
+      },
+      "triangles": 392
+    }
+  },
+  "fallback": {
+    "node": "artifact-case",
+    "ground": {
+      "height": 0.3377,
+      "pitchRadians": -0.977384
+    },
+    "carried": {
+      "slot": "right-hand",
+      "position": [
+        -0.55,
+        1.36,
+        0.34
+      ],
+      "yawRadians": 0
+    },
+    "triangles": 252
+  }
+}

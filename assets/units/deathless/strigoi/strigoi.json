@@ -1,0 +1,139 @@
+{
+  "schema": 1,
+  "type": "unit",
+  "id": "strigoi",
+  "units": "metres",
+  "up": "+Y",
+  "forward": "+Z",
+  "material": {
+    "albedo": "albedo.png",
+    "teamMask": {
+      "file": "team-mask.png",
+      "channel": "r"
+    }
+  },
+  "bounds": {
+    "min": [
+      -1.724609375,
+      -1.8984375,
+      -3.603515625
+    ],
+    "max": [
+      2.248046875,
+      4.75,
+      1.462890625
+    ]
+  },
+  "clips": [
+    {
+      "name": "idle",
+      "source": "Idle_Loop",
+      "first": 0,
+      "frames": 35,
+      "fps": 14.0,
+      "duration": 2.5,
+      "loop": true
+    },
+    {
+      "name": "walk",
+      "source": "Idle_Loop",
+      "first": 35,
+      "frames": 35,
+      "fps": 14.0,
+      "duration": 2.5,
+      "loop": true
+    },
+    {
+      "name": "run",
+      "source": "Idle_Loop",
+      "first": 70,
+      "frames": 35,
+      "fps": 14.0,
+      "duration": 2.5,
+      "loop": true
+    },
+    {
+      "name": "attack",
+      "source": "Punch_Jab",
+      "first": 105,
+      "frames": 14,
+      "fps": 15.00000055019674,
+      "duration": 0.8666666348775228,
+      "loop": false
+    },
+    {
+      "name": "death",
+      "source": "Death01",
+      "first": 119,
+      "frames": 35,
+      "fps": 14.166666103733933,
+      "duration": 2.4000000953674316,
+      "loop": false
+    },
+    {
+      "name": "fly",
+      "source": "Idle_Loop",
+      "first": 154,
+      "frames": 35,
+      "fps": 14.0,
+      "duration": 2.5,
+      "loop": true
+    }
+  ],
+  "clipAliases": {
+    "die": "death"
+  },
+  "lods": [
+    {
+      "level": 0,
+      "model": "lod0.glb",
+      "vertices": 2617,
+      "triangles": 2002,
+      "minPixels": 36,
+      "bounds": {
+        "min": [
+          -1.724609375,
+          -1.8984375,
+          -3.603515625
+        ],
+        "max": [
+          2.248046875,
+          4.75,
+          1.462890625
+        ]
+      },
+      "vat": {
+        "file": "lod0.vat",
+        "width": 4096,
+        "height": 242,
+        "rowStride": 5234
+      }
+    },
+    {
+      "level": 1,
+      "model": "lod1.glb",
+      "vertices": 1680,
+      "triangles": 1100,
+      "minPixels": 0,
+      "bounds": {
+        "min": [
+          -1.7216796875,
+          -1.8974609375,
+          -3.6015625
+        ],
+        "max": [
+          2.248046875,
+          4.75,
+          1.4580078125
+        ]
+      },
+      "vat": {
+        "file": "lod1.vat",
+        "width": 3360,
+        "height": 189,
+        "rowStride": 3360
+      }
+    }
+  ],
+  "icon": "icon.png"
+}

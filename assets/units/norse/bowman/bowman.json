@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "type": "unit",
+  "id": "bowman",
+  "units": "metres",
+  "up": "+Y",
+  "forward": "+Z",
+  "material": {
+    "albedo": "albedo.png",
+    "teamMask": {
+      "file": "team-mask.png",
+      "channel": "r"
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.69970703125,
+      -0.734375,
+      -1.923828125
+    ],
+    "max": [
+      1.35546875,
+      2.267578125,
+      0.94921875
+    ]
+  },
+  "clips": [
+    {
+      "name": "idle",
+      "source": "Pistol_Idle_Loop",
+      "first": 0,
+      "frames": 50,
+      "fps": 30.0,
+      "duration": 1.6666666666666667,
+      "loop": true
+    },
+    {
+      "name": "walk",
+      "source": "Walk_Loop",
+      "first": 50,
+      "frames": 40,
+      "fps": 30.0,
+      "duration": 1.3333333333333333,
+      "loop": true
+    },
+    {
+      "name": "attack",
+      "source": "Pistol_Shoot",
+      "first": 90,
+      "frames": 20,
+      "fps": 30.000000376450394,
+      "duration": 0.6333333253860474,
+      "loop": false
+    },
+    {
+      "name": "death",
+      "source": "Death01",
+      "first": 110,
+      "frames": 74,
+      "fps": 30.416665458016972,
+      "duration": 2.4000000953674316,
+      "loop": false
+    }
+  ],
+  "lods": [
+    {
+      "level": 0,
+      "model": "lod0.glb",
+      "vertices": 2304,
+      "triangles": 1902,
+      "minPixels": 28,
+      "bounds": {
+        "min": [
+          -0.69970703125,
+          -0.734375,
+          -1.923828125
+        ],
+        "max": [
+          1.35546875,
+          2.267578125,
+          0.94921875
+        ]
+      },
+      "vat": {
+        "file": "lod0.vat",
+        "width": 4096,
+        "height": 207,
+        "rowStride": 4608
+      }
+    },
+    {
+      "level": 1,
+      "model": "lod1.glb",
+      "vertices": 1337,
+      "triangles": 989,
+      "minPixels": 0,
+      "bounds": {
+        "min": [
+          -0.6962890625,
+          -0.7314453125,
+          -1.9189453125
+        ],
+        "max": [
+          1.35546875,
+          2.263671875,
+          0.9501953125
+        ]
+      },
+      "vat": {
+        "file": "lod1.vat",
+        "width": 2674,
+        "height": 184,
+        "rowStride": 2674
+      }
+    }
+  ],
+  "clipAliases": {
+    "die": "death"
+  },
+  "icon": "icon.png"
+}

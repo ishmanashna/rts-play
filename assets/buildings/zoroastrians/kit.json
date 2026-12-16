@@ -1,0 +1,323 @@
+{
+  "schema": 1,
+  "type": "building-kit",
+  "model": "kit.glb",
+  "teamMask": {
+    "attribute": "COLOR_0",
+    "channel": "a",
+    "reference": [
+      0.065,
+      0.29,
+      0.72
+    ]
+  },
+  "nodes": {
+    "archery_range": {
+      "node": "archery_range",
+      "triangles": 1016,
+      "size": [
+        7.76,
+        2.25,
+        5.64
+      ],
+      "stages": {
+        "foundation": 0.12,
+        "walls": 0.55,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "archery_range.png"
+    },
+    "barracks": {
+      "node": "barracks",
+      "triangles": 2842,
+      "size": [
+        7.53,
+        3.5600000000000005,
+        4.83
+      ],
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.72,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "barracks.png"
+    },
+    "blacksmith": {
+      "node": "blacksmith",
+      "triangles": 988,
+      "size": [
+        5.58,
+        4.654000000000001,
+        4.96
+      ],
+      "stages": {
+        "foundation": 0.09,
+        "walls": 0.55,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "blacksmith.png"
+    },
+    "farm": {
+      "node": "farm",
+      "triangles": 2528,
+      "size": [
+        6.22,
+        0.5793654494368664,
+        5.3
+      ],
+      "stages": {
+        "foundation": 0.36,
+        "walls": 0.65,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "farm.png"
+    },
+    "fortress": {
+      "node": "fortress",
+      "triangles": 4688,
+      "size": [
+        8.53,
+        6.44,
+        9.46
+      ],
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.7,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "fortress.png"
+    },
+    "gate": {
+      "node": "gate",
+      "triangles": 4416,
+      "size": [
+        7.29,
+        5.390000000000001,
+        4.49
+      ],
+      "stages": {
+        "foundation": 0.12,
+        "walls": 0.68,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "gate.png"
+    },
+    "house": {
+      "node": "house",
+      "triangles": 880,
+      "size": [
+        3.98,
+        3.41,
+        3.87
+      ],
+      "stages": {
+        "foundation": 0.1,
+        "walls": 0.68,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "house.png"
+    },
+    "lumber_camp": {
+      "node": "lumber_camp",
+      "triangles": 1060,
+      "size": [
+        5.79,
+        2.4862489700317383,
+        4.31
+      ],
+      "stages": {
+        "foundation": 0.14,
+        "walls": 0.72,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "lumber_camp.png"
+    },
+    "mill": {
+      "node": "mill",
+      "triangles": 3924,
+      "size": [
+        5.36,
+        3.92,
+        4.3549999999999995
+      ],
+      "stages": {
+        "foundation": 0.11,
+        "walls": 0.57,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "mill.png"
+    },
+    "mining_camp": {
+      "node": "mining_camp",
+      "triangles": 756,
+      "size": [
+        5.42,
+        3.1050000190734863,
+        4.82
+      ],
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.62,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "mining_camp.png"
+    },
+    "rubble": {
+      "node": "rubble",
+      "triangles": 1648,
+      "size": [
+        1.0274928297579624,
+        0.21800000000000003,
+        1.0396313133760284
+      ]
+    },
+    "scaffold": {
+      "node": "scaffold",
+      "triangles": 1044,
+      "size": [
+        1.02,
+        0.9599999785423279,
+        1.0903853707313538
+      ]
+    },
+    "siege_workshop": {
+      "node": "siege_workshop",
+      "triangles": 740,
+      "size": [
+        7.72,
+        2.35,
+        5.65
+      ],
+      "stages": {
+        "foundation": 0.15,
+        "walls": 0.55,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "siege_workshop.png"
+    },
+    "stable": {
+      "node": "stable",
+      "triangles": 2504,
+      "size": [
+        7.390000000000001,
+        3.9764520171689224,
+        6.93
+      ],
+      "stages": {
+        "foundation": 0.12,
+        "walls": 0.69,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "stable.png"
+    },
+    "storehouse": {
+      "node": "storehouse",
+      "triangles": 2028,
+      "size": [
+        6.13,
+        2.3200000000000003,
+        5.18
+      ],
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.63,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "storehouse.png"
+    },
+    "temple": {
+      "node": "temple",
+      "triangles": 3756,
+      "size": [
+        7.15,
+        4.379999999999999,
+        8.05
+      ],
+      "stages": {
+        "foundation": 0.26,
+        "walls": 0.71,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "temple.png"
+    },
+    "tower": {
+      "node": "tower",
+      "triangles": 3552,
+      "size": [
+        3.28,
+        8.07,
+        3.33
+      ],
+      "stages": {
+        "foundation": 0.09,
+        "walls": 0.72,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "tower.png"
+    },
+    "town_centre": {
+      "node": "town_centre",
+      "triangles": 5208,
+      "size": [
+        9.7,
+        7.160000000000001,
+        10.0
+      ],
+      "stages": {
+        "foundation": 0.13,
+        "walls": 0.59,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "town_centre.png"
+    },
+    "wall_segment": {
+      "node": "wall_segment",
+      "triangles": 1084,
+      "size": [
+        4.52,
+        2.62,
+        1.76
+      ],
+      "stages": {
+        "foundation": 0.14,
+        "walls": 0.77,
+        "roof": 1.0,
+        "scaffold": "scaffold",
+        "rubble": "rubble"
+      },
+      "icon": "wall_segment.png"
+    }
+  }
+}

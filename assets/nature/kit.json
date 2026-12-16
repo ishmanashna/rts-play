@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "model": "kit.glb",
+  "nodes": {
+    "olive": {
+      "node": "olive",
+      "triangles": 358
+    },
+    "cypress": {
+      "node": "cypress",
+      "triangles": 168
+    },
+    "pine": {
+      "node": "pine",
+      "triangles": 188
+    },
+    "alder": {
+      "node": "alder",
+      "triangles": 358
+    },
+    "poplar": {
+      "node": "poplar",
+      "triangles": 358
+    },
+    "palm": {
+      "node": "palm",
+      "triangles": 916
+    },
+    "stump": {
+      "node": "stump",
+      "triangles": 72
+    },
+    "berries": {
+      "node": "berries",
+      "triangles": 22
+    },
+    "grass": {
+      "node": "grass",
+      "triangles": 4
+    },
+    "rock": {
+      "node": "rock",
+      "triangles": 452
+    },
+    "stone": {
+      "node": "stone",
+      "triangles": 678
+    },
+    "gold": {
+      "node": "gold",
+      "triangles": 1206
+    },
+    "deer": {
+      "node": "deer",
+      "triangles": 1360
+    },
+    "wolf": {
+      "node": "wolf",
+      "triangles": 1034
+    },
+    "giant-boar": {
+      "node": "giant-boar",
+      "triangles": 1116
+    },
+    "ruin-coast": {
+      "node": "ruin-coast",
+      "triangles": 2008
+    },
+    "ruin-boreal": {
+      "node": "ruin-boreal",
+      "triangles": 2008
+    },
+    "ruin-river": {
+      "node": "ruin-river",
+      "triangles": 2008
+    }
+  },
+  "altar": {
+    "height": 0.77,
+    "forward": 0.3
+  },
+  "biomes": {
+    "coast": {
+      "trees": [
+        "olive",
+        "cypress",
+        "poplar"
+      ],
+      "ruin": "ruin-coast"
+    },
+    "boreal": {
+      "trees": [
+        "pine",
+        "pine",
+        "alder"
+      ],
+      "ruin": "ruin-boreal"
+    },
+    "river": {
+      "trees": [
+        "palm",
+        "poplar",
+        "alder"
+      ],
+      "ruin": "ruin-river"
+    }
+  }
+}

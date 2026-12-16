@@ -1,0 +1,18 @@
+{
+  "text": "Turn earth to slag beneath the enemy.",
+  "voice": "CwhRBWXzGAHq8TQ4Fs17",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:50:20.383978+00:00",
+  "request_id": "yKmEtPb5o1dXbYlFvYbk",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Moloch",
+  "god_id": "moloch",
+  "cue": "Furnace Ground",
+  "language": "Miltonic English",
+  "original_line": "Turn earth to slag beneath the enemy.",
+  "english_translation": "Turn earth to slag beneath the enemy."
+}

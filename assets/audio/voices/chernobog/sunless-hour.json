@@ -1,0 +1,18 @@
+{
+  "text": "Да померкнет солнце.",
+  "voice": "FGY2WhTYpPnrIDTdsKH5",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:52:22.304023+00:00",
+  "request_id": "WOwdoTQXi2G3MTMTYbMq",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Chernobog",
+  "god_id": "chernobog",
+  "cue": "Sunless hour",
+  "language": "Old Church Slavonic",
+  "original_line": "Да померкнет солнце.",
+  "english_translation": "Let the sun grow dark."
+}

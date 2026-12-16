@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "type": "unit",
+  "id": "lithobolos",
+  "units": "metres",
+  "up": "+Y",
+  "forward": "+Z",
+  "material": {
+    "albedo": "albedo.png",
+    "teamMask": {
+      "file": "team-mask.png",
+      "channel": "r"
+    }
+  },
+  "bounds": {
+    "min": [
+      -1.10546875,
+      0.0200042724609375,
+      -2.537109375
+    ],
+    "max": [
+      1.10546875,
+      2.740234375,
+      0.11163330078125
+    ]
+  },
+  "clips": [
+    {
+      "name": "idle",
+      "source": "AnimalArmature|Idle",
+      "first": 0,
+      "frames": 100,
+      "fps": 30.0,
+      "duration": 3.3333333333333335,
+      "loop": true
+    },
+    {
+      "name": "walk",
+      "source": "AnimalArmature|Walk",
+      "first": 100,
+      "frames": 35,
+      "fps": 29.999999999999996,
+      "duration": 1.1666666666666667,
+      "loop": true
+    },
+    {
+      "name": "attack",
+      "source": "AnimalArmature|Attack_Kick",
+      "first": 135,
+      "frames": 31,
+      "fps": 30.0,
+      "duration": 1.0,
+      "loop": false
+    }
+  ],
+  "lods": [
+    {
+      "level": 0,
+      "model": "lod0.glb",
+      "vertices": 3710,
+      "triangles": 1886,
+      "minPixels": 28,
+      "bounds": {
+        "min": [
+          -1.10546875,
+          0.0200042724609375,
+          -2.537109375
+        ],
+        "max": [
+          1.10546875,
+          2.740234375,
+          0.11163330078125
+        ]
+      },
+      "vat": {
+        "file": "lod0.vat",
+        "width": 4096,
+        "height": 301,
+        "rowStride": 7420
+      }
+    },
+    {
+      "level": 1,
+      "model": "lod1.glb",
+      "vertices": 2520,
+      "triangles": 980,
+      "minPixels": 0,
+      "bounds": {
+        "min": [
+          -1.1064453125,
+          0.004917144775390625,
+          -2.552734375
+        ],
+        "max": [
+          1.09765625,
+          2.73046875,
+          0.10040283203125
+        ]
+      },
+      "vat": {
+        "file": "lod1.vat",
+        "width": 4096,
+        "height": 205,
+        "rowStride": 5040
+      }
+    }
+  ],
+  "icon": "icon.png"
+}

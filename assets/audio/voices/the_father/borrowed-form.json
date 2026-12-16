@@ -1,0 +1,18 @@
+{
+  "text": "Borrow their shape, and turn their arms.",
+  "voice": "bIHbv24MWmeRgasZH58o",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:48:31.501454+00:00",
+  "request_id": "x7xBBZyML48jIOq6KhDM",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "The Father",
+  "god_id": "the_father",
+  "cue": "Borrowed Form",
+  "language": "Miltonic English",
+  "original_line": "Borrow their shape, and turn their arms.",
+  "english_translation": "Borrow their shape, and turn their arms."
+}

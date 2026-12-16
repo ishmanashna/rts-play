@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "type": "unit",
+  "id": "cataphract",
+  "units": "metres",
+  "up": "+Y",
+  "forward": "+Z",
+  "material": {
+    "albedo": "albedo.png",
+    "teamMask": {
+      "file": "team-mask.png",
+      "channel": "r"
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.77783203125,
+      -0.24951171875,
+      -3.201171875
+    ],
+    "max": [
+      2.291015625,
+      3.99609375,
+      2.19140625
+    ]
+  },
+  "clips": [
+    {
+      "name": "idle",
+      "source": "@ride",
+      "first": 0,
+      "frames": 16,
+      "fps": 20.0,
+      "duration": 0.8,
+      "loop": true
+    },
+    {
+      "name": "walk",
+      "source": "@ride",
+      "first": 16,
+      "frames": 16,
+      "fps": 20.0,
+      "duration": 0.8,
+      "loop": true
+    },
+    {
+      "name": "run",
+      "source": "@ride",
+      "first": 32,
+      "frames": 16,
+      "fps": 20.0,
+      "duration": 0.8,
+      "loop": true
+    },
+    {
+      "name": "attack",
+      "source": "@ride",
+      "first": 48,
+      "frames": 17,
+      "fps": 20.0,
+      "duration": 0.8,
+      "loop": false
+    },
+    {
+      "name": "death",
+      "source": "Death01",
+      "first": 65,
+      "frames": 50,
+      "fps": 20.416665855381257,
+      "duration": 2.4000000953674316,
+      "loop": false
+    }
+  ],
+  "clipAliases": {
+    "die": "death"
+  },
+  "lods": [
+    {
+      "level": 0,
+      "model": "lod0.glb",
+      "vertices": 9344,
+      "triangles": 5400,
+      "minPixels": 34,
+      "bounds": {
+        "min": [
+          -0.77783203125,
+          -0.24951171875,
+          -3.201171875
+        ],
+        "max": [
+          2.291015625,
+          3.99609375,
+          2.19140625
+        ]
+      },
+      "vat": {
+        "file": "lod0.vat",
+        "width": 4096,
+        "height": 525,
+        "rowStride": 18688
+      }
+    },
+    {
+      "level": 1,
+      "model": "lod1.glb",
+      "vertices": 6017,
+      "triangles": 2970,
+      "minPixels": 0,
+      "bounds": {
+        "min": [
+          -0.7646484375,
+          -0.2413330078125,
+          -3.19921875
+        ],
+        "max": [
+          2.275390625,
+          3.994140625,
+          2.19140625
+        ]
+      },
+      "vat": {
+        "file": "lod1.vat",
+        "width": 4096,
+        "height": 338,
+        "rowStride": 12034
+      }
+    }
+  ],
+  "icon": "icon.png"
+}

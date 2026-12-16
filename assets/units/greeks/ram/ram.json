@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "type": "unit",
+  "id": "ram",
+  "units": "metres",
+  "up": "+Y",
+  "forward": "+Z",
+  "material": {
+    "albedo": "albedo.png",
+    "teamMask": {
+      "file": "team-mask.png",
+      "channel": "r"
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.759765625,
+      0.0200042724609375,
+      -2.529296875
+    ],
+    "max": [
+      0.759765625,
+      2.3203125,
+      0.9599609375
+    ]
+  },
+  "clips": [
+    {
+      "name": "idle",
+      "source": "AnimalArmature|Idle",
+      "first": 0,
+      "frames": 100,
+      "fps": 30.0,
+      "duration": 3.3333333333333335,
+      "loop": true
+    },
+    {
+      "name": "walk",
+      "source": "AnimalArmature|Walk",
+      "first": 100,
+      "frames": 35,
+      "fps": 29.999999999999996,
+      "duration": 1.1666666666666667,
+      "loop": true
+    },
+    {
+      "name": "attack",
+      "source": "AnimalArmature|Attack_Headbutt",
+      "first": 135,
+      "frames": 31,
+      "fps": 30.0,
+      "duration": 1.0,
+      "loop": false
+    }
+  ],
+  "lods": [
+    {
+      "level": 0,
+      "model": "lod0.glb",
+      "vertices": 1570,
+      "triangles": 1070,
+      "minPixels": 28,
+      "bounds": {
+        "min": [
+          -0.759765625,
+          0.0200042724609375,
+          -2.529296875
+        ],
+        "max": [
+          0.759765625,
+          2.3203125,
+          0.9599609375
+        ]
+      },
+      "vat": {
+        "file": "lod0.vat",
+        "width": 3140,
+        "height": 166,
+        "rowStride": 3140
+      }
+    },
+    {
+      "level": 1,
+      "model": "lod1.glb",
+      "vertices": 1044,
+      "triangles": 556,
+      "minPixels": 0,
+      "bounds": {
+        "min": [
+          -0.759765625,
+          0.0146331787109375,
+          -2.529296875
+        ],
+        "max": [
+          0.759765625,
+          2.3203125,
+          0.96240234375
+        ]
+      },
+      "vat": {
+        "file": "lod1.vat",
+        "width": 2088,
+        "height": 166,
+        "rowStride": 2088
+      }
+    }
+  ],
+  "icon": "icon.png"
+}

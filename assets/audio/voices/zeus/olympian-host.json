@@ -1,0 +1,18 @@
+{
+  "text": "Οἱ Ὀλύμπιοι ἥκουσιν.",
+  "voice": "pNInz6obpgDQGcFmaJgB",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:31:14.849656+00:00",
+  "request_id": "r3vxO1URWLH6A13o0ykp",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Zeus",
+  "god_id": "zeus",
+  "cue": "Olympian Host",
+  "language": "Ancient Greek",
+  "original_line": "Οἱ Ὀλύμπιοι ἥκουσιν.",
+  "english_translation": "The Olympians arrive."
+}

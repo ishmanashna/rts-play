@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "type": "unit",
+  "id": "sphinx",
+  "units": "metres",
+  "up": "+Y",
+  "forward": "+Z",
+  "material": {
+    "albedo": "albedo.png",
+    "teamMask": {
+      "file": "team-mask.png",
+      "channel": "r"
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.97607421875,
+      -1.025390625,
+      -4.31640625
+    ],
+    "max": [
+      2.728515625,
+      3.99609375,
+      3.6796875
+    ]
+  },
+  "clips": [
+    {
+      "name": "idle",
+      "source": "Egyptian assembly",
+      "first": 0,
+      "frames": 48,
+      "fps": 24.0,
+      "duration": 2,
+      "loop": true
+    },
+    {
+      "name": "walk",
+      "source": "Egyptian assembly",
+      "first": 48,
+      "frames": 24,
+      "fps": 24.0,
+      "duration": 1,
+      "loop": true
+    },
+    {
+      "name": "run",
+      "source": "Egyptian assembly",
+      "first": 72,
+      "frames": 18,
+      "fps": 24.0,
+      "duration": 0.75,
+      "loop": true
+    },
+    {
+      "name": "attack",
+      "source": "Egyptian assembly",
+      "first": 90,
+      "frames": 31,
+      "fps": 24.0,
+      "duration": 1.25,
+      "loop": false
+    },
+    {
+      "name": "death",
+      "source": "Egyptian assembly",
+      "first": 121,
+      "frames": 31,
+      "fps": 24.0,
+      "duration": 1.25,
+      "loop": false
+    }
+  ],
+  "clipAliases": {
+    "die": "death"
+  },
+  "lods": [
+    {
+      "level": 0,
+      "model": "lod0.glb",
+      "vertices": 3181,
+      "triangles": 3104,
+      "minPixels": 32,
+      "bounds": {
+        "min": [
+          -0.97607421875,
+          -1.025390625,
+          -4.31640625
+        ],
+        "max": [
+          2.728515625,
+          3.99609375,
+          3.6796875
+        ]
+      },
+      "vat": {
+        "file": "lod0.vat",
+        "width": 4096,
+        "height": 237,
+        "rowStride": 6362
+      }
+    },
+    {
+      "level": 1,
+      "model": "lod1.glb",
+      "vertices": 2154,
+      "triangles": 1738,
+      "minPixels": 0,
+      "bounds": {
+        "min": [
+          -0.97998046875,
+          -1.025390625,
+          -4.31640625
+        ],
+        "max": [
+          2.724609375,
+          3.990234375,
+          3.677734375
+        ]
+      },
+      "vat": {
+        "file": "lod1.vat",
+        "width": 4096,
+        "height": 160,
+        "rowStride": 4308
+      }
+    }
+  ],
+  "icon": "icon.png"
+}

@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "type": "unit",
+  "id": "human-archer",
+  "units": "metres",
+  "up": "+Y",
+  "forward": "+Z",
+  "material": {
+    "albedo": "albedo.png",
+    "teamMask": {
+      "file": "team-mask.png",
+      "channel": "r"
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.654296875,
+      -0.568359375,
+      -1.7763671875
+    ],
+    "max": [
+      1.091796875,
+      2.158203125,
+      0.833984375
+    ]
+  },
+  "clips": [
+    {
+      "name": "idle",
+      "source": "Idle_Loop",
+      "first": 0,
+      "frames": 50,
+      "fps": 20.0,
+      "duration": 2.5,
+      "loop": true
+    },
+    {
+      "name": "walk",
+      "source": "Walk_Loop",
+      "first": 50,
+      "frames": 27,
+      "fps": 20.25,
+      "duration": 1.3333333333333333,
+      "loop": true
+    },
+    {
+      "name": "run",
+      "source": "Jog_Fwd_Loop",
+      "first": 77,
+      "frames": 19,
+      "fps": 20.35714320382294,
+      "duration": 0.9333333174387614,
+      "loop": true
+    },
+    {
+      "name": "attack",
+      "source": "Spell_Simple_Shoot",
+      "first": 96,
+      "frames": 11,
+      "fps": 20.0,
+      "duration": 0.5,
+      "loop": false
+    },
+    {
+      "name": "death",
+      "source": "Death01",
+      "first": 107,
+      "frames": 50,
+      "fps": 20.416665855381257,
+      "duration": 2.4000000953674316,
+      "loop": false
+    }
+  ],
+  "clipAliases": {
+    "die": "death"
+  },
+  "lods": [
+    {
+      "level": 0,
+      "model": "lod0.glb",
+      "vertices": 2105,
+      "triangles": 1892,
+      "minPixels": 36,
+      "bounds": {
+        "min": [
+          -0.654296875,
+          -0.568359375,
+          -1.7763671875
+        ],
+        "max": [
+          1.091796875,
+          2.158203125,
+          0.833984375
+        ]
+      },
+      "vat": {
+        "file": "lod0.vat",
+        "width": 4096,
+        "height": 162,
+        "rowStride": 4210
+      }
+    },
+    {
+      "level": 1,
+      "model": "lod1.glb",
+      "vertices": 1333,
+      "triangles": 1040,
+      "minPixels": 0,
+      "bounds": {
+        "min": [
+          -0.6513671875,
+          -0.56640625,
+          -1.7763671875
+        ],
+        "max": [
+          1.0908203125,
+          2.158203125,
+          0.833984375
+        ]
+      },
+      "vat": {
+        "file": "lod1.vat",
+        "width": 2666,
+        "height": 157,
+        "rowStride": 2666
+      }
+    }
+  ],
+  "icon": "icon.png"
+}

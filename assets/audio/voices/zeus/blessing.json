@@ -1,0 +1,18 @@
+{
+  "text": "Στέφανος δάφνης τῷ νικητῇ.",
+  "voice": "pNInz6obpgDQGcFmaJgB",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:31:44.112352+00:00",
+  "request_id": "GavPNg1nKRHPQ7rJ8pCA",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Zeus",
+  "god_id": "zeus",
+  "cue": "blessing",
+  "language": "Ancient Greek",
+  "original_line": "Στέφανος δάφνης τῷ νικητῇ.",
+  "english_translation": "A laurel crown for the victor."
+}

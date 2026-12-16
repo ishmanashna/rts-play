@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "type": "unit",
+  "id": "grave-hound",
+  "units": "metres",
+  "up": "+Y",
+  "forward": "+Z",
+  "material": {
+    "albedo": "albedo.png",
+    "teamMask": {
+      "file": "team-mask.png",
+      "channel": "r"
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.39892578125,
+      -0.38525390625,
+      -1.39453125
+    ],
+    "max": [
+      1.0146484375,
+      1.580078125,
+      1.7060546875
+    ]
+  },
+  "clips": [
+    {
+      "name": "idle",
+      "source": "studio:grave-hound",
+      "first": 0,
+      "frames": 22,
+      "fps": 13.75,
+      "duration": 1.6,
+      "loop": true
+    },
+    {
+      "name": "walk",
+      "source": "studio:grave-hound",
+      "first": 22,
+      "frames": 16,
+      "fps": 14.285714285714285,
+      "duration": 1.12,
+      "loop": true
+    },
+    {
+      "name": "run",
+      "source": "studio:grave-hound",
+      "first": 38,
+      "frames": 10,
+      "fps": 13.88888888888889,
+      "duration": 0.72,
+      "loop": true
+    },
+    {
+      "name": "attack",
+      "source": "studio:grave-hound",
+      "first": 48,
+      "frames": 19,
+      "fps": 14.285714285714286,
+      "duration": 1.26,
+      "loop": false
+    },
+    {
+      "name": "death",
+      "source": "studio:grave-hound",
+      "first": 67,
+      "frames": 21,
+      "fps": 13.793103448275863,
+      "duration": 1.45,
+      "loop": false
+    }
+  ],
+  "clipAliases": {
+    "die": "death"
+  },
+  "lods": [
+    {
+      "level": 0,
+      "model": "lod0.glb",
+      "vertices": 1734,
+      "triangles": 1368,
+      "minPixels": 36,
+      "bounds": {
+        "min": [
+          -0.39892578125,
+          -0.38525390625,
+          -1.39453125
+        ],
+        "max": [
+          1.0146484375,
+          1.580078125,
+          1.7060546875
+        ]
+      },
+      "vat": {
+        "file": "lod0.vat",
+        "width": 3468,
+        "height": 88,
+        "rowStride": 3468
+      }
+    },
+    {
+      "level": 1,
+      "model": "lod1.glb",
+      "vertices": 1160,
+      "triangles": 752,
+      "minPixels": 0,
+      "bounds": {
+        "min": [
+          -0.400146484375,
+          -0.38525390625,
+          -1.39453125
+        ],
+        "max": [
+          1.013671875,
+          1.5771484375,
+          1.7060546875
+        ]
+      },
+      "vat": {
+        "file": "lod1.vat",
+        "width": 2320,
+        "height": 88,
+        "rowStride": 2320
+      }
+    }
+  ],
+  "icon": "icon.png"
+}

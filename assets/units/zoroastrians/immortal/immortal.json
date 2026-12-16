@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "type": "unit",
+  "id": "immortal",
+  "units": "metres",
+  "up": "+Y",
+  "forward": "+Z",
+  "material": {
+    "albedo": "albedo.png",
+    "teamMask": {
+      "file": "team-mask.png",
+      "channel": "r"
+    }
+  },
+  "bounds": {
+    "min": [
+      -1.203125,
+      -0.50439453125,
+      -3.482421875
+    ],
+    "max": [
+      1.58203125,
+      3.626953125,
+      2.3203125
+    ]
+  },
+  "clips": [
+    {
+      "name": "idle",
+      "source": "Idle_Loop",
+      "first": 0,
+      "frames": 50,
+      "fps": 20.0,
+      "duration": 2.5,
+      "loop": true
+    },
+    {
+      "name": "walk",
+      "source": "Walk_Loop",
+      "first": 50,
+      "frames": 27,
+      "fps": 20.25,
+      "duration": 1.3333333333333333,
+      "loop": true
+    },
+    {
+      "name": "run",
+      "source": "Jog_Fwd_Loop",
+      "first": 77,
+      "frames": 19,
+      "fps": 20.35714320382294,
+      "duration": 0.9333333174387614,
+      "loop": true
+    },
+    {
+      "name": "attack",
+      "source": "Punch_Jab",
+      "first": 96,
+      "frames": 19,
+      "fps": 20.76923153104164,
+      "duration": 0.8666666348775228,
+      "loop": false
+    },
+    {
+      "name": "death",
+      "source": "Death01",
+      "first": 115,
+      "frames": 50,
+      "fps": 20.416665855381257,
+      "duration": 2.4000000953674316,
+      "loop": false
+    }
+  ],
+  "clipAliases": {
+    "die": "death"
+  },
+  "lods": [
+    {
+      "level": 0,
+      "model": "lod0.glb",
+      "vertices": 3244,
+      "triangles": 2406,
+      "minPixels": 34,
+      "bounds": {
+        "min": [
+          -1.203125,
+          -0.50439453125,
+          -3.482421875
+        ],
+        "max": [
+          1.58203125,
+          3.626953125,
+          2.3203125
+        ]
+      },
+      "vat": {
+        "file": "lod0.vat",
+        "width": 4096,
+        "height": 262,
+        "rowStride": 6488
+      }
+    },
+    {
+      "level": 1,
+      "model": "lod1.glb",
+      "vertices": 1972,
+      "triangles": 1322,
+      "minPixels": 0,
+      "bounds": {
+        "min": [
+          -1.2021484375,
+          -0.50439453125,
+          -3.48046875
+        ],
+        "max": [
+          1.580078125,
+          3.625,
+          2.3203125
+        ]
+      },
+      "vat": {
+        "file": "lod1.vat",
+        "width": 3944,
+        "height": 165,
+        "rowStride": 3944
+      }
+    }
+  ],
+  "icon": "icon.png"
+}
