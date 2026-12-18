@@ -103,27 +103,74 @@
     {
       "level": 1,
       "model": "lod1.glb",
-      "vertices": 8662,
-      "triangles": 4146,
+      "vertices": 4941,
+      "triangles": 2280,
       "minPixels": 0,
       "bounds": {
         "min": [
-          -1.2216796875,
+          -1.02734375,
           -0.623046875,
           -1.9755859375
         ],
         "max": [
-          1.740234375,
-          2.74609375,
-          3.13671875
+          1.68359375,
+          2.697265625,
+          3.1328125
         ]
       },
       "vat": {
         "file": "lod1.vat.gz",
         "width": 4096,
-        "height": 643,
-        "rowStride": 17324
-      }
+        "height": 230,
+        "rowStride": 9882
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Egyptian assembly",
+          "first": 0,
+          "frames": 24,
+          "fps": 12,
+          "duration": 2,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Egyptian assembly",
+          "first": 24,
+          "frames": 15,
+          "fps": 15,
+          "duration": 1,
+          "loop": true
+        },
+        {
+          "name": "run",
+          "source": "Egyptian assembly",
+          "first": 39,
+          "frames": 12,
+          "fps": 16,
+          "duration": 0.75,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Egyptian assembly",
+          "first": 51,
+          "frames": 24,
+          "fps": 18.4,
+          "duration": 1.25,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Egyptian assembly",
+          "first": 75,
+          "frames": 20,
+          "fps": 15.2,
+          "duration": 1.25,
+          "loop": false
+        }
+      ]
     }
   ],
   "icon": "icon.png"

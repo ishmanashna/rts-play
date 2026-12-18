@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "type": "neutral-map-places",
+  "models": [
+    {
+      "name": "camp_bandit_stockade",
+      "model": "camp_bandit_stockade.glb",
+      "triangles": 3566
+    },
+    {
+      "name": "camp_beast_den",
+      "model": "camp_beast_den.glb",
+      "triangles": 6919
+    },
+    {
+      "name": "sacred_broken_colossus",
+      "model": "sacred_broken_colossus.glb",
+      "triangles": 2434
+    },
+    {
+      "name": "sacred_burial_hill",
+      "model": "sacred_burial_hill.glb",
+      "triangles": 877
+    },
+    {
+      "name": "sacred_holy_tree",
+      "model": "sacred_holy_tree.glb",
+      "triangles": 2070
+    },
+    {
+      "name": "sacred_spring_shrine",
+      "model": "sacred_spring_shrine.glb",
+      "triangles": 4138
+    },
+    {
+      "name": "trial_cave",
+      "model": "trial_cave.glb",
+      "triangles": 2048
+    },
+    {
+      "name": "trial_stone_ring",
+      "model": "trial_stone_ring.glb",
+      "triangles": 1838
+    },
+    {
+      "name": "trial_sunken_stair",
+      "model": "trial_sunken_stair.glb",
+      "triangles": 1452
+    }
+  ]
+}

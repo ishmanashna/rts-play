@@ -1,14 +1,15 @@
 'use strict';
 
 import { createTitleFrieze } from '/src/ui/screens/title/frieze.ts';
+import { sceneDuration, sceneSpecs } from '/src/ui/screens/title/frieze-scenes.ts';
 
 const stage = document.querySelector('.frieze-stage');
 const query = new URLSearchParams(location.search);
-const phases = ['egyptians', 'zoroastrians', 'greeks', 'host', 'norse', 'deathless'];
+const phases = sceneSpecs.map(scene => scene.id);
 const initialScene = phases.indexOf(query.get('scene'));
 const frieze = createTitleFrieze(stage, {
   paused: initialScene >= 0,
-  startAt: initialScene >= 0 ? (initialScene + .52) * 30_000 : undefined,
+  startAt: initialScene >= 0 ? initialScene * sceneDuration : undefined,
 });
 
 const buttons = [...document.querySelectorAll('.menu button:enabled')];
@@ -58,7 +59,7 @@ if (query.has('test')) {
       await frieze.ready;
       held = true;
       frieze.freeze(true);
-      frieze.seek(index * frieze.sceneDuration + Number(params.ms ?? 15_600));
+      frieze.seek(index * frieze.sceneDuration + Number(params.ms ?? 0));
       return true;
     },
   };

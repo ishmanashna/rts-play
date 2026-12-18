@@ -1,4 +1,8 @@
 {
+  "version": "1.1.0",
+  "commit": "f17ded1b8922bc912f09b689a4fe10fef895b97e",
+  "dirty": false,
   "entry": ".",
-  "photo_run": "photos/20261216-1055"
+  "uncommitted_game_changes": false,
+  "photo_run": "photos/20261218-0028"
 }

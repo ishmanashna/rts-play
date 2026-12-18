@@ -103,27 +103,74 @@
     {
       "level": 1,
       "model": "lod1.glb",
-      "vertices": 6205,
-      "triangles": 3166,
+      "vertices": 3677,
+      "triangles": 1741,
       "minPixels": 0,
       "bounds": {
         "min": [
           -1.7001953125,
           -0.1461181640625,
-          -2.505859375
+          -2.171875
         ],
         "max": [
-          1.9873046875,
-          3.810546875,
+          1.92578125,
+          3.572265625,
           2.0390625
         ]
       },
       "vat": {
         "file": "lod1.vat.gz",
         "width": 4096,
-        "height": 519,
-        "rowStride": 12410
-      }
+        "height": 158,
+        "rowStride": 7354
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "@ride",
+          "first": 0,
+          "frames": 10,
+          "fps": 12.5,
+          "duration": 0.8,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "@ride",
+          "first": 10,
+          "frames": 12,
+          "fps": 15,
+          "duration": 0.8,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "@ride",
+          "first": 22,
+          "frames": 16,
+          "fps": 18.75,
+          "duration": 0.8,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 38,
+          "frames": 38,
+          "fps": 15.416666054063397,
+          "duration": 2.4000000953674316,
+          "loop": false
+        },
+        {
+          "name": "fly",
+          "source": "@ride",
+          "first": 76,
+          "frames": 12,
+          "fps": 15,
+          "duration": 0.8,
+          "loop": true
+        }
+      ]
     }
   ],
   "icon": "icon.png"

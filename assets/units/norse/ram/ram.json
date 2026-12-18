@@ -103,14 +103,14 @@
     {
       "level": 1,
       "model": "lod1.glb",
-      "vertices": 3853,
-      "triangles": 2686,
+      "vertices": 2489,
+      "triangles": 1477,
       "minPixels": 0,
       "bounds": {
         "min": [
           -1.076171875,
           -0.1947021484375,
-          -2.1171875
+          -2.1015625
         ],
         "max": [
           1.5107421875,
@@ -121,9 +121,56 @@
       "vat": {
         "file": "lod1.vat.gz",
         "width": 4096,
-        "height": 508,
-        "rowStride": 7706
-      }
+        "height": 158,
+        "rowStride": 4978
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Idle_Loop",
+          "first": 0,
+          "frames": 30,
+          "fps": 12,
+          "duration": 2.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Push_Loop",
+          "first": 30,
+          "frames": 40,
+          "fps": 15,
+          "duration": 2.6666666666666665,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Hit_Chest",
+          "first": 70,
+          "frames": 7,
+          "fps": 18,
+          "duration": 0.3333333333333333,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 77,
+          "frames": 38,
+          "fps": 15.416666054063397,
+          "duration": 2.4000000953674316,
+          "loop": false
+        },
+        {
+          "name": "build",
+          "source": "@build",
+          "first": 115,
+          "frames": 15,
+          "fps": 15,
+          "duration": 1,
+          "loop": true
+        }
+      ]
     }
   ],
   "icon": "icon.png"
