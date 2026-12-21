@@ -1,0 +1,18 @@
+{
+  "text": "Vīθušō vaēθāmi.",
+  "voice": "hAUYVXf1tGApUen3Tmrg",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:45:09.695562+00:00",
+  "request_id": "9CAUGTKEORAo45vz2tvb",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Ahriman",
+  "god_id": "ahriman",
+  "cue": "Withered Furrow",
+  "language": "Avestan",
+  "original_line": "Vīθušō vaēθāmi.",
+  "english_translation": "I wither the furrow."
+}

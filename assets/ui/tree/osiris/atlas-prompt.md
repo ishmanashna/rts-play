@@ -1,0 +1,8 @@
+# osiris tree icon atlas prompt
+
+Generated one 6 × 5 atlas for the 30 doctrine nodes in row-major tree order; path tints occupy cell columns 1–2, 3–4 and 5–6. Tree nodes marked as powers were replaced with the matching W114 power icon. The atlas cells are the source for non-power nodes, plus any W114 power icon that was missing when this batch was made.
+
+## Prompt
+
+Production game icon atlas, landscape, exact regular 6 columns x 5 rows, 30 equally sized square cells filling image. Each square contains exactly one simple compact centered pictogram or emblem, one main object only, 58% cell size. Match W114 icons: single symbolic silhouette on dark charcoal limestone, ivory and old gold with russet and restrained verdigris, ancient Egyptian frieze relief, flat graphic gouache, hard simple edges, sparse texture, readable at 48 px. No scene compositions, landscapes, architecture backgrounds, people, bodies, faces, tiny detail, extra objects, text, letters, labels, borders, gridlines or dividers. Cell backgrounds flat near-black subtle grain, warm dark ochre tint columns 1-2, cool dark lapis columns 3-4, dark earth umber columns 5-6. Row-major named emblems, pairs for paths: Nile wave, delta fish; black silt sprout, canal sluice; grain sheaf, reed boat; stone river wall, flood mark; black fertile field, green sprout; weighed heart, feather; Ammit jaw, balance scales; djed pillar, judge staff; twin truth plumes, judgment mark; mummy pieces, linen wrap; mummy guard mask, natron jar; grain stalk, searching eye; ka statue, tomb guardian mask; heart scale, ledger tablet; open tomb door, returning soul.
+

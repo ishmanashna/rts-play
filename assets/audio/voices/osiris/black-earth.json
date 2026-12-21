@@ -1,0 +1,18 @@
+{
+  "text": "Kmt ḫpr m sḫt.",
+  "voice": "SAz9YHcvj6GT2YYXdXww",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:37:25.525210+00:00",
+  "request_id": "IqdtqEpLIOSYJc3KJgBy",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Osiris",
+  "god_id": "osiris",
+  "cue": "Black Earth",
+  "language": "Ancient Egyptian (transliteration)",
+  "original_line": "Kmt ḫpr m sḫt.",
+  "english_translation": "The Black Land becomes fruitful."
+}

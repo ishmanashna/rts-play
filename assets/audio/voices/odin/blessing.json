@@ -1,0 +1,18 @@
+{
+  "text": "Óðins auga vakir.",
+  "voice": "pqHfZKP75CvOlQylNhV4",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:34:11.389496+00:00",
+  "request_id": "ZcI5ynfAbHkZQOg8Vp5R",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Odin",
+  "god_id": "odin",
+  "cue": "blessing",
+  "language": "Old Norse",
+  "original_line": "Óðins auga vakir.",
+  "english_translation": "Odin's eye keeps watch."
+}

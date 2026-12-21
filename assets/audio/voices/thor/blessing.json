@@ -1,0 +1,18 @@
+{
+  "text": "Rauðskeggr veitir styrk.",
+  "voice": "SOYHLrjzK2X1ezoPC6cr",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:34:46.495248+00:00",
+  "request_id": "rW3xmL0xcHNNmdgk6TXw",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Thor",
+  "god_id": "thor",
+  "cue": "blessing",
+  "language": "Old Norse",
+  "original_line": "Rauðskeggr veitir styrk.",
+  "english_translation": "Red-Beard grants strength."
+}

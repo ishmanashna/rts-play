@@ -1,0 +1,18 @@
+{
+  "text": "Laus hnútur gefr hraða.",
+  "voice": "N2lVS1w4EtoT3dr4eOWO",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:35:21.001192+00:00",
+  "request_id": "vZu6wOv71MWGf3H9a4UB",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Loki",
+  "god_id": "loki",
+  "cue": "blessing",
+  "language": "Old Norse",
+  "original_line": "Laus hnútur gefr hraða.",
+  "english_translation": "The loosened knot grants speed."
+}

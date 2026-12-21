@@ -1,0 +1,18 @@
+{
+  "text": "The brazen gift shall arm the faithful.",
+  "voice": "CwhRBWXzGAHq8TQ4Fs17",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:50:53.013475+00:00",
+  "request_id": "1z6RGUgkTaBADlvjcSM8",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Moloch",
+  "god_id": "moloch",
+  "cue": "blessing",
+  "language": "Miltonic English",
+  "original_line": "The brazen gift shall arm the faithful.",
+  "english_translation": "The brazen gift shall arm the faithful."
+}

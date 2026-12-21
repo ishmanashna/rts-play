@@ -9,7 +9,7 @@ from urllib.request import urlopen
 ROOT = Path(__file__).resolve().parent
 ADDRESS = ("127.0.0.1", 49182)
 URL = f"http://{ADDRESS[0]}:{ADDRESS[1]}/"
-SIGNATURE = b"Twilight of the Gods 1.2.1"
+SIGNATURE = b"Twilight of the Gods 1.2.2"
 
 
 class Game(SimpleHTTPRequestHandler):

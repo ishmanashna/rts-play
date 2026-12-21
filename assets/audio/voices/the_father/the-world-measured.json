@@ -1,0 +1,18 @@
+{
+  "text": "I measure worlds; the circle is sealed.",
+  "voice": "bIHbv24MWmeRgasZH58o",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:48:57.966615+00:00",
+  "request_id": "n28Ya2oCmn36SVNddqMt",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "The Father",
+  "god_id": "the_father",
+  "cue": "The World Measured",
+  "language": "Miltonic English",
+  "original_line": "I measure worlds; the circle is sealed.",
+  "english_translation": "I measure worlds; the circle is sealed."
+}

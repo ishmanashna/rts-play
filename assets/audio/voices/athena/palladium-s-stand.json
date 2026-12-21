@@ -1,0 +1,18 @@
+{
+  "text": "Τὸ Παλλάδιον ἵσταται.",
+  "voice": "EXAVITQu4vr4xnSDxMaL",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:32:46.388001+00:00",
+  "request_id": "jpuWyqZtCx7uTWlw85mP",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Athena",
+  "god_id": "athena",
+  "cue": "Palladium's Stand",
+  "language": "Ancient Greek",
+  "original_line": "Τὸ Παλλάδιον ἵσταται.",
+  "english_translation": "The Palladium stands firm."
+}

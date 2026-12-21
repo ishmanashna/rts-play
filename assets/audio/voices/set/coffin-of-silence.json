@@ -1,0 +1,18 @@
+{
+  "text": "ḳrs ḫsf ḫrw.",
+  "voice": "tZssYepgGaQmegsMEXjK",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:38:12.743916+00:00",
+  "request_id": "mkhK24X1JIE0ufIQW4MW",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Set",
+  "god_id": "set",
+  "cue": "Coffin of Silence",
+  "language": "Ancient Egyptian (transliteration)",
+  "original_line": "ḳrs ḫsf ḫrw.",
+  "english_translation": "The coffin silences the voice."
+}

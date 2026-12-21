@@ -1,0 +1,18 @@
+{
+  "text": "Valföðr leiðir her sinn.",
+  "voice": "pqHfZKP75CvOlQylNhV4",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:34:07.627632+00:00",
+  "request_id": "SLyCCplRJHUUfhkFBXT0",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Odin",
+  "god_id": "odin",
+  "cue": "Valfather's Host",
+  "language": "Old Norse",
+  "original_line": "Valföðr leiðir her sinn.",
+  "english_translation": "The All-Father leads his host."
+}

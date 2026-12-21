@@ -1,0 +1,8 @@
+# ra tree icon atlas prompt
+
+Generated one 6 × 5 atlas for the 30 doctrine nodes in row-major tree order; path tints occupy cell columns 1–2, 3–4 and 5–6. Tree nodes marked as powers were replaced with the matching W114 power icon. The atlas cells are the source for non-power nodes, plus any W114 power icon that was missing when this batch was made.
+
+## Prompt
+
+Create a production game icon atlas: landscape, exact 6 columns x 5 rows, 30 equal square cells filling the image. One simple compact pictogram, only one main emblem, centered in every cell, occupying 58% of cell. This must read like the existing W114 icon set: single symbolic silhouettes painted on a dark charcoal limestone tile, ivory, old gold, russet terracotta and restrained verdigris, ancient Egyptian temple frieze relief, flat graphic gouache, hard simple edges, sparse texture, instantly readable at 48 px. Icons only: absolutely no scene compositions, landscapes, architecture backgrounds, people, full bodies, faces, tiny details, extra objects, text, letters, labels, outlines, panel borders, grid lines, or separators. Every cell has a flat near-black background with subtle stone grain; columns 1-2 warm dark ochre tint, 3-4 cool dark lapis tint, 5-6 dark earth umber tint. Row-major subjects, pairs left/right for three paths: Sun's burning lens, beam-shield, lioness head, dawn sun, sun-eye, healer sun disk; obelisk eye, lion claw, white noon sun, sun dial, golden barque, desert road; winged scarab, sun arc, crescent moon, dawn ray, crossed power sigil, sun calendar; solar boat, hourglass, pharaoh crook, falcon eye, sphinx head, riddle spiral; double crown, gold tribute coin, horse head, brick trowel, crowned sun, two joined crowns. Never show any readable writing.
+

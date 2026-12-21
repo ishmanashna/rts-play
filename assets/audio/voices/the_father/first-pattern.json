@@ -1,0 +1,18 @@
+{
+  "text": "Behold the first great pattern made plain.",
+  "voice": "bIHbv24MWmeRgasZH58o",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:48:55.207589+00:00",
+  "request_id": "Q2XhxFV4NudaHL07JswE",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "The Father",
+  "god_id": "the_father",
+  "cue": "First Pattern",
+  "language": "Miltonic English",
+  "original_line": "Behold the first great pattern made plain.",
+  "english_translation": "Behold the first great pattern made plain."
+}

@@ -1,0 +1,18 @@
+{
+  "text": "Hrafnar sjá herinn.",
+  "voice": "pqHfZKP75CvOlQylNhV4",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:33:44.660519+00:00",
+  "request_id": "ZByQO0rwD7HPTvAFbChZ",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Odin",
+  "god_id": "odin",
+  "cue": "Raven's Witness",
+  "language": "Old Norse",
+  "original_line": "Hrafnar sjá herinn.",
+  "english_translation": "The ravens see the host."
+}

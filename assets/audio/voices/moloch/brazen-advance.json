@@ -1,0 +1,18 @@
+{
+  "text": "Advance in bronze; let every shield be strong.",
+  "voice": "CwhRBWXzGAHq8TQ4Fs17",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:50:07.844648+00:00",
+  "request_id": "o8dHGJbYE6v9Mxur7rse",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Moloch",
+  "god_id": "moloch",
+  "cue": "Brazen Advance",
+  "language": "Miltonic English",
+  "original_line": "Advance in bronze; let every shield be strong.",
+  "english_translation": "Advance in bronze; let every shield be strong."
+}

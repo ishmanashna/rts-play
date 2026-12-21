@@ -1,0 +1,18 @@
+{
+  "text": "Stormr leggsk á veg.",
+  "voice": "SOYHLrjzK2X1ezoPC6cr",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:34:35.910647+00:00",
+  "request_id": "wGeMX8ovvWUL4BLI6VDT",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Thor",
+  "god_id": "thor",
+  "cue": "Storm-Road",
+  "language": "Old Norse",
+  "original_line": "Stormr leggsk á veg.",
+  "english_translation": "A storm-road is laid."
+}

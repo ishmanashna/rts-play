@@ -1,0 +1,18 @@
+{
+  "text": "Моя смерть укрыта — и ты укрыт.",
+  "voice": "pFZP5JQG7iQjIQuC4Bku",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:54:09.443762+00:00",
+  "request_id": "8aXT5g3G5vJzKY4ii3e4",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Koschei",
+  "god_id": "koschei",
+  "cue": "blessing",
+  "language": "Russian",
+  "original_line": "Моя смерть укрыта — и ты укрыт.",
+  "english_translation": "My death is hidden, and you are sheltered."
+}

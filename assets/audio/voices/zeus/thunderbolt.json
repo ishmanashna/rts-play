@@ -1,0 +1,18 @@
+{
+  "text": "Κεραυνὸς ἐκ νεφέλης.",
+  "voice": "pNInz6obpgDQGcFmaJgB",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:30:13.950787+00:00",
+  "request_id": "RVhjeZRZtcKWGci9Jljv",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Zeus",
+  "god_id": "zeus",
+  "cue": "Thunderbolt",
+  "language": "Ancient Greek",
+  "original_line": "Κεραυνὸς ἐκ νεφέλης.",
+  "english_translation": "Lightning from the cloud."
+}

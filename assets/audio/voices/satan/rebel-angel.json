@@ -1,0 +1,18 @@
+{
+  "text": "Rebel angel, turn thy face upon them.",
+  "voice": "cjVigY5qzO86Huf0OWal",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:49:53.456463+00:00",
+  "request_id": "h5LGQSG0fORKM2PRQkJi",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Satan",
+  "god_id": "satan",
+  "cue": "Rebel Angel",
+  "language": "Miltonic English",
+  "original_line": "Rebel angel, turn thy face upon them.",
+  "english_translation": "Rebel angel, turn thy face upon them."
+}

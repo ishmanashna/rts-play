@@ -1,0 +1,18 @@
+{
+  "text": "Hengdir sjá leynda staði.",
+  "voice": "pqHfZKP75CvOlQylNhV4",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:34:02.276142+00:00",
+  "request_id": "ZnfyO7TlViUJasLYC5eM",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Odin",
+  "god_id": "odin",
+  "cue": "Hanged Man's Wisdom",
+  "language": "Old Norse",
+  "original_line": "Hengdir sjá leynda staði.",
+  "english_translation": "The hanged see hidden places."
+}

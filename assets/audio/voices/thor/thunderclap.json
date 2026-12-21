@@ -1,0 +1,18 @@
+{
+  "text": "Þruma rekr þá frá.",
+  "voice": "SOYHLrjzK2X1ezoPC6cr",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:34:18.836687+00:00",
+  "request_id": "gSc0XOTdmT9XB3fjU6Tj",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Thor",
+  "god_id": "thor",
+  "cue": "Thunderclap",
+  "language": "Old Norse",
+  "original_line": "Þruma rekr þá frá.",
+  "english_translation": "Thunder drives them back."
+}

@@ -1,0 +1,18 @@
+{
+  "text": "Ušā̊ bərəzainti.",
+  "voice": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:39:18.090241+00:00",
+  "request_id": "tHJ3zfrIOC6DIW8lJMhl",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Ahura Mazda",
+  "god_id": "ahura_mazda",
+  "cue": "Dawn's Path",
+  "language": "Avestan",
+  "original_line": "Ušā̊ bərəzainti.",
+  "english_translation": "The dawns rise high."
+}

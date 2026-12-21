@@ -1,0 +1,18 @@
+{
+  "text": "Игла пронзит пределы мира.",
+  "voice": "pFZP5JQG7iQjIQuC4Bku",
+  "model": "eleven_multilingual_v2",
+  "settings": {
+    "output_format": "mp3_44100_128"
+  },
+  "date": "2026-12-13T18:54:09.593347+00:00",
+  "request_id": "SvOCkiOM4gAF0HcxFfVB",
+  "license": "ElevenLabs paid plan: commercial use under the plan's terms",
+  "attribution": "Generated with ElevenLabs",
+  "god": "Koschei",
+  "god_id": "koschei",
+  "cue": "Needle beyond the world",
+  "language": "Russian",
+  "original_line": "Игла пронзит пределы мира.",
+  "english_translation": "The needle shall pierce the edge of the world."
+}
