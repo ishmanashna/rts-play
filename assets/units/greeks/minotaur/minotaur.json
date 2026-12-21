@@ -14,39 +14,39 @@
   },
   "bounds": {
     "min": [
-      -1.7294921875,
+      -1.54296875,
       -1.169921875,
-      -3.935546875
+      -3.572265625
     ],
     "max": [
-      3.046875,
-      4.14453125,
-      3.876953125
+      2.6953125,
+      4.74609375,
+      2.9140625
     ]
   },
   "clips": [
     {
       "name": "idle",
-      "source": "Idle_Loop",
+      "source": "Greek_idle",
       "first": 0,
-      "frames": 75,
-      "fps": 30,
+      "frames": 30,
+      "fps": 12,
       "duration": 2.5,
       "loop": true
     },
     {
       "name": "walk",
-      "source": "Walk_Loop",
-      "first": 75,
-      "frames": 40,
-      "fps": 30,
+      "source": "Greek_walk",
+      "first": 30,
+      "frames": 36,
+      "fps": 27,
       "duration": 1.3333333333333333,
       "loop": true
     },
     {
       "name": "attack",
-      "source": "Punch_Jab",
-      "first": 115,
+      "source": "Greek_attack",
+      "first": 66,
       "frames": 27,
       "fps": 30.00000110039348,
       "duration": 0.8666666348775228,
@@ -55,9 +55,9 @@
     {
       "name": "death",
       "source": "Death01",
-      "first": 142,
-      "frames": 74,
-      "fps": 30.416665458016972,
+      "first": 93,
+      "frames": 45,
+      "fps": 18.333332604832147,
       "duration": 2.4000000953674316,
       "loop": false
     }
@@ -71,45 +71,45 @@
       "minPixels": 36,
       "bounds": {
         "min": [
-          -1.7294921875,
+          -1.54296875,
           -1.169921875,
-          -3.935546875
+          -3.572265625
         ],
         "max": [
-          3.046875,
-          4.140625,
-          3.876953125
+          2.6953125,
+          4.74609375,
+          2.9140625
         ]
       },
       "vat": {
         "file": "lod0.vat.gz",
         "width": 3358,
-        "height": 216,
+        "height": 138,
         "rowStride": 3358
       },
       "clips": [
         {
           "name": "idle",
-          "source": "Idle_Loop",
+          "source": "Greek_idle",
           "first": 0,
-          "frames": 75,
-          "fps": 30,
+          "frames": 30,
+          "fps": 12,
           "duration": 2.5,
           "loop": true
         },
         {
           "name": "walk",
-          "source": "Walk_Loop",
-          "first": 75,
-          "frames": 40,
-          "fps": 30,
+          "source": "Greek_walk",
+          "first": 30,
+          "frames": 36,
+          "fps": 27,
           "duration": 1.3333333333333333,
           "loop": true
         },
         {
           "name": "attack",
-          "source": "Punch_Jab",
-          "first": 115,
+          "source": "Greek_attack",
+          "first": 66,
           "frames": 27,
           "fps": 30.00000110039348,
           "duration": 0.8666666348775228,
@@ -118,9 +118,9 @@
         {
           "name": "death",
           "source": "Death01",
-          "first": 142,
-          "frames": 74,
-          "fps": 30.416665458016972,
+          "first": 93,
+          "frames": 45,
+          "fps": 18.333332604832147,
           "duration": 2.4000000953674316,
           "loop": false
         }
@@ -134,45 +134,45 @@
       "minPixels": 0,
       "bounds": {
         "min": [
-          -1.72265625,
+          -1.5361328125,
           -1.1650390625,
-          -3.93359375
+          -3.572265625
         ],
         "max": [
-          3.037109375,
-          4.14453125,
-          3.875
+          2.685546875,
+          4.7421875,
+          2.908203125
         ]
       },
       "vat": {
         "file": "lod1.vat.gz",
         "width": 2160,
-        "height": 216,
+        "height": 138,
         "rowStride": 2160
       },
       "clips": [
         {
           "name": "idle",
-          "source": "Idle_Loop",
+          "source": "Greek_idle",
           "first": 0,
-          "frames": 75,
-          "fps": 30,
+          "frames": 30,
+          "fps": 12,
           "duration": 2.5,
           "loop": true
         },
         {
           "name": "walk",
-          "source": "Walk_Loop",
-          "first": 75,
-          "frames": 40,
-          "fps": 30,
+          "source": "Greek_walk",
+          "first": 30,
+          "frames": 36,
+          "fps": 27,
           "duration": 1.3333333333333333,
           "loop": true
         },
         {
           "name": "attack",
-          "source": "Punch_Jab",
-          "first": 115,
+          "source": "Greek_attack",
+          "first": 66,
           "frames": 27,
           "fps": 30.00000110039348,
           "duration": 0.8666666348775228,
@@ -181,9 +181,9 @@
         {
           "name": "death",
           "source": "Death01",
-          "first": 142,
-          "frames": 74,
-          "fps": 30.416665458016972,
+          "first": 93,
+          "frames": 45,
+          "fps": 18.333332604832147,
           "duration": 2.4000000953674316,
           "loop": false
         }
