@@ -15,13 +15,13 @@
   "bounds": {
     "min": [
       -0.9873046875,
-      -0.09686279296875,
+      -0.231689453125,
       -2.0625
     ],
     "max": [
-      0.98876953125,
+      0.94873046875,
       2.025390625,
-      1.51171875
+      1.5419921875
     ]
   },
   "clips": [
@@ -129,13 +129,13 @@
       "bounds": {
         "min": [
           -0.9873046875,
-          -0.09686279296875,
+          -0.231689453125,
           -2.0625
         ],
         "max": [
-          0.98876953125,
+          0.94873046875,
           2.025390625,
-          1.51171875
+          1.5419921875
         ]
       },
       "vat": {
@@ -143,7 +143,99 @@
         "width": 4096,
         "height": 280,
         "rowStride": 5224
-      }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Idle_Loop",
+          "first": 0,
+          "frames": 35,
+          "fps": 14,
+          "duration": 2.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Walk_Loop",
+          "first": 35,
+          "frames": 19,
+          "fps": 14.25,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "run",
+          "source": "Jog_Fwd_Loop",
+          "first": 54,
+          "frames": 14,
+          "fps": 15.000000255448482,
+          "duration": 0.9333333174387614,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Sword_Attack",
+          "first": 68,
+          "frames": 23,
+          "fps": 14.347826384416381,
+          "duration": 1.5333333015441895,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 91,
+          "frames": 35,
+          "fps": 14.166666103733933,
+          "duration": 2.4000000953674316,
+          "loop": false
+        },
+        {
+          "name": "gather",
+          "source": "@gather",
+          "first": 126,
+          "frames": 23,
+          "fps": 14.375,
+          "duration": 1.6,
+          "loop": true
+        },
+        {
+          "name": "chop",
+          "source": "@chop",
+          "first": 149,
+          "frames": 17,
+          "fps": 14.166666666666668,
+          "duration": 1.2,
+          "loop": true
+        },
+        {
+          "name": "mine",
+          "source": "@mine",
+          "first": 166,
+          "frames": 20,
+          "fps": 14.285714285714286,
+          "duration": 1.4,
+          "loop": true
+        },
+        {
+          "name": "build",
+          "source": "@build",
+          "first": 186,
+          "frames": 14,
+          "fps": 14,
+          "duration": 1,
+          "loop": true
+        },
+        {
+          "name": "carry",
+          "source": "@carry",
+          "first": 200,
+          "frames": 19,
+          "fps": 14.25000000035625,
+          "duration": 1.3333333333,
+          "loop": true
+        }
+      ]
     },
     {
       "level": 1,
@@ -154,13 +246,13 @@
       "bounds": {
         "min": [
           -0.98291015625,
-          -0.09686279296875,
+          -0.2310791015625,
           -2.05859375
         ],
         "max": [
-          0.98876953125,
+          0.94873046875,
           2.02734375,
-          1.513671875
+          1.54296875
         ]
       },
       "vat": {
@@ -168,7 +260,99 @@
         "width": 3240,
         "height": 219,
         "rowStride": 3240
-      }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Idle_Loop",
+          "first": 0,
+          "frames": 35,
+          "fps": 14,
+          "duration": 2.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Walk_Loop",
+          "first": 35,
+          "frames": 19,
+          "fps": 14.25,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "run",
+          "source": "Jog_Fwd_Loop",
+          "first": 54,
+          "frames": 14,
+          "fps": 15.000000255448482,
+          "duration": 0.9333333174387614,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Sword_Attack",
+          "first": 68,
+          "frames": 23,
+          "fps": 14.347826384416381,
+          "duration": 1.5333333015441895,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 91,
+          "frames": 35,
+          "fps": 14.166666103733933,
+          "duration": 2.4000000953674316,
+          "loop": false
+        },
+        {
+          "name": "gather",
+          "source": "@gather",
+          "first": 126,
+          "frames": 23,
+          "fps": 14.375,
+          "duration": 1.6,
+          "loop": true
+        },
+        {
+          "name": "chop",
+          "source": "@chop",
+          "first": 149,
+          "frames": 17,
+          "fps": 14.166666666666668,
+          "duration": 1.2,
+          "loop": true
+        },
+        {
+          "name": "mine",
+          "source": "@mine",
+          "first": 166,
+          "frames": 20,
+          "fps": 14.285714285714286,
+          "duration": 1.4,
+          "loop": true
+        },
+        {
+          "name": "build",
+          "source": "@build",
+          "first": 186,
+          "frames": 14,
+          "fps": 14,
+          "duration": 1,
+          "loop": true
+        },
+        {
+          "name": "carry",
+          "source": "@carry",
+          "first": 200,
+          "frames": 19,
+          "fps": 14.25000000035625,
+          "duration": 1.3333333333,
+          "loop": true
+        }
+      ]
     }
   ],
   "icon": "icon.png"

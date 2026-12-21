@@ -14,14 +14,14 @@
   },
   "bounds": {
     "min": [
-      -1.4833984375,
+      -1.4873046875,
       -0.9609375,
-      -2.81640625
+      -2.98046875
     ],
     "max": [
       5.5703125,
-      6.046875,
-      4.1328125
+      6.0234375,
+      4.3671875
     ]
   },
   "clips": [
@@ -92,14 +92,14 @@
       "minPixels": 34,
       "bounds": {
         "min": [
-          -1.4833984375,
+          -1.4873046875,
           -0.9609375,
-          -2.81640625
+          -2.98046875
         ],
         "max": [
           5.5703125,
-          6.046875,
-          4.1328125
+          6.0234375,
+          4.3671875
         ]
       },
       "vat": {
@@ -107,7 +107,63 @@
         "width": 4096,
         "height": 406,
         "rowStride": 12588
-      }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Studio articulation",
+          "first": 0,
+          "frames": 29,
+          "fps": 20,
+          "duration": 1.45,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Studio articulation",
+          "first": 29,
+          "frames": 21,
+          "fps": 20,
+          "duration": 1.05,
+          "loop": true
+        },
+        {
+          "name": "run",
+          "source": "Studio articulation",
+          "first": 50,
+          "frames": 15,
+          "fps": 20.833333333333336,
+          "duration": 0.72,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Studio articulation",
+          "first": 65,
+          "frames": 24,
+          "fps": 20.353982300884958,
+          "duration": 1.13,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Studio articulation",
+          "first": 89,
+          "frames": 30,
+          "fps": 20,
+          "duration": 1.45,
+          "loop": false
+        },
+        {
+          "name": "charge",
+          "source": "Studio articulation",
+          "first": 119,
+          "frames": 13,
+          "fps": 20,
+          "duration": 0.65,
+          "loop": true
+        }
+      ]
     },
     {
       "level": 1,
@@ -117,14 +173,14 @@
       "minPixels": 0,
       "bounds": {
         "min": [
-          -1.4833984375,
+          -1.4873046875,
           -0.9638671875,
-          -2.81640625
+          -2.98046875
         ],
         "max": [
           5.57421875,
-          6.04296875,
-          4.13671875
+          6.0234375,
+          4.37109375
         ]
       },
       "vat": {
@@ -132,7 +188,63 @@
         "width": 4096,
         "height": 271,
         "rowStride": 8392
-      }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Studio articulation",
+          "first": 0,
+          "frames": 29,
+          "fps": 20,
+          "duration": 1.45,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Studio articulation",
+          "first": 29,
+          "frames": 21,
+          "fps": 20,
+          "duration": 1.05,
+          "loop": true
+        },
+        {
+          "name": "run",
+          "source": "Studio articulation",
+          "first": 50,
+          "frames": 15,
+          "fps": 20.833333333333336,
+          "duration": 0.72,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Studio articulation",
+          "first": 65,
+          "frames": 24,
+          "fps": 20.353982300884958,
+          "duration": 1.13,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Studio articulation",
+          "first": 89,
+          "frames": 30,
+          "fps": 20,
+          "duration": 1.45,
+          "loop": false
+        },
+        {
+          "name": "charge",
+          "source": "Studio articulation",
+          "first": 119,
+          "frames": 13,
+          "fps": 20,
+          "duration": 0.65,
+          "loop": true
+        }
+      ]
     }
   ],
   "icon": "icon.png"

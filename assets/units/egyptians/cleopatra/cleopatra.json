@@ -19,7 +19,7 @@
       -2.451171875
     ],
     "max": [
-      0.70849609375,
+      0.9716796875,
       2.732421875,
       1.15625
     ]
@@ -88,7 +88,7 @@
           -2.451171875
         ],
         "max": [
-          0.70849609375,
+          0.9716796875,
           2.732421875,
           1.15625
         ]
@@ -98,7 +98,54 @@
         "width": 4096,
         "height": 298,
         "rowStride": 4544
-      }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Idle_Loop",
+          "first": 0,
+          "frames": 75,
+          "fps": 30,
+          "duration": 2.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Walk_Loop",
+          "first": 75,
+          "frames": 40,
+          "fps": 30,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Spell_Simple_Shoot",
+          "first": 115,
+          "frames": 16,
+          "fps": 30,
+          "duration": 0.5,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 131,
+          "frames": 74,
+          "fps": 30.416665458016972,
+          "duration": 2.4000000953674316,
+          "loop": false
+        },
+        {
+          "name": "command",
+          "source": "Spell_Simple_Idle_Loop",
+          "first": 205,
+          "frames": 63,
+          "fps": 30.00000136239194,
+          "duration": 2.0999999046325684,
+          "loop": true
+        }
+      ]
     },
     {
       "level": 1,
@@ -113,7 +160,7 @@
           -2.451171875
         ],
         "max": [
-          0.70556640625,
+          0.97216796875,
           2.734375,
           1.1484375
         ]
@@ -123,7 +170,54 @@
         "width": 2900,
         "height": 268,
         "rowStride": 2900
-      }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Idle_Loop",
+          "first": 0,
+          "frames": 75,
+          "fps": 30,
+          "duration": 2.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Walk_Loop",
+          "first": 75,
+          "frames": 40,
+          "fps": 30,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Spell_Simple_Shoot",
+          "first": 115,
+          "frames": 16,
+          "fps": 30,
+          "duration": 0.5,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 131,
+          "frames": 74,
+          "fps": 30.416665458016972,
+          "duration": 2.4000000953674316,
+          "loop": false
+        },
+        {
+          "name": "command",
+          "source": "Spell_Simple_Idle_Loop",
+          "first": 205,
+          "frames": 63,
+          "fps": 30.00000136239194,
+          "duration": 2.0999999046325684,
+          "loop": true
+        }
+      ]
     }
   ],
   "icon": "icon.png"

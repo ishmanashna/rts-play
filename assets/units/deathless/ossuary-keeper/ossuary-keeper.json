@@ -19,9 +19,9 @@
       -2.130859375
     ],
     "max": [
-      0.66650390625,
-      2.33203125,
-      0.9482421875
+      0.66455078125,
+      2.400390625,
+      0.93505859375
     ]
   },
   "clips": [
@@ -88,9 +88,9 @@
           -2.130859375
         ],
         "max": [
-          0.66650390625,
-          2.33203125,
-          0.9482421875
+          0.66455078125,
+          2.400390625,
+          0.93505859375
         ]
       },
       "vat": {
@@ -98,7 +98,54 @@
         "width": 4096,
         "height": 215,
         "rowStride": 7510
-      }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Idle_Loop",
+          "first": 0,
+          "frames": 35,
+          "fps": 14,
+          "duration": 2.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Walk_Loop",
+          "first": 35,
+          "frames": 19,
+          "fps": 14.25,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "run",
+          "source": "Jog_Fwd_Loop",
+          "first": 54,
+          "frames": 14,
+          "fps": 15.000000255448482,
+          "duration": 0.9333333174387614,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Punch_Jab",
+          "first": 68,
+          "frames": 14,
+          "fps": 15.00000055019674,
+          "duration": 0.8666666348775228,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 82,
+          "frames": 35,
+          "fps": 14.166666103733933,
+          "duration": 2.4000000953674316,
+          "loop": false
+        }
+      ]
     },
     {
       "level": 1,
@@ -113,9 +160,9 @@
           -2.125
         ],
         "max": [
-          0.66650390625,
-          2.328125,
-          0.94482421875
+          0.66455078125,
+          2.396484375,
+          0.931640625
         ]
       },
       "vat": {
@@ -123,7 +170,54 @@
         "width": 4096,
         "height": 138,
         "rowStride": 4828
-      }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Idle_Loop",
+          "first": 0,
+          "frames": 35,
+          "fps": 14,
+          "duration": 2.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Walk_Loop",
+          "first": 35,
+          "frames": 19,
+          "fps": 14.25,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "run",
+          "source": "Jog_Fwd_Loop",
+          "first": 54,
+          "frames": 14,
+          "fps": 15.000000255448482,
+          "duration": 0.9333333174387614,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Punch_Jab",
+          "first": 68,
+          "frames": 14,
+          "fps": 15.00000055019674,
+          "duration": 0.8666666348775228,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 82,
+          "frames": 35,
+          "fps": 14.166666103733933,
+          "duration": 2.4000000953674316,
+          "loop": false
+        }
+      ]
     }
   ],
   "icon": "icon.png"

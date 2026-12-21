@@ -19,9 +19,9 @@
       -2.365234375
     ],
     "max": [
-      0.8701171875,
-      2.625,
-      0.97216796875
+      1.2158203125,
+      2.712890625,
+      1.25
     ]
   },
   "clips": [
@@ -88,9 +88,9 @@
           -2.365234375
         ],
         "max": [
-          0.8701171875,
-          2.625,
-          0.97216796875
+          1.2158203125,
+          2.712890625,
+          1.25
         ]
       },
       "vat": {
@@ -98,7 +98,54 @@
         "width": 4096,
         "height": 277,
         "rowStride": 4230
-      }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Idle_Loop",
+          "first": 0,
+          "frames": 75,
+          "fps": 30,
+          "duration": 2.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Walk_Loop",
+          "first": 75,
+          "frames": 40,
+          "fps": 30,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Spell_Simple_Shoot",
+          "first": 115,
+          "frames": 16,
+          "fps": 30,
+          "duration": 0.5,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 131,
+          "frames": 74,
+          "fps": 30.416665458016972,
+          "duration": 2.4000000953674316,
+          "loop": false
+        },
+        {
+          "name": "heal",
+          "source": "Spell_Simple_Idle_Loop",
+          "first": 205,
+          "frames": 63,
+          "fps": 30.00000136239194,
+          "duration": 2.0999999046325684,
+          "loop": true
+        }
+      ]
     },
     {
       "level": 1,
@@ -113,9 +160,9 @@
           -2.3671875
         ],
         "max": [
-          0.8701171875,
-          2.623046875,
-          0.96533203125
+          1.2177734375,
+          2.71484375,
+          1.25
         ]
       },
       "vat": {
@@ -123,7 +170,54 @@
         "width": 2794,
         "height": 268,
         "rowStride": 2794
-      }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Idle_Loop",
+          "first": 0,
+          "frames": 75,
+          "fps": 30,
+          "duration": 2.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Walk_Loop",
+          "first": 75,
+          "frames": 40,
+          "fps": 30,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Spell_Simple_Shoot",
+          "first": 115,
+          "frames": 16,
+          "fps": 30,
+          "duration": 0.5,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 131,
+          "frames": 74,
+          "fps": 30.416665458016972,
+          "duration": 2.4000000953674316,
+          "loop": false
+        },
+        {
+          "name": "heal",
+          "source": "Spell_Simple_Idle_Loop",
+          "first": 205,
+          "frames": 63,
+          "fps": 30.00000136239194,
+          "duration": 2.0999999046325684,
+          "loop": true
+        }
+      ]
     }
   ],
   "icon": "icon.png"

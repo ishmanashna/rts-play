@@ -20,8 +20,8 @@
     ],
     "max": [
       2.07421875,
-      3.146484375,
-      1.9853515625
+      3.21484375,
+      2.205078125
     ]
   },
   "clips": [
@@ -78,7 +78,7 @@
     {
       "level": 0,
       "model": "lod0.glb",
-      "vertices": 7292,
+      "vertices": 7283,
       "triangles": 4598,
       "minPixels": 36,
       "bounds": {
@@ -89,22 +89,69 @@
         ],
         "max": [
           2.07421875,
-          3.146484375,
-          1.9853515625
+          3.21484375,
+          2.205078125
         ]
       },
       "vat": {
         "file": "../human-cavalry/lod0.vat.gz",
         "width": 4096,
-        "height": 410,
-        "rowStride": 14584
-      }
+        "height": 409,
+        "rowStride": 14566
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "@ride",
+          "first": 0,
+          "frames": 16,
+          "fps": 20,
+          "duration": 0.8,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "@ride",
+          "first": 16,
+          "frames": 16,
+          "fps": 20,
+          "duration": 0.8,
+          "loop": true
+        },
+        {
+          "name": "run",
+          "source": "@ride",
+          "first": 32,
+          "frames": 16,
+          "fps": 20,
+          "duration": 0.8,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "@ride",
+          "first": 48,
+          "frames": 17,
+          "fps": 20,
+          "duration": 0.8,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 65,
+          "frames": 50,
+          "fps": 20.416665855381257,
+          "duration": 2.4000000953674316,
+          "loop": false
+        }
+      ]
     },
     {
       "level": 1,
       "model": "lod1.glb",
-      "vertices": 5078,
-      "triangles": 2528,
+      "vertices": 5053,
+      "triangles": 2527,
       "minPixels": 0,
       "bounds": {
         "min": [
@@ -114,16 +161,63 @@
         ],
         "max": [
           2.060546875,
-          3.14453125,
-          1.9853515625
+          3.212890625,
+          2.205078125
         ]
       },
       "vat": {
         "file": "../human-cavalry/lod1.vat.gz",
         "width": 4096,
-        "height": 286,
-        "rowStride": 10156
-      }
+        "height": 284,
+        "rowStride": 10106
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "@ride",
+          "first": 0,
+          "frames": 16,
+          "fps": 20,
+          "duration": 0.8,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "@ride",
+          "first": 16,
+          "frames": 16,
+          "fps": 20,
+          "duration": 0.8,
+          "loop": true
+        },
+        {
+          "name": "run",
+          "source": "@ride",
+          "first": 32,
+          "frames": 16,
+          "fps": 20,
+          "duration": 0.8,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "@ride",
+          "first": 48,
+          "frames": 17,
+          "fps": 20,
+          "duration": 0.8,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 65,
+          "frames": 50,
+          "fps": 20.416665855381257,
+          "duration": 2.4000000953674316,
+          "loop": false
+        }
+      ]
     }
   ],
   "icon": "icon.png"

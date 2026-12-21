@@ -14,14 +14,14 @@
   },
   "bounds": {
     "min": [
-      -1.265625,
-      -1.0458984375,
-      -3.580078125
+      -1.7294921875,
+      -1.169921875,
+      -3.935546875
     ],
     "max": [
-      2.099609375,
-      4.09765625,
-      2.23828125
+      3.046875,
+      4.14453125,
+      3.876953125
     ]
   },
   "clips": [
@@ -66,52 +66,128 @@
     {
       "level": 0,
       "model": "lod0.glb",
-      "vertices": 1520,
-      "triangles": 1430,
+      "vertices": 1679,
+      "triangles": 1528,
       "minPixels": 36,
       "bounds": {
         "min": [
-          -1.265625,
-          -1.0458984375,
-          -3.580078125
+          -1.7294921875,
+          -1.169921875,
+          -3.935546875
         ],
         "max": [
-          2.099609375,
-          4.09765625,
-          2.23828125
+          3.046875,
+          4.140625,
+          3.876953125
         ]
       },
       "vat": {
         "file": "lod0.vat.gz",
-        "width": 3040,
+        "width": 3358,
         "height": 216,
-        "rowStride": 3040
-      }
+        "rowStride": 3358
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Idle_Loop",
+          "first": 0,
+          "frames": 75,
+          "fps": 30,
+          "duration": 2.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Walk_Loop",
+          "first": 75,
+          "frames": 40,
+          "fps": 30,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Punch_Jab",
+          "first": 115,
+          "frames": 27,
+          "fps": 30.00000110039348,
+          "duration": 0.8666666348775228,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 142,
+          "frames": 74,
+          "fps": 30.416665458016972,
+          "duration": 2.4000000953674316,
+          "loop": false
+        }
+      ]
     },
     {
       "level": 1,
       "model": "lod1.glb",
-      "vertices": 966,
-      "triangles": 828,
+      "vertices": 1080,
+      "triangles": 886,
       "minPixels": 0,
       "bounds": {
         "min": [
-          -1.2607421875,
-          -1.0458984375,
-          -3.580078125
+          -1.72265625,
+          -1.1650390625,
+          -3.93359375
         ],
         "max": [
-          2.099609375,
-          4.09765625,
-          2.23828125
+          3.037109375,
+          4.14453125,
+          3.875
         ]
       },
       "vat": {
         "file": "lod1.vat.gz",
-        "width": 1932,
+        "width": 2160,
         "height": 216,
-        "rowStride": 1932
-      }
+        "rowStride": 2160
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Idle_Loop",
+          "first": 0,
+          "frames": 75,
+          "fps": 30,
+          "duration": 2.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Walk_Loop",
+          "first": 75,
+          "frames": 40,
+          "fps": 30,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Punch_Jab",
+          "first": 115,
+          "frames": 27,
+          "fps": 30.00000110039348,
+          "duration": 0.8666666348775228,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 142,
+          "frames": 74,
+          "fps": 30.416665458016972,
+          "duration": 2.4000000953674316,
+          "loop": false
+        }
+      ]
     }
   ],
   "clipAliases": {

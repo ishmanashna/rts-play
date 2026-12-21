@@ -14,14 +14,14 @@
   },
   "bounds": {
     "min": [
-      -2.1875,
+      -2.220703125,
       -1.1376953125,
       -2.66796875
     ],
     "max": [
-      3.78515625,
-      3.8359375,
-      2.044921875
+      3.80078125,
+      3.884765625,
+      2.12890625
     ]
   },
   "clips": [
@@ -78,52 +78,146 @@
     {
       "level": 0,
       "model": "lod0.glb",
-      "vertices": 3653,
-      "triangles": 3526,
+      "vertices": 3938,
+      "triangles": 3900,
       "minPixels": 36,
       "bounds": {
         "min": [
-          -2.1875,
+          -2.220703125,
           -1.1376953125,
           -2.66796875
         ],
         "max": [
-          3.78515625,
-          3.8359375,
-          2.044921875
+          3.80078125,
+          3.884765625,
+          2.12890625
         ]
       },
       "vat": {
         "file": "lod0.vat.gz",
         "width": 4096,
-        "height": 257,
-        "rowStride": 7306
-      }
+        "height": 277,
+        "rowStride": 7876
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "studio:cherubim",
+          "first": 0,
+          "frames": 36,
+          "fps": 24,
+          "duration": 1.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "studio:cherubim",
+          "first": 36,
+          "frames": 26,
+          "fps": 23.636363636363633,
+          "duration": 1.1,
+          "loop": true
+        },
+        {
+          "name": "run",
+          "source": "studio:cherubim",
+          "first": 62,
+          "frames": 19,
+          "fps": 23.75,
+          "duration": 0.8,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "studio:cherubim",
+          "first": 81,
+          "frames": 31,
+          "fps": 24,
+          "duration": 1.25,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "studio:cherubim",
+          "first": 112,
+          "frames": 32,
+          "fps": 23.846153846153847,
+          "duration": 1.3,
+          "loop": false
+        }
+      ]
     },
     {
       "level": 1,
       "model": "lod1.glb",
-      "vertices": 2372,
-      "triangles": 1938,
+      "vertices": 2553,
+      "triangles": 2144,
       "minPixels": 0,
       "bounds": {
         "min": [
-          -2.1875,
+          -2.21875,
           -1.1376953125,
           -2.67578125
         ],
         "max": [
-          3.77734375,
-          3.83203125,
-          2.0546875
+          3.79296875,
+          3.8828125,
+          2.12890625
         ]
       },
       "vat": {
         "file": "lod1.vat.gz",
         "width": 4096,
-        "height": 167,
-        "rowStride": 4744
-      }
+        "height": 180,
+        "rowStride": 5106
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "studio:cherubim",
+          "first": 0,
+          "frames": 36,
+          "fps": 24,
+          "duration": 1.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "studio:cherubim",
+          "first": 36,
+          "frames": 26,
+          "fps": 23.636363636363633,
+          "duration": 1.1,
+          "loop": true
+        },
+        {
+          "name": "run",
+          "source": "studio:cherubim",
+          "first": 62,
+          "frames": 19,
+          "fps": 23.75,
+          "duration": 0.8,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "studio:cherubim",
+          "first": 81,
+          "frames": 31,
+          "fps": 24,
+          "duration": 1.25,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "studio:cherubim",
+          "first": 112,
+          "frames": 32,
+          "fps": 23.846153846153847,
+          "duration": 1.3,
+          "loop": false
+        }
+      ]
     }
   ],
   "icon": "icon.png"

@@ -14,14 +14,14 @@
   },
   "bounds": {
     "min": [
-      -3.107421875,
+      -3.146484375,
       -3.51953125,
-      -6.4453125
+      -6.54296875
     ],
     "max": [
       8.8359375,
-      9.5,
-      7.12109375
+      9.40625,
+      7.28515625
     ]
   },
   "clips": [
@@ -83,14 +83,14 @@
       "minPixels": 36,
       "bounds": {
         "min": [
-          -3.107421875,
+          -3.146484375,
           -3.51953125,
-          -6.4453125
+          -6.54296875
         ],
         "max": [
           8.8359375,
-          9.5,
-          7.12109375
+          9.40625,
+          7.28515625
         ]
       },
       "vat": {
@@ -98,7 +98,54 @@
         "width": 4096,
         "height": 198,
         "rowStride": 5632
-      }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "studio:behemoth",
+          "first": 0,
+          "frames": 36,
+          "fps": 24,
+          "duration": 1.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "studio:behemoth",
+          "first": 36,
+          "frames": 26,
+          "fps": 23.636363636363633,
+          "duration": 1.1,
+          "loop": true
+        },
+        {
+          "name": "run",
+          "source": "studio:behemoth",
+          "first": 62,
+          "frames": 19,
+          "fps": 23.75,
+          "duration": 0.8,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "studio:behemoth",
+          "first": 81,
+          "frames": 31,
+          "fps": 24,
+          "duration": 1.25,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "studio:behemoth",
+          "first": 112,
+          "frames": 32,
+          "fps": 23.846153846153847,
+          "duration": 1.3,
+          "loop": false
+        }
+      ]
     },
     {
       "level": 1,
@@ -108,14 +155,14 @@
       "minPixels": 0,
       "bounds": {
         "min": [
-          -3.107421875,
+          -3.146484375,
           -3.51953125,
-          -6.44921875
+          -6.546875
         ],
         "max": [
           8.8359375,
-          9.5,
-          7.12109375
+          9.40625,
+          7.28515625
         ]
       },
       "vat": {
@@ -123,7 +170,54 @@
         "width": 3634,
         "height": 144,
         "rowStride": 3634
-      }
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "studio:behemoth",
+          "first": 0,
+          "frames": 36,
+          "fps": 24,
+          "duration": 1.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "studio:behemoth",
+          "first": 36,
+          "frames": 26,
+          "fps": 23.636363636363633,
+          "duration": 1.1,
+          "loop": true
+        },
+        {
+          "name": "run",
+          "source": "studio:behemoth",
+          "first": 62,
+          "frames": 19,
+          "fps": 23.75,
+          "duration": 0.8,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "studio:behemoth",
+          "first": 81,
+          "frames": 31,
+          "fps": 24,
+          "duration": 1.25,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "studio:behemoth",
+          "first": 112,
+          "frames": 32,
+          "fps": 23.846153846153847,
+          "duration": 1.3,
+          "loop": false
+        }
+      ]
     }
   ],
   "icon": "icon.png"

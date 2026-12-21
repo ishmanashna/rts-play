@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "type": "unit",
+  "id": "manticore",
+  "units": "metres",
+  "up": "+Y",
+  "forward": "+Z",
+  "material": {
+    "albedo": "albedo.png",
+    "teamMask": {
+      "file": "team-mask.png",
+      "channel": "r"
+    }
+  },
+  "bounds": {
+    "min": [
+      -2.306640625,
+      0.004917144775390625,
+      -2.1796875
+    ],
+    "max": [
+      2.06640625,
+      3.44921875,
+      1.998046875
+    ]
+  },
+  "clips": [
+    {
+      "name": "idle",
+      "source": "manticore",
+      "first": 0,
+      "frames": 20,
+      "duration": 2,
+      "loop": true,
+      "fps": 10
+    },
+    {
+      "name": "walk",
+      "source": "manticore",
+      "first": 20,
+      "frames": 24,
+      "duration": 0.8,
+      "loop": true,
+      "fps": 30
+    },
+    {
+      "name": "attack",
+      "source": "manticore",
+      "first": 44,
+      "frames": 23,
+      "duration": 0.9,
+      "loop": false,
+      "fps": 24.444444444444443
+    },
+    {
+      "name": "death",
+      "source": "manticore",
+      "first": 67,
+      "frames": 24,
+      "duration": 1.3,
+      "loop": false,
+      "fps": 17.692307692307693
+    }
+  ],
+  "clipAliases": {
+    "die": "death"
+  },
+  "lods": [
+    {
+      "level": 0,
+      "model": "lod0.glb",
+      "vertices": 9903,
+      "triangles": 3301,
+      "minPixels": 38,
+      "bounds": {
+        "min": [
+          -2.306640625,
+          0.004917144775390625,
+          -2.1796875
+        ],
+        "max": [
+          2.064453125,
+          3.44921875,
+          1.998046875
+        ]
+      },
+      "vat": {
+        "file": "lod0.vat.gz",
+        "width": 4096,
+        "height": 441,
+        "rowStride": 19806
+      }
+    },
+    {
+      "level": 1,
+      "model": "lod1.glb",
+      "vertices": 4701,
+      "triangles": 1567,
+      "minPixels": 0,
+      "bounds": {
+        "min": [
+          -2.306640625,
+          0.00739288330078125,
+          -2.154296875
+        ],
+        "max": [
+          2.06640625,
+          3.435546875,
+          1.9970703125
+        ]
+      },
+      "vat": {
+        "file": "lod1.vat.gz",
+        "width": 4096,
+        "height": 209,
+        "rowStride": 9402
+      }
+    }
+  ]
+}

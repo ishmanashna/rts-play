@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "type": "unit",
+  "id": "scorpion-men",
+  "units": "metres",
+  "up": "+Y",
+  "forward": "+Z",
+  "material": {
+    "albedo": "albedo.png",
+    "teamMask": {
+      "file": "team-mask.png",
+      "channel": "r"
+    }
+  },
+  "bounds": {
+    "min": [
+      -1.6826171875,
+      -0.0222625732421875,
+      -2.3671875
+    ],
+    "max": [
+      1.6826171875,
+      3.876953125,
+      2.4765625
+    ]
+  },
+  "clips": [
+    {
+      "name": "idle",
+      "source": "scorpion-men",
+      "first": 0,
+      "frames": 20,
+      "duration": 2,
+      "loop": true,
+      "fps": 10
+    },
+    {
+      "name": "walk",
+      "source": "scorpion-men",
+      "first": 20,
+      "frames": 24,
+      "duration": 0.8,
+      "loop": true,
+      "fps": 30
+    },
+    {
+      "name": "attack",
+      "source": "scorpion-men",
+      "first": 44,
+      "frames": 23,
+      "duration": 0.9,
+      "loop": false,
+      "fps": 24.444444444444443
+    },
+    {
+      "name": "death",
+      "source": "scorpion-men",
+      "first": 67,
+      "frames": 24,
+      "duration": 1.3,
+      "loop": false,
+      "fps": 17.692307692307693
+    }
+  ],
+  "clipAliases": {
+    "die": "death"
+  },
+  "lods": [
+    {
+      "level": 0,
+      "model": "lod0.glb",
+      "vertices": 10776,
+      "triangles": 3592,
+      "minPixels": 38,
+      "bounds": {
+        "min": [
+          -1.6533203125,
+          -0.01273345947265625,
+          -2.361328125
+        ],
+        "max": [
+          1.6533203125,
+          3.876953125,
+          2.4765625
+        ]
+      },
+      "vat": {
+        "file": "lod0.vat.gz",
+        "width": 4096,
+        "height": 479,
+        "rowStride": 21552
+      }
+    },
+    {
+      "level": 1,
+      "model": "lod1.glb",
+      "vertices": 4410,
+      "triangles": 1470,
+      "minPixels": 0,
+      "bounds": {
+        "min": [
+          -1.6826171875,
+          -0.0222625732421875,
+          -2.3671875
+        ],
+        "max": [
+          1.6826171875,
+          3.87109375,
+          2.47265625
+        ]
+      },
+      "vat": {
+        "file": "lod1.vat.gz",
+        "width": 4096,
+        "height": 196,
+        "rowStride": 8820
+      }
+    }
+  ]
+}
