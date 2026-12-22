@@ -20,7 +20,7 @@
     ],
     "max": [
       2.6953125,
-      4.74609375,
+      4.60546875,
       2.9140625
     ]
   },
@@ -66,7 +66,7 @@
     {
       "level": 0,
       "model": "lod0.glb",
-      "vertices": 1679,
+      "vertices": 1656,
       "triangles": 1528,
       "minPixels": 36,
       "bounds": {
@@ -77,15 +77,15 @@
         ],
         "max": [
           2.6953125,
-          4.74609375,
+          4.60546875,
           2.9140625
         ]
       },
       "vat": {
         "file": "lod0.vat.gz",
-        "width": 3358,
+        "width": 3312,
         "height": 138,
-        "rowStride": 3358
+        "rowStride": 3312
       },
       "clips": [
         {
@@ -129,7 +129,7 @@
     {
       "level": 1,
       "model": "lod1.glb",
-      "vertices": 1080,
+      "vertices": 1074,
       "triangles": 886,
       "minPixels": 0,
       "bounds": {
@@ -140,15 +140,15 @@
         ],
         "max": [
           2.685546875,
-          4.7421875,
+          4.60546875,
           2.908203125
         ]
       },
       "vat": {
         "file": "lod1.vat.gz",
-        "width": 2160,
+        "width": 2148,
         "height": 138,
-        "rowStride": 2160
+        "rowStride": 2148
       },
       "clips": [
         {
