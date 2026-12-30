@@ -14,14 +14,14 @@
   },
   "bounds": {
     "min": [
-      -1.07421875,
-      0,
-      -2.017578125
+      -0.80712890625,
+      -0.404052734375,
+      -1.9453125
     ],
     "max": [
-      1.07421875,
-      1.6396484375,
-      1.8662109375
+      1.802734375,
+      1.9990234375,
+      2.37109375
     ]
   },
   "clips": [
@@ -29,37 +29,55 @@
       "name": "idle",
       "source": "ox-cart",
       "first": 0,
-      "frames": 20,
+      "frames": 40,
       "duration": 2,
-      "loop": true,
-      "fps": 10
+      "fps": 20,
+      "loop": true
     },
     {
       "name": "walk",
-      "source": "ox-cart",
-      "first": 20,
-      "frames": 64,
-      "duration": 3.2,
-      "loop": true,
-      "fps": 20
+      "source": "Greek_walk",
+      "first": 40,
+      "frames": 20,
+      "duration": 1,
+      "fps": 20,
+      "loop": true
     },
     {
       "name": "attack",
+      "source": "Greek_attack",
+      "first": 60,
+      "frames": 21,
+      "duration": 1,
+      "fps": 20,
+      "loop": false
+    },
+    {
+      "name": "attack2",
       "source": "ox-cart",
-      "first": 84,
-      "frames": 23,
-      "duration": 0.9,
-      "loop": false,
-      "fps": 24.444444444444443
+      "first": 81,
+      "frames": 21,
+      "duration": 1,
+      "fps": 20,
+      "loop": false
+    },
+    {
+      "name": "hit",
+      "source": "ox-cart",
+      "first": 102,
+      "frames": 9,
+      "duration": 0.4,
+      "fps": 20,
+      "loop": false
     },
     {
       "name": "death",
       "source": "ox-cart",
-      "first": 107,
-      "frames": 24,
-      "duration": 1.3,
-      "loop": false,
-      "fps": 17.692307692307693
+      "first": 111,
+      "frames": 33,
+      "duration": 1.6,
+      "fps": 20,
+      "loop": false
     }
   ],
   "clipAliases": {
@@ -69,51 +87,173 @@
     {
       "level": 0,
       "model": "lod0.glb",
-      "vertices": 10482,
-      "triangles": 3494,
+      "vertices": 3421,
+      "triangles": 3594,
       "minPixels": 38,
       "bounds": {
         "min": [
-          -1.07421875,
-          0,
-          -2.017578125
+          -0.80712890625,
+          -0.404052734375,
+          -1.9453125
         ],
         "max": [
-          1.07421875,
-          1.638671875,
-          1.86328125
+          1.802734375,
+          1.9990234375,
+          2.37109375
         ]
       },
       "vat": {
         "file": "lod0.vat.gz",
         "width": 4096,
-        "height": 671,
-        "rowStride": 20964
+        "height": 241,
+        "rowStride": 6842
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "ox-cart",
+          "first": 0,
+          "frames": 40,
+          "duration": 2,
+          "fps": 20,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Greek_walk",
+          "first": 40,
+          "frames": 20,
+          "duration": 1,
+          "fps": 20,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Greek_attack",
+          "first": 60,
+          "frames": 21,
+          "duration": 1,
+          "fps": 20,
+          "loop": false
+        },
+        {
+          "name": "attack2",
+          "source": "ox-cart",
+          "first": 81,
+          "frames": 21,
+          "duration": 1,
+          "fps": 20,
+          "loop": false
+        },
+        {
+          "name": "hit",
+          "source": "ox-cart",
+          "first": 102,
+          "frames": 9,
+          "duration": 0.4,
+          "fps": 20,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "ox-cart",
+          "first": 111,
+          "frames": 33,
+          "duration": 1.6,
+          "fps": 20,
+          "loop": false
+        }
+      ],
+      "lowRank": {
+        "file": "lod0.lr",
+        "frames": 144,
+        "rank": 20
       }
     },
     {
       "level": 1,
       "model": "lod1.glb",
-      "vertices": 4290,
-      "triangles": 1430,
+      "vertices": 2181,
+      "triangles": 1868,
       "minPixels": 0,
       "bounds": {
         "min": [
-          -1.07421875,
-          0.0020008087158203125,
-          -2.017578125
+          -0.80712890625,
+          -0.404052734375,
+          -1.9384765625
         ],
         "max": [
-          1.07421875,
-          1.6396484375,
-          1.8662109375
+          1.802734375,
+          1.9853515625,
+          2.369140625
         ]
       },
       "vat": {
         "file": "lod1.vat.gz",
         "width": 4096,
-        "height": 275,
-        "rowStride": 8580
+        "height": 154,
+        "rowStride": 4362
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "ox-cart",
+          "first": 0,
+          "frames": 40,
+          "duration": 2,
+          "fps": 20,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Greek_walk",
+          "first": 40,
+          "frames": 20,
+          "duration": 1,
+          "fps": 20,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Greek_attack",
+          "first": 60,
+          "frames": 21,
+          "duration": 1,
+          "fps": 20,
+          "loop": false
+        },
+        {
+          "name": "attack2",
+          "source": "ox-cart",
+          "first": 81,
+          "frames": 21,
+          "duration": 1,
+          "fps": 20,
+          "loop": false
+        },
+        {
+          "name": "hit",
+          "source": "ox-cart",
+          "first": 102,
+          "frames": 9,
+          "duration": 0.4,
+          "fps": 20,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "ox-cart",
+          "first": 111,
+          "frames": 33,
+          "duration": 1.6,
+          "fps": 20,
+          "loop": false
+        }
+      ],
+      "lowRank": {
+        "file": "lod1.lr",
+        "frames": 144,
+        "rank": 20
       }
     }
   ]

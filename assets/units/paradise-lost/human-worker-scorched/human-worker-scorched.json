@@ -139,10 +139,15 @@
         ]
       },
       "vat": {
-        "file": "../human-worker/lod0.vat.gz",
+        "file": "../human-worker/lod0.vat",
         "width": 3950,
         "height": 309,
         "rowStride": 3950
+      },
+      "lowRank": {
+        "file": "lod0.lr",
+        "frames": 309,
+        "rank": 60
       }
     },
     {
@@ -164,10 +169,15 @@
         ]
       },
       "vat": {
-        "file": "../human-worker/lod1.vat.gz",
+        "file": "../human-worker/lod1.vat",
         "width": 2496,
         "height": 309,
         "rowStride": 2496
+      },
+      "lowRank": {
+        "file": "lod1.lr",
+        "frames": 309,
+        "rank": 64
       }
     }
   ],

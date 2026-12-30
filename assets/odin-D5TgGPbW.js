@@ -1,0 +1,1 @@
+var e=new URL(`odin-BvTl9YJT.glb`,import.meta.url).href;export{e as default};

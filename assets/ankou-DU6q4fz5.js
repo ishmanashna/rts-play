@@ -1,0 +1,1 @@
+var e=new URL(`ankou-BPUoF9BL.glb`,import.meta.url).href;export{e as default};

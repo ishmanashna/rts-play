@@ -94,10 +94,15 @@
         ]
       },
       "vat": {
-        "file": "../human-infantry/lod0.vat.gz",
+        "file": "../human-infantry/lod0.vat",
         "width": 4096,
         "height": 197,
         "rowStride": 4512
+      },
+      "lowRank": {
+        "file": "lod0.lr",
+        "frames": 178,
+        "rank": 52
       }
     },
     {
@@ -119,10 +124,15 @@
         ]
       },
       "vat": {
-        "file": "../human-infantry/lod1.vat.gz",
+        "file": "../human-infantry/lod1.vat",
         "width": 2860,
         "height": 178,
         "rowStride": 2860
+      },
+      "lowRank": {
+        "file": "lod1.lr",
+        "frames": 178,
+        "rank": 52
       }
     }
   ],

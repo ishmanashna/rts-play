@@ -94,7 +94,7 @@
         ]
       },
       "vat": {
-        "file": "lod0.vat.gz",
+        "file": "lod0.vat",
         "width": 4096,
         "height": 277,
         "rowStride": 4230
@@ -145,7 +145,12 @@
           "duration": 2.0999999046325684,
           "loop": true
         }
-      ]
+      ],
+      "lowRank": {
+        "file": "lod0.lr",
+        "frames": 268,
+        "rank": 44
+      }
     },
     {
       "level": 1,
@@ -166,7 +171,7 @@
         ]
       },
       "vat": {
-        "file": "lod1.vat.gz",
+        "file": "lod1.vat",
         "width": 2794,
         "height": 268,
         "rowStride": 2794
@@ -217,7 +222,12 @@
           "duration": 2.0999999046325684,
           "loop": true
         }
-      ]
+      ],
+      "lowRank": {
+        "file": "lod1.lr",
+        "frames": 268,
+        "rank": 44
+      }
     }
   ],
   "icon": "icon.png"

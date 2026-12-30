@@ -1,0 +1,1 @@
+var e=new URL(`koschei-QoxlMItg.glb`,import.meta.url).href;export{e as default};

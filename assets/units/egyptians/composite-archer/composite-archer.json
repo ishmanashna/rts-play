@@ -85,10 +85,15 @@
         ]
       },
       "vat": {
-        "file": "lod0.vat.gz",
+        "file": "lod0.vat",
         "width": 4096,
         "height": 221,
         "rowStride": 4190
+      },
+      "lowRank": {
+        "file": "lod0.lr",
+        "frames": 216,
+        "rank": 40
       }
     },
     {
@@ -110,10 +115,15 @@
         ]
       },
       "vat": {
-        "file": "lod1.vat.gz",
+        "file": "lod1.vat",
         "width": 2556,
         "height": 216,
         "rowStride": 2556
+      },
+      "lowRank": {
+        "file": "lod1.lr",
+        "frames": 216,
+        "rank": 40
       }
     }
   ],

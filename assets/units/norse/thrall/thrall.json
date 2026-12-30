@@ -14,20 +14,20 @@
   },
   "bounds": {
     "min": [
-      -0.650390625,
+      -1.2626953125,
       -0.2158203125,
       -1.6875
     ],
     "max": [
-      0.68994140625,
-      1.9580078125,
-      1.248046875
+      0.7177734375,
+      2.171875,
+      1.423828125
     ]
   },
   "clips": [
     {
       "name": "idle",
-      "source": "Idle_Loop",
+      "source": "Greek_idle",
       "first": 0,
       "frames": 75,
       "fps": 30,
@@ -36,7 +36,7 @@
     },
     {
       "name": "walk",
-      "source": "Walk_Loop",
+      "source": "Greek_walk",
       "first": 75,
       "frames": 40,
       "fps": 30,
@@ -45,17 +45,35 @@
     },
     {
       "name": "attack",
-      "source": "Sword_Attack",
+      "source": "Greek_attack",
       "first": 115,
+      "frames": 27,
+      "fps": 30.00000110039348,
+      "duration": 0.8666666348775228,
+      "loop": false
+    },
+    {
+      "name": "attack2",
+      "source": "Sword_Attack",
+      "first": 142,
       "frames": 47,
       "fps": 30.000000621961522,
       "duration": 1.5333333015441895,
       "loop": false
     },
     {
+      "name": "hit",
+      "source": "Hit_Chest",
+      "first": 189,
+      "frames": 11,
+      "fps": 30,
+      "duration": 0.3333333333333333,
+      "loop": false
+    },
+    {
       "name": "death",
       "source": "Death01",
-      "first": 162,
+      "first": 200,
       "frames": 74,
       "fps": 30.416665458016972,
       "duration": 2.4000000953674316,
@@ -64,7 +82,7 @@
     {
       "name": "gather",
       "source": "@gather",
-      "first": 236,
+      "first": 274,
       "frames": 48,
       "fps": 30,
       "duration": 1.6,
@@ -73,7 +91,7 @@
     {
       "name": "chop",
       "source": "@chop",
-      "first": 284,
+      "first": 322,
       "frames": 36,
       "fps": 30,
       "duration": 1.2,
@@ -82,7 +100,7 @@
     {
       "name": "mine",
       "source": "@mine",
-      "first": 320,
+      "first": 358,
       "frames": 42,
       "fps": 30.000000000000004,
       "duration": 1.4,
@@ -91,7 +109,7 @@
     {
       "name": "build",
       "source": "@build",
-      "first": 362,
+      "first": 400,
       "frames": 30,
       "fps": 30,
       "duration": 1,
@@ -100,7 +118,7 @@
     {
       "name": "carry",
       "source": "@carry",
-      "first": 392,
+      "first": 430,
       "frames": 40,
       "fps": 30.000000000750003,
       "duration": 1.3333333333,
@@ -116,21 +134,127 @@
       "minPixels": 28,
       "bounds": {
         "min": [
-          -0.650390625,
+          -1.2626953125,
           -0.2158203125,
           -1.6875
         ],
         "max": [
-          0.68994140625,
-          1.9580078125,
-          1.248046875
+          0.7177734375,
+          2.171875,
+          1.423828125
         ]
       },
       "vat": {
-        "file": "lod0.vat.gz",
+        "file": "lod0.vat",
         "width": 3926,
-        "height": 432,
+        "height": 470,
         "rowStride": 3926
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Greek_idle",
+          "first": 0,
+          "frames": 75,
+          "fps": 30,
+          "duration": 2.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Greek_walk",
+          "first": 75,
+          "frames": 40,
+          "fps": 30,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Greek_attack",
+          "first": 115,
+          "frames": 27,
+          "fps": 30.00000110039348,
+          "duration": 0.8666666348775228,
+          "loop": false
+        },
+        {
+          "name": "attack2",
+          "source": "Sword_Attack",
+          "first": 142,
+          "frames": 47,
+          "fps": 30.000000621961522,
+          "duration": 1.5333333015441895,
+          "loop": false
+        },
+        {
+          "name": "hit",
+          "source": "Hit_Chest",
+          "first": 189,
+          "frames": 11,
+          "fps": 30,
+          "duration": 0.3333333333333333,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 200,
+          "frames": 74,
+          "fps": 30.416665458016972,
+          "duration": 2.4000000953674316,
+          "loop": false
+        },
+        {
+          "name": "gather",
+          "source": "@gather",
+          "first": 274,
+          "frames": 48,
+          "fps": 30,
+          "duration": 1.6,
+          "loop": true
+        },
+        {
+          "name": "chop",
+          "source": "@chop",
+          "first": 322,
+          "frames": 36,
+          "fps": 30,
+          "duration": 1.2,
+          "loop": true
+        },
+        {
+          "name": "mine",
+          "source": "@mine",
+          "first": 358,
+          "frames": 42,
+          "fps": 30.000000000000004,
+          "duration": 1.4,
+          "loop": true
+        },
+        {
+          "name": "build",
+          "source": "@build",
+          "first": 400,
+          "frames": 30,
+          "fps": 30,
+          "duration": 1,
+          "loop": true
+        },
+        {
+          "name": "carry",
+          "source": "@carry",
+          "first": 430,
+          "frames": 40,
+          "fps": 30.000000000750003,
+          "duration": 1.3333333333,
+          "loop": true
+        }
+      ],
+      "lowRank": {
+        "file": "lod0.lr",
+        "frames": 470,
+        "rank": 60
       }
     },
     {
@@ -141,21 +265,127 @@
       "minPixels": 0,
       "bounds": {
         "min": [
-          -0.64892578125,
+          -1.2626953125,
           -0.2222900390625,
           -1.6875
         ],
         "max": [
-          0.68359375,
-          1.9580078125,
-          1.248046875
+          0.7041015625,
+          2.171875,
+          1.423828125
         ]
       },
       "vat": {
-        "file": "lod1.vat.gz",
+        "file": "lod1.vat",
         "width": 2312,
-        "height": 432,
+        "height": 470,
         "rowStride": 2312
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Greek_idle",
+          "first": 0,
+          "frames": 75,
+          "fps": 30,
+          "duration": 2.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Greek_walk",
+          "first": 75,
+          "frames": 40,
+          "fps": 30,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Greek_attack",
+          "first": 115,
+          "frames": 27,
+          "fps": 30.00000110039348,
+          "duration": 0.8666666348775228,
+          "loop": false
+        },
+        {
+          "name": "attack2",
+          "source": "Sword_Attack",
+          "first": 142,
+          "frames": 47,
+          "fps": 30.000000621961522,
+          "duration": 1.5333333015441895,
+          "loop": false
+        },
+        {
+          "name": "hit",
+          "source": "Hit_Chest",
+          "first": 189,
+          "frames": 11,
+          "fps": 30,
+          "duration": 0.3333333333333333,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 200,
+          "frames": 74,
+          "fps": 30.416665458016972,
+          "duration": 2.4000000953674316,
+          "loop": false
+        },
+        {
+          "name": "gather",
+          "source": "@gather",
+          "first": 274,
+          "frames": 48,
+          "fps": 30,
+          "duration": 1.6,
+          "loop": true
+        },
+        {
+          "name": "chop",
+          "source": "@chop",
+          "first": 322,
+          "frames": 36,
+          "fps": 30,
+          "duration": 1.2,
+          "loop": true
+        },
+        {
+          "name": "mine",
+          "source": "@mine",
+          "first": 358,
+          "frames": 42,
+          "fps": 30.000000000000004,
+          "duration": 1.4,
+          "loop": true
+        },
+        {
+          "name": "build",
+          "source": "@build",
+          "first": 400,
+          "frames": 30,
+          "fps": 30,
+          "duration": 1,
+          "loop": true
+        },
+        {
+          "name": "carry",
+          "source": "@carry",
+          "first": 430,
+          "frames": 40,
+          "fps": 30.000000000750003,
+          "duration": 1.3333333333,
+          "loop": true
+        }
+      ],
+      "lowRank": {
+        "file": "lod1.lr",
+        "frames": 470,
+        "rank": 60
       }
     }
   ],

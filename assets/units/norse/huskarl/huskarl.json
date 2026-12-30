@@ -14,20 +14,20 @@
   },
   "bounds": {
     "min": [
-      -0.798828125,
-      -0.390380859375,
-      -2.09375
+      -1.857421875,
+      -0.431396484375,
+      -2.193359375
     ],
     "max": [
-      1.140625,
-      2.23046875,
-      1.7646484375
+      1.45703125,
+      2.974609375,
+      2.021484375
     ]
   },
   "clips": [
     {
       "name": "idle",
-      "source": "Sword_Idle",
+      "source": "Greek_idle",
       "first": 0,
       "frames": 50,
       "fps": 30,
@@ -36,7 +36,7 @@
     },
     {
       "name": "walk",
-      "source": "Walk_Formal_Loop",
+      "source": "Greek_walk",
       "first": 50,
       "frames": 40,
       "fps": 30,
@@ -45,7 +45,7 @@
     },
     {
       "name": "attack",
-      "source": "Sword_Attack",
+      "source": "Greek_attack",
       "first": 90,
       "frames": 47,
       "fps": 30.000000621961522,
@@ -53,9 +53,27 @@
       "loop": false
     },
     {
+      "name": "attack2",
+      "source": "Sword_Attack",
+      "first": 137,
+      "frames": 47,
+      "fps": 30.000000621961522,
+      "duration": 1.5333333015441895,
+      "loop": false
+    },
+    {
+      "name": "hit",
+      "source": "Hit_Chest",
+      "first": 184,
+      "frames": 11,
+      "fps": 30,
+      "duration": 0.3333333333333333,
+      "loop": false
+    },
+    {
       "name": "death",
       "source": "Death01",
-      "first": 137,
+      "first": 195,
       "frames": 74,
       "fps": 30.416665458016972,
       "duration": 2.4000000953674316,
@@ -66,51 +84,173 @@
     {
       "level": 0,
       "model": "lod0.glb",
-      "vertices": 4159,
-      "triangles": 3472,
+      "vertices": 4466,
+      "triangles": 3660,
       "minPixels": 28,
       "bounds": {
         "min": [
-          -0.798828125,
-          -0.390380859375,
-          -2.09375
+          -1.857421875,
+          -0.431396484375,
+          -2.193359375
         ],
         "max": [
-          1.140625,
-          2.23046875,
-          1.7646484375
+          1.45703125,
+          2.974609375,
+          2.021484375
         ]
       },
       "vat": {
-        "file": "lod0.vat.gz",
+        "file": "lod0.vat",
         "width": 4096,
-        "height": 429,
-        "rowStride": 8318
+        "height": 587,
+        "rowStride": 8932
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Greek_idle",
+          "first": 0,
+          "frames": 50,
+          "fps": 30,
+          "duration": 1.6666666666666667,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Greek_walk",
+          "first": 50,
+          "frames": 40,
+          "fps": 30,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Greek_attack",
+          "first": 90,
+          "frames": 47,
+          "fps": 30.000000621961522,
+          "duration": 1.5333333015441895,
+          "loop": false
+        },
+        {
+          "name": "attack2",
+          "source": "Sword_Attack",
+          "first": 137,
+          "frames": 47,
+          "fps": 30.000000621961522,
+          "duration": 1.5333333015441895,
+          "loop": false
+        },
+        {
+          "name": "hit",
+          "source": "Hit_Chest",
+          "first": 184,
+          "frames": 11,
+          "fps": 30,
+          "duration": 0.3333333333333333,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 195,
+          "frames": 74,
+          "fps": 30.416665458016972,
+          "duration": 2.4000000953674316,
+          "loop": false
+        }
+      ],
+      "lowRank": {
+        "file": "lod0.lr",
+        "frames": 269,
+        "rank": 48
       }
     },
     {
       "level": 1,
       "model": "lod1.glb",
-      "vertices": 2453,
-      "triangles": 1805,
+      "vertices": 2655,
+      "triangles": 1902,
       "minPixels": 0,
       "bounds": {
         "min": [
-          -0.79833984375,
-          -0.390869140625,
-          -2.09375
+          -1.857421875,
+          -0.431396484375,
+          -2.193359375
         ],
         "max": [
-          1.140625,
-          2.23046875,
-          1.7646484375
+          1.45703125,
+          2.974609375,
+          2.021484375
         ]
       },
       "vat": {
-        "file": "lod1.vat.gz",
+        "file": "lod1.vat",
         "width": 4096,
-        "height": 253,
-        "rowStride": 4906
+        "height": 349,
+        "rowStride": 5310
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Greek_idle",
+          "first": 0,
+          "frames": 50,
+          "fps": 30,
+          "duration": 1.6666666666666667,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Greek_walk",
+          "first": 50,
+          "frames": 40,
+          "fps": 30,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Greek_attack",
+          "first": 90,
+          "frames": 47,
+          "fps": 30.000000621961522,
+          "duration": 1.5333333015441895,
+          "loop": false
+        },
+        {
+          "name": "attack2",
+          "source": "Sword_Attack",
+          "first": 137,
+          "frames": 47,
+          "fps": 30.000000621961522,
+          "duration": 1.5333333015441895,
+          "loop": false
+        },
+        {
+          "name": "hit",
+          "source": "Hit_Chest",
+          "first": 184,
+          "frames": 11,
+          "fps": 30,
+          "duration": 0.3333333333333333,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 195,
+          "frames": 74,
+          "fps": 30.416665458016972,
+          "duration": 2.4000000953674316,
+          "loop": false
+        }
+      ],
+      "lowRank": {
+        "file": "lod1.lr",
+        "frames": 269,
+        "rank": 48
       }
     }
   ],

@@ -89,6 +89,11 @@
         "width": 4096,
         "height": 479,
         "rowStride": 21552
+      },
+      "lowRank": {
+        "file": "lod0.lr",
+        "frames": 91,
+        "rank": 20
       }
     },
     {
@@ -114,6 +119,11 @@
         "width": 4096,
         "height": 196,
         "rowStride": 8820
+      },
+      "lowRank": {
+        "file": "lod1.lr",
+        "frames": 91,
+        "rank": 20
       }
     }
   ]

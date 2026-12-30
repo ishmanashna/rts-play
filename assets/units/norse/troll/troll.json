@@ -14,20 +14,20 @@
   },
   "bounds": {
     "min": [
-      -2.314453125,
-      -0.732421875,
-      -5.16015625
+      -4.73828125,
+      -0.008544921875,
+      -5.65625
     ],
     "max": [
-      1.572265625,
-      4.96484375,
-      3.685546875
+      4.265625,
+      7.68359375,
+      6.98828125
     ]
   },
   "clips": [
     {
       "name": "idle",
-      "source": "Idle_Loop",
+      "source": "Greek_idle",
       "first": 0,
       "frames": 75,
       "fps": 30,
@@ -36,7 +36,7 @@
     },
     {
       "name": "walk",
-      "source": "Walk_Formal_Loop",
+      "source": "Greek_walk",
       "first": 75,
       "frames": 40,
       "fps": 30,
@@ -45,17 +45,35 @@
     },
     {
       "name": "attack",
-      "source": "Spell_Simple_Shoot",
+      "source": "Greek_attack",
       "first": 115,
+      "frames": 27,
+      "fps": 30.00000110039348,
+      "duration": 0.8666666348775228,
+      "loop": false
+    },
+    {
+      "name": "attack2",
+      "source": "Spell_Simple_Shoot",
+      "first": 142,
       "frames": 16,
       "fps": 30,
       "duration": 0.5,
       "loop": false
     },
     {
+      "name": "hit",
+      "source": "Hit_Chest",
+      "first": 158,
+      "frames": 11,
+      "fps": 30,
+      "duration": 0.3333333333333333,
+      "loop": false
+    },
+    {
       "name": "death",
       "source": "Death01",
-      "first": 131,
+      "first": 169,
       "frames": 74,
       "fps": 30.416665458016972,
       "duration": 2.4000000953674316,
@@ -66,51 +84,173 @@
     {
       "level": 0,
       "model": "lod0.glb",
-      "vertices": 2125,
-      "triangles": 1964,
+      "vertices": 4127,
+      "triangles": 5252,
       "minPixels": 45,
       "bounds": {
         "min": [
-          -2.314453125,
-          -0.732421875,
-          -5.16015625
+          -4.73828125,
+          -0.008544921875,
+          -5.65625
         ],
         "max": [
-          1.572265625,
-          4.96484375,
-          3.685546875
+          4.265625,
+          7.68359375,
+          6.98828125
         ]
       },
       "vat": {
-        "file": "lod0.vat.gz",
+        "file": "lod0.vat",
         "width": 4096,
-        "height": 213,
-        "rowStride": 4250
+        "height": 490,
+        "rowStride": 8254
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Greek_idle",
+          "first": 0,
+          "frames": 75,
+          "fps": 30,
+          "duration": 2.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Greek_walk",
+          "first": 75,
+          "frames": 40,
+          "fps": 30,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Greek_attack",
+          "first": 115,
+          "frames": 27,
+          "fps": 30.00000110039348,
+          "duration": 0.8666666348775228,
+          "loop": false
+        },
+        {
+          "name": "attack2",
+          "source": "Spell_Simple_Shoot",
+          "first": 142,
+          "frames": 16,
+          "fps": 30,
+          "duration": 0.5,
+          "loop": false
+        },
+        {
+          "name": "hit",
+          "source": "Hit_Chest",
+          "first": 158,
+          "frames": 11,
+          "fps": 30,
+          "duration": 0.3333333333333333,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 169,
+          "frames": 74,
+          "fps": 30.416665458016972,
+          "duration": 2.4000000953674316,
+          "loop": false
+        }
+      ],
+      "lowRank": {
+        "file": "lod0.lr",
+        "frames": 243,
+        "rank": 36
       }
     },
     {
       "level": 1,
       "model": "lod1.glb",
-      "vertices": 1360,
-      "triangles": 1098,
+      "vertices": 2586,
+      "triangles": 2940,
       "minPixels": 0,
       "bounds": {
         "min": [
-          -2.306640625,
-          -0.7314453125,
-          -5.16015625
+          -4.734375,
+          -0.0127410888671875,
+          -5.65625
         ],
         "max": [
-          1.4677734375,
-          4.95703125,
-          3.673828125
+          4.26171875,
+          7.68359375,
+          6.98828125
         ]
       },
       "vat": {
-        "file": "lod1.vat.gz",
-        "width": 2720,
-        "height": 205,
-        "rowStride": 2720
+        "file": "lod1.vat",
+        "width": 4096,
+        "height": 307,
+        "rowStride": 5172
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Greek_idle",
+          "first": 0,
+          "frames": 75,
+          "fps": 30,
+          "duration": 2.5,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Greek_walk",
+          "first": 75,
+          "frames": 40,
+          "fps": 30,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Greek_attack",
+          "first": 115,
+          "frames": 27,
+          "fps": 30.00000110039348,
+          "duration": 0.8666666348775228,
+          "loop": false
+        },
+        {
+          "name": "attack2",
+          "source": "Spell_Simple_Shoot",
+          "first": 142,
+          "frames": 16,
+          "fps": 30,
+          "duration": 0.5,
+          "loop": false
+        },
+        {
+          "name": "hit",
+          "source": "Hit_Chest",
+          "first": 158,
+          "frames": 11,
+          "fps": 30,
+          "duration": 0.3333333333333333,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 169,
+          "frames": 74,
+          "fps": 30.416665458016972,
+          "duration": 2.4000000953674316,
+          "loop": false
+        }
+      ],
+      "lowRank": {
+        "file": "lod1.lr",
+        "frames": 243,
+        "rank": 36
       }
     }
   ],

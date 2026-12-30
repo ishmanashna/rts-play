@@ -14,52 +14,70 @@
   },
   "bounds": {
     "min": [
-      -0.53955078125,
-      0.0004715919494628906,
-      -1.3125
+      -0.5576171875,
+      -0.09075927734375,
+      -1.7158203125
     ],
     "max": [
-      0.541015625,
-      1.2275390625,
-      1.224609375
+      1.9169921875,
+      1.994140625,
+      1.91796875
     ]
   },
   "clips": [
     {
       "name": "idle",
-      "source": "wolves",
+      "source": "wolf-scout",
       "first": 0,
-      "frames": 20,
+      "frames": 40,
       "duration": 2,
-      "loop": true,
-      "fps": 10
+      "fps": 20,
+      "loop": true
     },
     {
       "name": "walk",
-      "source": "wolves",
-      "first": 20,
-      "frames": 24,
-      "duration": 0.8,
-      "loop": true,
-      "fps": 30
+      "source": "Greek_walk",
+      "first": 40,
+      "frames": 20,
+      "duration": 1,
+      "fps": 20,
+      "loop": true
     },
     {
       "name": "attack",
-      "source": "wolves",
-      "first": 44,
-      "frames": 23,
-      "duration": 0.9,
-      "loop": false,
-      "fps": 24.444444444444443
+      "source": "Greek_attack",
+      "first": 60,
+      "frames": 21,
+      "duration": 1,
+      "fps": 20,
+      "loop": false
+    },
+    {
+      "name": "attack2",
+      "source": "wolf-scout",
+      "first": 81,
+      "frames": 21,
+      "duration": 1,
+      "fps": 20,
+      "loop": false
+    },
+    {
+      "name": "hit",
+      "source": "wolf-scout",
+      "first": 102,
+      "frames": 9,
+      "duration": 0.4,
+      "fps": 20,
+      "loop": false
     },
     {
       "name": "death",
-      "source": "wolves",
-      "first": 67,
-      "frames": 24,
-      "duration": 1.3,
-      "loop": false,
-      "fps": 17.692307692307693
+      "source": "wolf-scout",
+      "first": 111,
+      "frames": 33,
+      "duration": 1.6,
+      "fps": 20,
+      "loop": false
     }
   ],
   "clipAliases": {
@@ -69,51 +87,173 @@
     {
       "level": 0,
       "model": "lod0.glb",
-      "vertices": 8808,
-      "triangles": 2936,
+      "vertices": 2401,
+      "triangles": 2700,
       "minPixels": 38,
       "bounds": {
         "min": [
-          -0.53955078125,
-          0.0004715919494628906,
-          -1.3125
+          -0.5576171875,
+          -0.09075927734375,
+          -1.7158203125
         ],
         "max": [
-          0.541015625,
-          1.2275390625,
-          1.224609375
+          1.9169921875,
+          1.994140625,
+          1.91796875
         ]
       },
       "vat": {
         "file": "lod0.vat.gz",
         "width": 4096,
-        "height": 392,
-        "rowStride": 17616
+        "height": 169,
+        "rowStride": 4802
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "wolf-scout",
+          "first": 0,
+          "frames": 40,
+          "duration": 2,
+          "fps": 20,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Greek_walk",
+          "first": 40,
+          "frames": 20,
+          "duration": 1,
+          "fps": 20,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Greek_attack",
+          "first": 60,
+          "frames": 21,
+          "duration": 1,
+          "fps": 20,
+          "loop": false
+        },
+        {
+          "name": "attack2",
+          "source": "wolf-scout",
+          "first": 81,
+          "frames": 21,
+          "duration": 1,
+          "fps": 20,
+          "loop": false
+        },
+        {
+          "name": "hit",
+          "source": "wolf-scout",
+          "first": 102,
+          "frames": 9,
+          "duration": 0.4,
+          "fps": 20,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "wolf-scout",
+          "first": 111,
+          "frames": 33,
+          "duration": 1.6,
+          "fps": 20,
+          "loop": false
+        }
+      ],
+      "lowRank": {
+        "file": "lod0.lr",
+        "frames": 144,
+        "rank": 16
       }
     },
     {
       "level": 1,
       "model": "lod1.glb",
-      "vertices": 4482,
-      "triangles": 1494,
+      "vertices": 1439,
+      "triangles": 1404,
       "minPixels": 0,
       "bounds": {
         "min": [
-          -0.53955078125,
-          0.002819061279296875,
-          -1.3125
+          -0.55810546875,
+          -0.09423828125,
+          -1.71484375
         ],
         "max": [
-          0.53125,
-          1.2275390625,
-          1.2236328125
+          1.91796875,
+          1.99609375,
+          1.91796875
         ]
       },
       "vat": {
         "file": "lod1.vat.gz",
-        "width": 4096,
-        "height": 200,
-        "rowStride": 8964
+        "width": 2878,
+        "height": 144,
+        "rowStride": 2878
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "wolf-scout",
+          "first": 0,
+          "frames": 40,
+          "duration": 2,
+          "fps": 20,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Greek_walk",
+          "first": 40,
+          "frames": 20,
+          "duration": 1,
+          "fps": 20,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Greek_attack",
+          "first": 60,
+          "frames": 21,
+          "duration": 1,
+          "fps": 20,
+          "loop": false
+        },
+        {
+          "name": "attack2",
+          "source": "wolf-scout",
+          "first": 81,
+          "frames": 21,
+          "duration": 1,
+          "fps": 20,
+          "loop": false
+        },
+        {
+          "name": "hit",
+          "source": "wolf-scout",
+          "first": 102,
+          "frames": 9,
+          "duration": 0.4,
+          "fps": 20,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "wolf-scout",
+          "first": 111,
+          "frames": 33,
+          "duration": 1.6,
+          "fps": 20,
+          "loop": false
+        }
+      ],
+      "lowRank": {
+        "file": "lod1.lr",
+        "frames": 144,
+        "rank": 16
       }
     }
   ]

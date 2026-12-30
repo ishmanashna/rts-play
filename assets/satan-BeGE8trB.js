@@ -1,0 +1,1 @@
+var e=new URL(`satan-CJz9LwsJ.glb`,import.meta.url).href;export{e as default};

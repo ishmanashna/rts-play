@@ -1,0 +1,1 @@
+var e=new URL(`loki-CrB8Yt7m.glb`,import.meta.url).href;export{e as default};

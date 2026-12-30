@@ -94,10 +94,15 @@
         ]
       },
       "vat": {
-        "file": "../spearman/lod0.vat.gz",
+        "file": "../spearman/lod0.vat",
         "width": 3946,
         "height": 165,
         "rowStride": 3946
+      },
+      "lowRank": {
+        "file": "lod0.lr",
+        "frames": 165,
+        "rank": 44
       }
     },
     {
@@ -119,10 +124,15 @@
         ]
       },
       "vat": {
-        "file": "../spearman/lod1.vat.gz",
+        "file": "../spearman/lod1.vat",
         "width": 2488,
         "height": 165,
         "rowStride": 2488
+      },
+      "lowRank": {
+        "file": "lod1.lr",
+        "frames": 165,
+        "rank": 44
       }
     }
   ],

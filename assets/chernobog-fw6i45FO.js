@@ -1,0 +1,1 @@
+var e=new URL(`chernobog-D6Ui0sW0.glb`,import.meta.url).href;export{e as default};

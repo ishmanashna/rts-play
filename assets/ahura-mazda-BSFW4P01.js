@@ -1,0 +1,1 @@
+var e=new URL(`ahura-mazda-Dw1DQvYN.glb`,import.meta.url).href;export{e as default};

@@ -14,20 +14,20 @@
   },
   "bounds": {
     "min": [
-      -0.95361328125,
-      -0.414306640625,
+      -1.3046875,
+      -0.416015625,
       -2.421875
     ],
     "max": [
-      0.97119140625,
-      2.5546875,
-      2.234375
+      0.9833984375,
+      3.15625,
+      1.4501953125
     ]
   },
   "clips": [
     {
       "name": "idle",
-      "source": "Sword_Idle",
+      "source": "Greek_idle",
       "first": 0,
       "frames": 50,
       "fps": 30,
@@ -36,26 +36,44 @@
     },
     {
       "name": "walk",
-      "source": "Jog_Fwd_Loop",
+      "source": "Greek_walk",
       "first": 50,
-      "frames": 28,
-      "fps": 30.000000510896964,
-      "duration": 0.9333333174387614,
+      "frames": 40,
+      "fps": 30,
+      "duration": 1.3333333333333333,
       "loop": true
     },
     {
       "name": "attack",
+      "source": "Greek_attack",
+      "first": 90,
+      "frames": 27,
+      "fps": 30.00000110039348,
+      "duration": 0.8666666348775228,
+      "loop": false
+    },
+    {
+      "name": "attack2",
       "source": "Sword_Attack",
-      "first": 78,
+      "first": 117,
       "frames": 47,
       "fps": 30.000000621961522,
       "duration": 1.5333333015441895,
       "loop": false
     },
     {
+      "name": "hit",
+      "source": "Hit_Chest",
+      "first": 164,
+      "frames": 11,
+      "fps": 30,
+      "duration": 0.3333333333333333,
+      "loop": false
+    },
+    {
       "name": "death",
       "source": "Death01",
-      "first": 125,
+      "first": 175,
       "frames": 74,
       "fps": 30.416665458016972,
       "duration": 2.4000000953674316,
@@ -66,51 +84,173 @@
     {
       "level": 0,
       "model": "lod0.glb",
-      "vertices": 2157,
+      "vertices": 2108,
       "triangles": 1824,
       "minPixels": 28,
       "bounds": {
         "min": [
-          -0.95361328125,
-          -0.414306640625,
+          -1.3046875,
+          -0.416015625,
           -2.421875
         ],
         "max": [
-          0.97119140625,
-          2.5546875,
-          2.234375
+          0.9833984375,
+          3.15625,
+          1.4501953125
         ]
       },
       "vat": {
-        "file": "lod0.vat.gz",
+        "file": "lod0.vat",
         "width": 4096,
-        "height": 210,
-        "rowStride": 4314
+        "height": 257,
+        "rowStride": 4216
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Greek_idle",
+          "first": 0,
+          "frames": 50,
+          "fps": 30,
+          "duration": 1.6666666666666667,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Greek_walk",
+          "first": 50,
+          "frames": 40,
+          "fps": 30,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Greek_attack",
+          "first": 90,
+          "frames": 27,
+          "fps": 30.00000110039348,
+          "duration": 0.8666666348775228,
+          "loop": false
+        },
+        {
+          "name": "attack2",
+          "source": "Sword_Attack",
+          "first": 117,
+          "frames": 47,
+          "fps": 30.000000621961522,
+          "duration": 1.5333333015441895,
+          "loop": false
+        },
+        {
+          "name": "hit",
+          "source": "Hit_Chest",
+          "first": 164,
+          "frames": 11,
+          "fps": 30,
+          "duration": 0.3333333333333333,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 175,
+          "frames": 74,
+          "fps": 30.416665458016972,
+          "duration": 2.4000000953674316,
+          "loop": false
+        }
+      ],
+      "lowRank": {
+        "file": "lod0.lr",
+        "frames": 249,
+        "rank": 48
       }
     },
     {
       "level": 1,
       "model": "lod1.glb",
-      "vertices": 1292,
-      "triangles": 947,
+      "vertices": 1274,
+      "triangles": 948,
       "minPixels": 0,
       "bounds": {
         "min": [
-          -0.951171875,
-          -0.4150390625,
+          -1.294921875,
+          -0.416748046875,
           -2.41015625
         ],
         "max": [
-          0.97119140625,
-          2.5546875,
-          2.234375
+          0.9833984375,
+          3.14453125,
+          1.443359375
         ]
       },
       "vat": {
-        "file": "lod1.vat.gz",
-        "width": 2584,
-        "height": 199,
-        "rowStride": 2584
+        "file": "lod1.vat",
+        "width": 2548,
+        "height": 249,
+        "rowStride": 2548
+      },
+      "clips": [
+        {
+          "name": "idle",
+          "source": "Greek_idle",
+          "first": 0,
+          "frames": 50,
+          "fps": 30,
+          "duration": 1.6666666666666667,
+          "loop": true
+        },
+        {
+          "name": "walk",
+          "source": "Greek_walk",
+          "first": 50,
+          "frames": 40,
+          "fps": 30,
+          "duration": 1.3333333333333333,
+          "loop": true
+        },
+        {
+          "name": "attack",
+          "source": "Greek_attack",
+          "first": 90,
+          "frames": 27,
+          "fps": 30.00000110039348,
+          "duration": 0.8666666348775228,
+          "loop": false
+        },
+        {
+          "name": "attack2",
+          "source": "Sword_Attack",
+          "first": 117,
+          "frames": 47,
+          "fps": 30.000000621961522,
+          "duration": 1.5333333015441895,
+          "loop": false
+        },
+        {
+          "name": "hit",
+          "source": "Hit_Chest",
+          "first": 164,
+          "frames": 11,
+          "fps": 30,
+          "duration": 0.3333333333333333,
+          "loop": false
+        },
+        {
+          "name": "death",
+          "source": "Death01",
+          "first": 175,
+          "frames": 74,
+          "fps": 30.416665458016972,
+          "duration": 2.4000000953674316,
+          "loop": false
+        }
+      ],
+      "lowRank": {
+        "file": "lod1.lr",
+        "frames": 249,
+        "rank": 48
       }
     }
   ],
