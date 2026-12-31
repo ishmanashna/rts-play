@@ -1,7 +1,6 @@
 {
-  "version": "1.3.0",
-  "commit": "2e3b15c373929bb0f736578300179a6cbdcc6fc6",
-  "dirty": false,
-  "entry": ".",
-  "uncommitted_game_changes": false
+  "version": "1.4.0",
+  "kind": "release",
+  "commit": "6e6b70987c121e84275e7485ae8e3770b7da1d1d",
+  "dirty": false
 }

@@ -1,1 +1,0 @@
-var e=new URL(`osiris-QJLhI_5o.glb`,import.meta.url).href;export{e as default};

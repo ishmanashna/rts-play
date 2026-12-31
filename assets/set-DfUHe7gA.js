@@ -1,1 +1,0 @@
-var e=new URL(`set-DHKRDsyv.glb`,import.meta.url).href;export{e as default};
